@@ -374,3 +374,13 @@ node scripts/validate-bank-audio.mjs --strict-quality
 - [OpenAI Whisper 原模型与许可](https://github.com/openai/whisper)，初轮采用 faster-whisper 作者维护的 [Whisper small 转换版](https://huggingface.co/Systran/faster-whisper-small)，后续强识别按质量报告记录固定模型及 SHA；完整模型来源为 [官方 large-v3 转换版](https://huggingface.co/Systran/faster-whisper-large-v3)。
 
 工具与模型各自的许可按原作者资料保留；本仓库发布学习文本的合成音频，不提交模型或依赖代码。
+
+## 一条命令录一批（2026-12 起）
+
+新增或改动的来源键放进一个文本清单（每行一个 `language:bank:key`），在仓库根目录运行：
+
+```sh
+caffeinate -dimsu bash scripts/run-audio-batch.sh docs/audio-pending-2026-12.txt
+```
+
+脚本依次执行：确认工作区干净、确认 `data/audio/source.json` 与题库一致、Kokoro 生成、Whisper 识别（批筛查 + 逐文件复核）、差异键放慢重录与再识别、同步索引、重建复听队列和默认校验。进度写在 `$TOEIC_TTS_DIR/batch-status.txt`，完整输出在 `$TOEIC_TTS_DIR/logs/batch-<清单名>.log`。它不提交也不推送；检查结果后再提交。早先运行留下的 `bank-processes.json` 只在其中的录音进程确实已结束时才改名存档。
