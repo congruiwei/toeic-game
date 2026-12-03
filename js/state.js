@@ -1,5 +1,6 @@
 import {migrateExpressions} from './expressions.js';
 import {migratePersonalVocab} from './personal-vocab.js';
+import {migrateParaphrase} from './paraphrase.js';
 import {reviewConfusableWord} from './confusable-memory.js';
 import {migratePrediction} from './prediction-migration.js';
 import {validDiagnosis,restoreDiagnosisRanges,reconcileDiagnosis,diagnosedDifficulty,diagnosisPractice} from './diagnosis.js';
@@ -160,6 +161,7 @@ export function decode(raw, catalog) {
     else if(catalog && !examValid(x.exam,catalog))throw Error('模考试卷题型与题库不符');
   }
   migratePersonalVocab(x);
+  migrateParaphrase(x);
   if (catalog) reconcileBank(x, catalog);
   migrateReview(x);
   migrateExpressions(x);

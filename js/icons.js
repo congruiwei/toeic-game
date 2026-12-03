@@ -2,6 +2,7 @@ const paths = {
  island:'<path d="M3 16q9-6 18 0l-9 5zM12 13V8m0 2Q5 11 5 4q7 0 7 6Zm0-2q0-6 7-6 0 7-7 6Z"/>',
  book:'<path d="M12 6C9 4 6 4 3 4v14c3 0 6 0 9 2 3-2 6-2 9-2V4c-3 0-6 0-9 2Zm0 0v14"/>',
  cards:'<rect x="7" y="3" width="13" height="17" rx="2"/><path d="m5 6-2 1 2 14q0 2 3 1l7-1M10 8h7m-7 4h5"/>',
+ swap:'<path d="M4 8h14l-3.5-3.5M20 16H6l3.5 3.5"/>',
  compass:'<circle cx="12" cy="12" r="9"/><path d="m16 7-2.5 6.5L7 17l3-7z"/>',
  sprout:'<path d="M12 20v-9M12 14C5 15 3 10 3 6c6 0 9 3 9 8Zm0-4c0-6 4-8 9-8 0 5-3 10-9 8Z"/>',
  sound:'<path d="M3 9h4l5-5v16l-5-5H3zm12 0q3 3 0 6m3-9q6 6 0 12"/>',

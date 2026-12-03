@@ -18,6 +18,8 @@
 
 在「练习 → 易混词对决」可以用一句话区分同组单词。答错的义项会进入「我的单词本」。查看词卡或答完普通练习后，也可以点两个词连续试听，比较重音和读音。[易混词内容与出题规则](docs/CONFUSABLES.md)
 
+在「练习 → 换个说法」可以练习认出答案里换掉的说法：看一句原文，选出意思相同的选项，答完会画出「原文 → 答案」的换法，并标出只重复原文单词的「原词陷阱」。共 101 句，分为同义替换、具体 → 概括、换个角度、词性 · 句式、数字 · 时间五类，每轮 10 题，上次答错的句子会优先回来（每轮最多 3 句）。
+
 词卡先显示职场趣句，可以展开中日翻译、点读或收藏。向下可看商务例句和对应义项的插画。单词练习答完才会显示图片，快筛作出选择后可点「查看上一张词卡」。在「设置 → 显示单词配图」可关闭图片。
 
 ## 在 iPhone 上安装
@@ -118,6 +120,7 @@ node scripts/validate.mjs
 ~~~sh
 node scripts/validate.mjs
 node scripts/validate-options.mjs
+node scripts/validate-paraphrase.mjs
 node scripts/validate-bank-audio.mjs
 node scripts/build-review-queue.mjs --check
 node tests/voices.mjs
