@@ -210,9 +210,12 @@ test('failed persistent writes retain the old offline copy and do not poison the
  }finally{globalThis.fetch=savedFetch;if(savedCaches===undefined)delete globalThis.caches;else globalThis.caches=savedCaches;}
 });
 
-test('option UI opens every explanation, offers exact-word cards and speaks without unsafe text interpolation',async()=>{
+test('option UI folds explanations in compact mode, opens them in full mode, offers exact-word cards and speaks without unsafe text interpolation',async()=>{
  const ref={id:'v-available',mode:'vocab',format:'cloze'},d=await loadOptionDetails(ref,question(ref),{vocab:bank.vocab});
- const html=renderOptionDetails(d);assert.equal((html.match(/<details open/g)||[]).length,4);assert(html.includes('data-act="option-word"'));assert(html.includes('data-act="option-en"'));assert(html.includes('data-act="option-ja"'));
+ const compact=renderOptionDetails(d);assert.equal((compact.match(/<details open/g)||[]).length,0,'compact mode keeps each option to one line');
+ const wrong=d.options.find(x=>!x.correct),marked=renderOptionDetails(d,{},{selected:wrong.text});
+ assert(marked.includes('你的选择')&&marked.includes('option-why'),'the chosen wrong option shows why it fails without opening');
+ const html=renderOptionDetails(d,{},{open:true});assert.equal((html.match(/<details open/g)||[]).length,4);assert(html.includes('data-act="option-word"'));assert(html.includes('data-act="option-en"'));assert(html.includes('data-act="option-ja"'));
  const malicious=structuredClone(d);malicious.options[0].text='<img src=x onerror=alert(1)>';assert(!renderOptionDetails(malicious).includes('<img'));
  const canonical=d.options.find(x=>x.correct).lexemes[0];const saved=renderOptionDetails(d,{personalVocab:{items:[{key:canonical.wordId}]}});assert(saved.includes('已收藏'));
  const positionRef={id:'read-bench-01',mode:'reading'},positions=await loadOptionDetails(positionRef,question(positionRef));

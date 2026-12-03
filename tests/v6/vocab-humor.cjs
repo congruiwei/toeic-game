@@ -22,7 +22,10 @@ module.exports=async({page,state,store,act,nav})=>{
   assert.equal(await host.locator('blockquote .readable-line > [lang=en]').innerText(),expected.en);
   await host.locator('[data-act=read-aloud]').click();
   await page.waitForFunction(text=>window.spoken.some(i=>i.text===text&&i.lang.startsWith('en')),expected.en);
+  // The business example is one tap away in the folded "更多例句" row, below the humor.
   const business=page.getByRole('heading',{name:'商务例句'});
+  assert(!await business.isVisible(),'compact answers fold the business example');
+  await page.locator('[data-fold=example] > summary').click();
   assert(await business.isVisible());
   assert((await host.boundingBox()).y<(await business.boundingBox()).y);
   await host.locator('summary').click();

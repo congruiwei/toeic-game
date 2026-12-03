@@ -152,10 +152,11 @@ test('all Japanese questions have unique stable answers, safe distractors, and b
 test('the original candidate pool keeps deterministic ordering under the explicitly curated distractor revision', () => {
   // The curated revision intentionally replaces old external-pair priorities.
   // Freeze its projection and the original pool independently of newly added cards.
+  // 2026-12: effective/installation comparisons moved to their common senses, so those two cards' candidates changed.
   const original=words.filter(w=>w.i18nDetails!==true);
   assert.equal(original.length,1087);
   const bytes=JSON.stringify(original.flatMap(w=>formats.map(f=>vocabularyOptions(w,f,original))));
-  assert.equal(createHash('sha256').update(bytes).digest('hex'),'74f1922868eed8db0684cdf4141e3e396ba1a31e16622ab417616654da74bac0');
+  assert.equal(createHash('sha256').update(bytes).digest('hex'),'4b7f30d371ce648f0dfae8914828a7b72ae65232e41e68b033469dcc4c67b20a');
 });
 
 test('offline without a downloaded meaning pack rejects instead of falling back to Chinese', () => {

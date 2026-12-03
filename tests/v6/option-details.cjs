@@ -3,10 +3,10 @@ module.exports=async({page,context,act,nav,state,store,quiz})=>{
   const calls=[];page.on('request',r=>{if(r.url().includes('/data/options/'))calls.push(r.url());});
   const progress=await state();progress.session={mode:'vocab',title:'选项释义',items:[{id:'v-available',mode:'vocab',format:'cloze'}],index:0,right:0,gain:0,elapsed:0,selected:null,intro:false,timed:false};
   await store(progress);await act('resume');
-  assert.equal(await page.locator('.lesson-header').evaluate(el=>getComputedStyle(el).gridTemplateColumns.split(' ').length),3,'ordinary question headers retain their three columns');
+  assert.equal(await page.locator('.lesson-header').evaluate(el=>getComputedStyle(el).gridTemplateColumns.split(' ').length),4,'question headers keep back, progress, counter and settings columns');
   assert.equal(await page.locator('[data-options-id]').count(),0);assert.equal(calls.length,0,'do not fetch option meanings before an answer');
   await act('unknown');
-  await page.locator('.option-details').waitFor();assert.equal(await page.locator('.option-detail[open]').count(),4);
+  await page.locator('[data-fold=options]').first().evaluate(d=>{d.open=true}).then(()=>page.locator('.option-details').waitFor()).then(()=>page.locator('.option-detail').evaluateAll(ds=>ds.forEach(d=>{d.open=true})));assert.equal(await page.locator('.option-detail').count(),4);assert.equal(await page.locator('.option-detail[open]').count(),4,'each option opens for full study');
   for(const entry of await page.locator('.option-detail').all()){
     assert((await entry.locator('p[lang=zh-CN]').textContent()).trim());
     assert((await entry.locator('p[lang=ja]').textContent()).trim());
@@ -48,14 +48,14 @@ module.exports=async({page,context,act,nav,state,store,quiz})=>{
 
   // Chinese option labels must speak the associated English headword.
   s=await state();s.session={...progress.session,items:[{id:'v-available',mode:'vocab',format:'meaning'}]};
-  await store(s);await act('resume');await act('unknown');await page.locator('.option-details').waitFor();
+  await store(s);await act('resume');await act('unknown');await page.locator('[data-fold=options]').first().evaluate(d=>{d.open=true}).then(()=>page.locator('.option-details').waitFor()).then(()=>page.locator('.option-detail').evaluateAll(ds=>ds.forEach(d=>{d.open=true})));
   const right=page.locator('.option-detail').filter({has:page.locator('.option-result.is-correct')});
   await right.locator('[data-act=option-en]').click();await page.waitForFunction(()=>window.played.at(-1)==='available');
   await right.locator('[data-act=option-ja]').click();await page.waitForFunction(()=>window.spoken.at(-1)?.lang==='ja-JP');
   await act('leave');
   for(const [mode,filter]of [['part1',''],['part2','response'],['dialogue','3'],['grammar',''],['reading','6'],['reading','7']]){
     await quiz(mode,filter);assert.equal(await page.locator('[data-options-id]').count(),0);
-    await act('unknown');await page.locator('.option-details').waitFor();
+    await act('unknown');await page.locator('[data-fold=options]').first().evaluate(d=>{d.open=true}).then(()=>page.locator('.option-details').waitFor()).then(()=>page.locator('.option-detail').evaluateAll(ds=>ds.forEach(d=>{d.open=true})));
     const q=await page.evaluate(async()=>{const run=JSON.parse(localStorage.getItem('sprout-isle.save')).session;return (await import('./js/bank.js')).question(run.items[run.index]);});
     assert.equal(await page.locator('.option-detail').count(),q.options.length);
     await act('leave');

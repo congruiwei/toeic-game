@@ -1,10 +1,20 @@
 .readable-line { line-height: 1.8; border-radius: 8px; }
-.read-aloud { display: inline-flex; align-items: center; justify-content: center; gap: 4px; min-width: 44px; min-height: 44px; padding: 5px 8px; margin: 0 3px; vertical-align: middle; border: 1px solid transparent; border-radius: 10px; background: transparent; color: var(--muted, #736d88); font: inherit; font-size: 12px; cursor: pointer; touch-action: manipulation; }
+.read-aloud { display: inline-flex; align-items: center; justify-content: center; gap: 4px; min-width: 40px; min-height: 40px; padding: 4px 8px; margin: -6px 0 -6px 2px; vertical-align: middle; border: 0; border-radius: 99px; background: transparent; color: var(--accent); font-family: var(--f-ui); font-size: 12px; cursor: pointer; touch-action: manipulation; }
 .read-aloud:hover, .read-aloud:focus-visible { border-color: currentColor; }
 .read-aloud[aria-pressed=true], .readable-line.is-reading { background: var(--lilac, #e9e1f8); color: var(--ink, #332d43); }
 .readable-line [lang=en] { overflow-wrap: anywhere; }
 .read-sentence { display: block; margin-bottom: 8px; }
 .option-read { display: flex; justify-content: flex-end; margin-top: -8px; margin-bottom: 6px; }
 .lesson-complete-sentence { margin: 14px 0; }
-[data-theme=dark] .read-aloud[aria-pressed=true], [data-theme=dark] .readable-line.is-reading { background: #40334f; color: #f4edf9; }
-@media (prefers-color-scheme: dark) { [data-theme=auto] .read-aloud[aria-pressed=true], [data-theme=auto] .readable-line.is-reading { background: #40334f; color: #f4edf9; } }
+
+
+.read-aloud .read-icon { flex: none; }
+.lesson-choices:has(.option-read) { grid-template-columns: minmax(0, 1fr) auto; column-gap: 4px; }
+.lesson-choices:has(.option-read) > .lesson-option { grid-column: 1; }
+.lesson-choices > .option-read { grid-column: 2; margin: 0; align-self: center; }
+.option-read .read-aloud { width: 44px; height: 44px; padding: 0; margin: 0; background: var(--paper); box-shadow: inset 0 0 0 1px var(--border); }
+.option-read .read-label { display: none; }
+.readable-line .read-label { display: none; }
+.readable-line .read-aloud { width: 34px; min-width: 34px; height: 34px; min-height: 34px; padding: 0; margin: -4px 0 -4px 4px; background: color-mix(in srgb, var(--accent) 10%, transparent); }
+.readable-line .read-aloud::before { content: ''; position: absolute; inset: -5px; }
+.readable-line .read-aloud { position: relative; }

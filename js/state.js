@@ -105,6 +105,7 @@ export function decode(raw, catalog) {
   if(x.settings.vocabLanguage!==undefined && !['zh','ja','both'].includes(x.settings.vocabLanguage))throw Error('单词题释义语言有误');
   if(x.settings.japaneseVoice!==undefined && (typeof x.settings.japaneseVoice!=='string'||x.settings.japaneseVoice.length>=1000))throw Error('日语声音设置有误');
   if(x.settings.audioMode!==undefined && !['recorded','system'].includes(x.settings.audioMode))throw Error('音频播放设置有误');
+  if(x.settings.answerDetail!==undefined && !['compact','full'].includes(x.settings.answerDetail))throw Error('答后详解设置有误');
   if(x.settings.audioGapMs!==undefined && (!number(x.settings.audioGapMs,1500)))throw Error('音频停顿设置有误');
   x.settings.audioMode ??= 'recorded';
   x.settings.audioGapMs ??= 200;

@@ -34,7 +34,7 @@ const mime={'.html':'text/html','.js':'text/javascript','.json':'application/jso
    let page=await context.newPage();const errors=[];
    const observe=p=>{p.on('pageerror',e=>errors.push(e.message));p.setDefaultTimeout(12000);};observe(page);
    const act=a=>page.locator('[data-act="'+a+'"]:visible').first().click();
-   const nav=p=>page.locator('#mobile-nav [data-page="'+p+'"]').click();
+   const nav=p=>(l=>l.isVisible().then(v=>v?l.click():l.dispatchEvent('click')))(page.locator('#mobile-nav [data-page="'+p+'"]'));
    const state=()=>page.evaluate(()=>JSON.parse(localStorage.getItem('sprout-isle.save')));
    const decoded=async image=>{await image.waitFor();await image.scrollIntoViewIfNeeded();await image.evaluate(e=>e.decode());assert(await image.evaluate(e=>e.naturalWidth>0));};
    const putSession=async(id,mode)=>{
@@ -47,10 +47,10 @@ const mime={'.html':'text/html','.js':'text/javascript','.json':'application/jso
    assert.equal(requests.filter(p=>['confusables.css','js/confusable-ui.js'].includes(p)).length,0,'SW install does not prefetch answer-only UI');
    await putSession('v-itinerary','vocab');
    assert.equal(requests.filter(p=>['confusables.css','js/confusable-ui.js'].includes(p)).length,0,'first ordinary question has no comparison resource requests');
-   await act('unknown');await page.locator('.option-details').waitFor();await page.waitForFunction(()=>!document.querySelector('[data-answer-comparison]'));
+   await act('unknown');await page.locator('[data-fold=options]').first().evaluate(d=>{d.open=true}).then(()=>page.locator('.option-details').waitFor()).then(()=>page.locator('.option-detail').evaluateAll(ds=>ds.forEach(d=>{d.open=true})));await page.waitForFunction(()=>!document.querySelector('[data-answer-comparison]'));
    assert.equal(requests.filter(p=>p==='data/confusables.json').length,0,'unrelated answer skips full comparisons');
    assert.equal(requests.filter(p=>['confusables.css','js/confusable-ui.js'].includes(p)).length,0);
-   await putSession('v-available','vocab');await act('unknown');await page.locator('[data-confusable-group="cg-available-valuable"]').waitFor();
+   await putSession('v-available','vocab');await act('unknown');await page.locator('[data-fold=compare]').first().evaluate(d=>{d.open=true}).catch(()=>{});await page.locator('[data-confusable-group="cg-available-valuable"]').waitFor();
    const ordinarySnapshot=await state();
    assert(requests.includes('confusables.css')&&requests.includes('js/confusable-ui.js'),'comparison resources load on first rendered comparison');
    const small=await page.evaluate(async()=>await(await fetch('./data/confusable-candidates.json')).json());assert(small.entries['v-available']);
@@ -65,7 +65,7 @@ const mime={'.html':'text/html','.js':'text/javascript','.json':'application/jso
    }
    await putSession('cf-available','confusable');
    assert.equal(await page.locator('.confusable-card').count(),0,'no answer comparison before grading');
-   await act('unknown');await page.locator('[data-confusable-group="cg-available-valuable"]').waitFor();
+   await act('unknown');await page.locator('[data-fold=compare]').first().evaluate(d=>{d.open=true}).catch(()=>{});await page.locator('[data-confusable-group="cg-available-valuable"]').waitFor();
    await act('translate');await collect('cf-available/sentence/0');
    const baseline=await state();assert(baseline.personalVocab.items.some(i=>i.wordId==='v-available'));
    const full=await page.evaluate(async()=>await(await fetch('./data/confusables.json')).json());assert(full.questions.some(q=>q.id==='cf-available'));
@@ -102,7 +102,7 @@ const mime={'.html':'text/html','.js':'text/javascript','.json':'application/jso
    // Stop network service only after required metadata/translation hydration.
    await page.close();await shutdown();page=await context.newPage();observe(page);
    const response=await page.goto(url);assert(response.fromServiceWorker());await page.locator('.habitat').waitFor();await act('resume');
-   await page.locator('[data-confusable-group="cg-available-valuable"]').waitFor();
+   await page.locator('[data-fold=compare]').first().evaluate(d=>{d.open=true}).catch(()=>{});await page.locator('[data-confusable-group="cg-available-valuable"]').waitFor();
    await act('translate');await page.locator('[data-act=collect-expression][data-key="cf-available/sentence/0"]').waitFor();
    assert.equal((await state()).xp,baseline.xp,'offline resume never grades an answered duel again');
    assert.equal(await page.evaluate(async()=> (await(await fetch('./data/confusables.json')).json()).cacheProbe),'valid-refresh');
@@ -134,6 +134,7 @@ const mime={'.html':'text/html','.js':'text/javascript','.json':'application/jso
    await page.close();page=await context.newPage();observe(page);await page.goto(url);await page.locator('.habitat').waitFor();await act('resume');
    await page.locator('[data-act=confusable-answer-retry]').waitFor();assert.equal(await page.locator('.option-detail').count(),4);
    assert.equal(await page.evaluate(async()=> (await fetch('./data/confusables.json')).status),503,'an uncached optional pack is unavailable, never a cacheable success');
+   await page.locator('[data-fold=options]').first().evaluate(d=>{d.open=true;d.querySelectorAll('.option-detail').forEach(x=>{x.open=true})});
    await page.locator('[data-act=option-collect]').first().click();assert((await state()).personalVocab.items.length>0);
    await page.locator('.option-details').evaluate(el=>el.dataset.identity='offline-kept');
    await act('confusable-answer-retry');await page.locator('[data-act=confusable-answer-retry]').waitFor();

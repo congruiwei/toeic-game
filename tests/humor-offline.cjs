@@ -54,8 +54,11 @@ const mime={'.html':'text/html','.js':'text/javascript','.json':'application/jso
               const box=await details.locator('summary').boundingBox();
               await page.mouse.move(box.x+box.width/2,box.y+box.height/2);
               await page.mouse.down();releaseComparison();comparisonGate=null;
-              await page.locator('[data-answer-comparison] [data-confusable-group]').first().waitFor();
+              // The comparison row waits for the finger to lift, so nothing under it jumps.
+              await page.waitForTimeout(400);
+              assert.equal(await page.locator('[data-answer-comparison] [data-confusable-group]').count(),0,'comparison waits for release');
               await page.mouse.up();
+              await page.locator('[data-answer-comparison] [data-confusable-group]').first().waitFor({state:'attached'});
             }else await details.locator('summary').click();
           }
           try{await host().locator('[lang=zh-CN]').waitFor();await host().locator('[data-act=humor-ja]').waitFor();}catch(error){console.error('humor network',JSON.stringify({errors,network,clicks:await page.evaluate(()=>window.humorClickTrace),resources:await page.evaluate(()=>performance.getEntriesByType('resource').map(r=>({name:r.name,start:r.startTime,end:r.responseEnd})))}));throw error;}

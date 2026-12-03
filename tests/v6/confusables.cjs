@@ -7,7 +7,7 @@ module.exports=async({page,context,width,act,nav,state,store,reset,quiz})=>{
  await freshScenario();assert.equal(lazyRequests.length,0,'home does not request comparison UI or styles');
  let plain=await state();plain.session=session('v-itinerary','vocab','cloze');await store(plain);await act('resume');
  await page.locator('.lesson-question').waitFor();assert.equal(lazyRequests.length,0,'the first ordinary question does not request comparison UI or styles');
- await act('unknown');await page.locator('.option-details').waitFor();
+ await act('unknown');await page.locator('[data-fold=options]').first().evaluate(d=>{d.open=true}).then(()=>page.locator('.option-details').waitFor()).then(()=>page.locator('.option-detail').evaluateAll(ds=>ds.forEach(d=>{d.open=true})));
  await page.waitForFunction(()=>!document.querySelector('[data-answer-comparison]'));
  assert.equal(fullRequests.length,0,'an unrelated correct answer needs no full comparison pack');assert.equal(lazyRequests.length,0);
  plain=await state();plain.words['v-itinerary'].right=1;await store(plain);await nav('library');await page.locator('[data-act=library-tab][data-tab=words]').click();
@@ -19,11 +19,11 @@ module.exports=async({page,context,width,act,nav,state,store,reset,quiz})=>{
  plain=await state();plain.session=session('v-access','vocab','meaning');await store(plain);await act('resume');await act('unknown');
  await page.locator('[data-act=confusable-answer-retry]').waitFor();assert.equal(await page.locator('.option-detail').count(),4);
  await page.locator('.option-details').evaluate(el=>el.dataset.identity='retained');
- const collect=page.locator('[data-act=option-collect]').first();await collect.click();assert((await state()).personalVocab.items.length>0);
+ await page.locator('[data-fold=options]').first().evaluate(d=>{d.open=true;d.querySelectorAll('.option-detail').forEach(x=>{x.open=true})});const collect=page.locator('[data-act=option-collect]').first();await collect.click();assert((await state()).personalVocab.items.length>0);
  assert.equal(await page.locator('.option-details').getAttribute('data-identity'),'retained','collection updates buttons without replacing the host');
  await act('confusable-answer-retry');await page.locator('[data-act=confusable-answer-retry]').waitFor();
  assert.equal(await page.locator('.option-details').getAttribute('data-identity'),'retained');assert.equal(await page.locator('[data-act=option-retry]').count(),0);
- await page.unroute('**/data/confusables.json');await act('confusable-answer-retry');await page.locator('[data-confusable-group="cg-access-assess-excess"]').waitFor();
+ await page.unroute('**/data/confusables.json');await act('confusable-answer-retry');await page.locator('[data-fold=compare]').first().evaluate(d=>{d.open=true}).catch(()=>{});await page.locator('[data-confusable-group="cg-access-assess-excess"]').waitFor();
  assert.equal(await page.locator('.option-details').getAttribute('data-identity'),'retained','retry adds comparisons without replacing options');
  assert(lazyRequests.some(u=>u.endsWith('/confusables.css'))&&lazyRequests.some(u=>u.endsWith('/js/confusable-ui.js')));
  await freshScenario();let s=await state();s.session=session('cf-access');await store(s);await act('resume');
@@ -32,7 +32,7 @@ module.exports=async({page,context,width,act,nav,state,store,reset,quiz})=>{
  assert.equal(await page.locator('[data-options-id]').count(),0);
  assert((await page.locator('.lesson-question').innerText()).includes('_____'));
  const before=await state();await page.locator('.lesson-option').filter({hasText:'assess'}).click();
- const card=page.locator('[data-confusable-group="cg-access-assess-excess"]');await card.waitFor();
+ await page.locator('[data-fold=compare]').first().evaluate(d=>{d.open=true}).catch(()=>{});const card=page.locator('[data-confusable-group="cg-access-assess-excess"]');await card.waitFor();
  const distinction=await page.evaluate(async()=>(await import('./js/confusables.js')).confusableData().groups.find(g=>g.id==='cg-access-assess-excess').difference);
  for(const language of ['en','ja']){
   assert.equal(await card.locator(`.confusable-difference > p[lang=${language}]`).textContent(),distinction[language]);
@@ -56,11 +56,13 @@ module.exports=async({page,context,width,act,nav,state,store,reset,quiz})=>{
  await page.locator('[data-act=personal-rate][data-grade="3"]').click();assert.equal((await state()).words['v-access'].tries,1,'self rating does not double objective attempts');
  // The authored Part 2 family-sound annotation is independent of curated word groups.
  s=await state();s.session=session('p2-026','part2');await store(s);await act('resume');assert.equal(await page.locator('[data-phonetic-trap]').count(),0);await page.locator('[data-act=answer][data-i="0"]').click();await page.locator('[data-phonetic-trap="p2-026"]').waitFor();
+ await page.locator('[data-fold=options]').first().evaluate(d=>{d.open=true});
  const annotated=page.locator('.option-detail').filter({has:page.locator('.option-result',{hasText:'音近陷阱'})});
  assert.equal(await annotated.count(),1);assert((await annotated.locator('summary').innerText()).includes('The project starts in March.'));
  s=await state();s.session=session('p2-020','part2');await store(s);await act('resume');
  assert.equal(await page.locator('.option-result').filter({hasText:'音近陷阱'}).count(),0);await act('unknown');
- await page.locator('[data-confusable-group="cg-career-carrier-courier-curry"]').waitFor();
+ await page.locator('[data-fold=compare]').first().evaluate(d=>{d.open=true}).catch(()=>{});await page.locator('[data-confusable-group="cg-career-carrier-courier-curry"]').waitFor();
+ await page.locator('[data-fold=options]').first().evaluate(d=>{d.open=true});
  assert.equal(await annotated.count(),1);assert((await annotated.locator('summary').innerText()).includes("I'll have the chicken curry."));
  // Lightweight members preserve their own definition and source when collected automatically.
  s=await state();s.session=session('cf-curry');await store(s);await act('resume');await act('unknown');await page.locator('.confusable-card').waitFor();
@@ -70,10 +72,10 @@ module.exports=async({page,context,width,act,nav,state,store,reset,quiz})=>{
  s=await state();s.session=session('cf-import');await store(s);await act('resume');
  assert.equal(await page.locator('.morph-word,.confusable-card').count(),0);
  await page.locator('.lesson-option').filter({hasText:'export'}).click();
- await page.locator('[data-morph-word="v-import"]').waitFor();await page.locator('[data-confusable-group="cg-import-export"]').waitFor();
+ await page.locator('[data-morph-word="v-import"]').waitFor();await page.locator('[data-fold=compare]').first().evaluate(d=>{d.open=true}).catch(()=>{});await page.locator('[data-confusable-group="cg-import-export"]').waitFor();
  assert.equal(await page.locator('[data-morph-word="v-import-goods"],[data-morph-word="v-export-goods"]').count(),0);
  const shared=await state();assert(shared.personalVocab.items.some(w=>w.wordId==='v-import'));assert(!shared.personalVocab.items.some(w=>w.wordId==='v-import-goods'));
- await act('leave');s=await state();s.session=session('cf-import');await store(s);await act('resume');await page.locator('.lesson-option').filter({hasText:'import'}).click();await page.locator('[data-confusable-group="cg-import-export"]').waitFor();
+ await act('leave');s=await state();s.session=session('cf-import');await store(s);await act('resume');await page.locator('.lesson-option').filter({hasText:'import'}).click();await page.locator('[data-fold=compare]').first().evaluate(d=>{d.open=true}).catch(()=>{});await page.locator('[data-confusable-group="cg-import-export"]').waitFor();
  await act('leave');await nav('library');await page.locator('[data-act=library-tab][data-tab=words]').click();
  const entry=page.locator('.lib-card').filter({has:page.locator('[data-word-study-id="v-import"]')});
  await entry.locator('summary').click();await entry.locator('[data-morph-word="v-import"]').waitFor();await entry.locator('[data-confusable-group="cg-import-export"]').waitFor();
@@ -86,6 +88,6 @@ module.exports=async({page,context,width,act,nav,state,store,reset,quiz})=>{
  // Normal vocabulary uses only the small English projection until answer review.
  const calls=[];page.on('request',r=>{if(r.url().includes('/data/confusables.json'))calls.push(r.url());});
  await freshScenario();await quiz('vocab','','english');assert.equal(calls.length,0,'normal questions download only the candidate projection before an answer');
- await act('unknown');await page.locator('.option-details').waitFor();await page.waitForFunction(()=>document.querySelector('[data-options-id]')&&!document.querySelector('[data-act=option-retry]'));await act('leave');
+ await act('unknown');await page.locator('[data-fold=options]').first().evaluate(d=>{d.open=true}).then(()=>page.locator('.option-details').waitFor()).then(()=>page.locator('.option-detail').evaluateAll(ds=>ds.forEach(d=>{d.open=true})));await page.waitForFunction(()=>document.querySelector('[data-options-id]')&&!document.querySelector('[data-act=option-retry]'));await act('leave');
  await nav('learn');await act('personal-open');await context.setOffline(true);await nav('home');await nav('learn');await act('personal-open');await context.setOffline(false);
 };

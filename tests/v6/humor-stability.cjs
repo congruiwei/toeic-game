@@ -9,10 +9,10 @@ module.exports=async({page,state,store,act,width})=>{
     const progress=await state();progress.settings.methodHints=false;
     progress.session={mode:'vocab',title:'词卡练习',items:[{id:'v-available',mode:'vocab',format:'cloze'}],index:0,right:0,gain:0,selected:null,elapsed:0,timed:false,intro:false};
     await store(progress);await act('resume');await act('unknown');await started;
-    const business=page.locator(`.lesson-word-note [data-act=read-aloud][data-key="${key}"]`);
+    // The business example lives in the folded "更多例句" row below the word card.
+    await page.locator('[data-fold=example]').evaluate(d=>{d.open=true;});
+    const business=page.locator(`.lesson-feedback [data-act=read-aloud][data-key="${key}"]`);
     const text=await business.getAttribute('data-text');
-    const formerSelector=page.locator('.lesson-word-note blockquote [data-act=read-aloud]').first();
-    assert.equal(await formerSelector.getAttribute('data-text'),text,'before hydration the old ambiguous selector points to business');
     await business.evaluate(element=>element.scrollIntoView({block:'center',behavior:'instant'}));
     await page.evaluate(()=>{
       window.businessPressTrace=[];
@@ -39,8 +39,6 @@ module.exports=async({page,state,store,act,width})=>{
     const humor=page.locator(`.lesson-word-note [data-act=read-aloud][data-key="${humorKey}"]`);
     await humor.waitFor();
     const joke=await humor.getAttribute('data-text');assert.notEqual(joke,text);
-    assert.equal(await formerSelector.getAttribute('data-text'),joke,'after hydration the same old selector resolves to humor');
-    console.log('SELECTOR_CHANGE '+JSON.stringify({width,businessKey:key,afterHydrationKey:await formerSelector.getAttribute('data-key')}));
     await humor.click();await page.waitForFunction(expected=>window.played.at(-1)===expected,joke);
     assert((await humor.boundingBox()).y<(await business.boundingBox()).y,'humor stays before the business example');
 
@@ -76,7 +74,8 @@ module.exports=async({page,state,store,act,width})=>{
     try{
       const progress=await state();progress.session.selected=null;progress.session.index=0;
       await store(progress);await act('resume');await act('unknown');await start;
-      const target=page.locator(outcome==='text'?'.lesson-word-note .lesson-ipa':`.lesson-word-note [data-key="${key}"]`);
+      await page.locator('[data-fold=example]').evaluate(d=>{d.open=true;});
+      const target=page.locator(outcome==='text'?'.lesson-word-note .lesson-ipa':`.lesson-feedback [data-key="${key}"]`);
       await target.evaluate(element=>element.scrollIntoView({block:'center',behavior:'instant'}));const box=await target.boundingBox();
       await page.evaluate(()=>document.addEventListener('pointerdown',e=>window.heldPointerId=e.pointerId,{once:true,capture:true}));
       await page.mouse.move(box.x+box.width/2,box.y+box.height/2);await page.mouse.down();

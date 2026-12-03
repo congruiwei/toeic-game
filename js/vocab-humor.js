@@ -27,7 +27,7 @@ export async function humorFor(id) {
 function languageRows(row, state) {
   const mode=state.settings.translationLanguage||'both', saved=state.expressions?.items.some(item=>item.key===row.key);
   return languageButtons(mode)+`<div class="humor-translation" data-language="${mode}"><p lang="zh-CN">${escape(row.zh)}</p>
-    <button type="button" class="humor-ja" lang="ja" data-act="humor-ja" aria-label="朗读日语：${escape(row.ja)}">${escape(row.ja)} <span aria-hidden="true">◖))</span></button>
+    <button type="button" class="humor-ja" lang="ja" data-act="humor-ja" aria-label="朗读日语：${escape(row.ja)}">${escape(row.ja)} <svg class="read-icon" style="vertical-align:-3px;color:var(--accent)" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h4l5-5v16l-5-5H3zm12 0q3 3 0 6m3-9q6 6 0 12"/></svg></button>
     <button type="button" class="secondary" data-act="humor-collect" ${saved?'disabled':''}>${saved?'已收藏':'收藏到表达本'}</button></div>`;
 }
 export async function mountHumor(host, state, beforeMutation=()=>Promise.resolve()) {

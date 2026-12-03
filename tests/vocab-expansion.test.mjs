@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {sourceUnits} from '../js/translation-source.js';
 const read=p=>JSON.parse(fs.readFileSync(new URL('../'+p,import.meta.url)));
-const words=read('data/vocab.json'),added=words.filter(w=>w.i18nDetails===true);
+const words=read('data/vocab.json'),added=words.filter(w=>w.i18nDetails===true&&!w.batch),core=words.filter(w=>w.batch==='core-2026-12');
 const translations={zh:read('data/i18n/zh/vocab.json').entries,ja:read('data/i18n/ja/vocab.json').entries};
 const reasons=read('data/options/authoring/reasons-vocab.json');
 const required='access assess excess import export principal principle insure assure invaluable inflammable copyright exporter importer accept except advice advise complementary later latter lay lie loose lose rise perspective awareness useful careless wireless'.split(' ');
@@ -40,4 +40,19 @@ test('look-alike translation answers exclude genuine synonyms and preserve the c
  assert.equal(byId.get('v-principal-capital').pos,'n.');
  assert.notEqual(byId.get('v-import').ipa,byId.get('v-import-goods').ipa,'noun/verb stress is independently authored');
  assert.notEqual(byId.get('v-export').ipa,byId.get('v-export-goods').ipa);
+});
+
+test('the core-word batch fills common TOEIC verbs, adjectives and senses with complete bilingual cards',()=>{
+ const humor=read('data/vocab-humor.json').entries,art=read('data/vocab-art.json').entries;
+ assert.equal(core.length,120);
+ for(const head of ['provide','receive','consider','improve','establish','significant','despite','opportunity','prior','verify'])assert(core.some(w=>w.word===head),head);
+ for(const [id,sense] of [['v-installation-setup','安装'],['v-effective-results','有效']])assert.equal(core.find(w=>w.id===id)?.sense,sense,id);
+ for(const w of core){
+  for(const unit of sourceUnits('vocab',[w]))for(const lang of ['zh','ja'])assert(translations[lang][unit.key]?.trim(),unit.key+' '+lang);
+  assert.equal(translations.zh[w.id+'/meaning'],w.zh);
+  assert.deepEqual(Object.keys(reasons[w.id]),[w.word,...w.clozeDistractors]);
+  assert(Object.values(reasons[w.id]).every(reason=>reason.length>15&&!/不符合语境|TODO|待补/.test(reason)),w.id);
+  assert(humor[w.id+'/humor/0'],w.id+' humor');assert(art[w.id],w.id+' art class');
+  assert(!/ː/.test(w.ipa),w.id+' uses the shared American notation');
+ }
 });

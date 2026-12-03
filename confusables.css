@@ -1,2 +1,21 @@
-.confusable-card{margin:18px 0;padding:18px;border:1px solid var(--border);border-radius:22px;background:var(--paper);color:var(--ink);overflow-wrap:anywhere}
-.confusable-card header h3{font-size:21px;margin:12px 0}.confusable-card p{line-height:1.6;margin:8px 0}.confusable-words{display:grid;gap:12px}.confusable-words article{border:1px solid var(--border);background:var(--bg);border-radius:16px;padding:14px}.confusable-card h4{font-size:22px;margin:0 0 8px}.confusable-card h4 small{font-size:12px;margin-left:8px;font-weight:400;color:var(--muted)}.confusable-actions,.confusable-pairs{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.confusable-card button{min-height:44px;white-space:normal;max-width:100%}.confusable-card>.primary{width:100%}.confusable-mistake,.confusable-trap{padding:12px;border-radius:12px;background:var(--lilac)}.confusable-difference{font-weight:600}.confusable-card [lang=ja]{font-family:'Hiragino Kaku Gothic ProN','Yu Gothic','Noto Sans JP',sans-serif}
+.confusable-card{margin:4px 0 14px;overflow-wrap:anywhere;color:var(--ink)}
+.confusable-card+.confusable-card{border-top:1px solid var(--border);padding-top:14px}
+.confusable-card header{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.confusable-card header h3{font-family:var(--f-en);font-weight:600;font-size:20px;margin:0}
+.confusable-card p{line-height:1.6;margin:8px 0}
+.confusable-mistake,.confusable-trap{padding:10px 12px;border-radius:var(--r-sm);background:var(--ember-wash)}
+.confusable-difference{font-weight:400}
+.confusable-difference>p[lang=zh-CN]{font-weight:600}
+.confusable-difference>p[lang=en],.confusable-difference>p[lang=ja]{font-size:14px;color:var(--muted)}
+.confusable-words{display:grid;gap:0;margin-top:6px}
+.confusable-words article{border-top:1px solid var(--border);padding:10px 0}
+.confusable-card h4{font-family:var(--f-en);font-weight:600;font-size:20px;margin:0}
+.confusable-card h4 small{font-family:var(--f-ui);font-size:12px;margin-left:8px;font-weight:400;color:var(--muted)}
+.confusable-words article>p{margin:2px 0}
+.confusable-words article>p.fine:not([lang=en]){color:var(--muted)}
+.confusable-actions,.confusable-pairs{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+.confusable-card button{min-height:44px;font-size:14px;padding:0 12px;white-space:normal;max-width:100%}
+.confusable-card>.primary{width:100%;min-height:46px;margin-top:4px}
+.confusable-card [lang=ja]{font-family:var(--f-ja)}
+.confusable-words .confusable-actions{gap:6px;margin:6px 0 2px}
+.confusable-words .confusable-actions button,.confusable-pairs button{min-height:44px;padding:0 12px;font-size:13px;border-radius:99px}

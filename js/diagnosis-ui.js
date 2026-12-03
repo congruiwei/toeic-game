@@ -1,3 +1,4 @@
+import {icon} from './icons.js';
 import {abilities,abilityNames,diagnosisCount,diagnosisRanges} from './diagnosis.js';
 import {question} from './bank.js';
 import {graphic,passages} from './practice.js';
@@ -36,12 +37,12 @@ export function diagnosisView(state) {
   const ref=run.current,q=question(ref);
   const hidden=ref.part===1||ref.part===2;
   return '<section class="lesson-shell" id="diagnosis-question" data-part="'+ref.part+'" data-level="'+q.level+
-    '"><header class="lesson-header"><button class="lesson-back" aria-label="保存并离开" data-act="diag-leave">‹</button><div><h1>水平诊断</h1><div class="lesson-track"><span style="width:'+
-    100*run.items.length/diagnosisCount+'%"></span></div></div><b>'+ (run.items.length+1)+' / '+diagnosisCount+'</b></header>'+
-    '<div class="lesson-meta">'+label(ref)+' · '+q.level+' 级</div>'+
+    '"><header class="lesson-header"><button class="lesson-back" aria-label="保存并离开" data-act="diag-leave">'+icon('back',22)+'</button><div><h1>水平诊断</h1><div class="lesson-track"><span style="width:'+
+    100*run.items.length/diagnosisCount+'%"></span></div></div><span class="lesson-counter">'+(run.items.length+1)+' / '+diagnosisCount+'</span></header>'+
+    '<div class="lesson-meta lesson-section-meta"><span>'+label(ref)+'</span><span>'+q.level+' 级</span></div>'+
     (ref.part===1?'<figure class="lesson-photo"><img src="./'+esc(q.image)+'" alt="本题场景插画"></figure>':'')+
     (q.set?.graphic?graphic(q.set.graphic):'')+(ref.mode==='reading'?passages(q,false):'')+
-    '<div class="lesson-panel"><h2>'+esc(hidden?'听录音，选择最佳答案':q.prompt)+'</h2>'+
+    '<div class="lesson-panel lesson-question"><h2'+(hidden||/[\u3400-\u9fff]/.test(q.prompt)?'':' lang="en"'+(ref.part===0&&!/\s/.test(q.prompt.trim())?' class="lesson-word"':''))+'>'+esc(hidden?'听录音，选择最佳答案':q.prompt)+'</h2>'+
     (q.context?'<p lang="en">'+esc(q.context)+'</p>':'')+(q.audio?'<button class="lesson-primary" data-act="diag-audio">点击开始 · 播放录音</button>':'')+
-    '</div><div class="lesson-choices">'+q.options.map((o,i)=>'<button class="lesson-option" data-act="diag-answer" data-id="'+esc(ref.id)+'" data-i="'+i+'"><b>'+String.fromCharCode(65+i)+'</b> '+(hidden?'选择 '+String.fromCharCode(65+i):esc(o))+'</button>').join('')+'</div><button type="button" class="secondary" data-act="diag-unknown" data-id="'+esc(ref.id)+'">不知道，看解析</button></section>';
+    '</div><div class="lesson-choices">'+q.options.map((o,i)=>'<button class="lesson-option" data-act="diag-answer" data-id="'+esc(ref.id)+'" data-i="'+i+'"><span class="lesson-letter">'+String.fromCharCode(65+i)+'</span><span'+(hidden||/[\u3400-\u9fff]/.test(o)?'':' lang="en"')+'>'+(hidden?'选择 '+String.fromCharCode(65+i):esc(o))+'</span></button>').join('')+'</div><button type="button" class="secondary lesson-unknown" data-act="diag-unknown" data-id="'+esc(ref.id)+'">不知道，看解析</button></section>';
 }

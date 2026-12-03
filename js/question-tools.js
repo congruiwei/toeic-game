@@ -47,8 +47,13 @@ export function claudeText(ref, q, selected, correct = q.answer) {
     : '请用中文解释为什么选这个答案，以及我错在哪里。';
   return answerText(ref, q, selected, correct) + '\n\n' + request;
 }
-export function reviewTools(id) {
-  return answerDetailsSlot(id)+'<section class="translations" data-translation-id="'+esc(id)+'"><button type="button" class="secondary translation-toggle" data-act="translate" aria-expanded="false">显示翻译</button><div class="translation-content" hidden></div></section><section data-options-id="'+esc(id)+'"><p class="fine muted" role="status">正在载入选项释义…</p></section><div class="review-tools"><button type="button" class="secondary" data-act="report-issue" data-id="'+esc(id)+'">这题有问题</button><button type="button" class="secondary" data-act="copy-claude" data-id="'+esc(id)+'">复制问 Claude</button></div>';
+export function reviewTools(id,{full=false,vocab=''}={}) {
+  const fold=(name,title,note,body,open=false,hidden=false)=>`<details class="fold" data-fold="${name}"${open?' open':''}${hidden?' hidden':''}><summary>${title}${note?`<small>${note}</small>`:''}</summary><div class="fold-body">${body}</div></details>`;
+  return answerDetailsSlot(id)
+    +fold('compare','易混词','',`<div data-compare-host="${esc(id)}"></div>`,full,true)
+    +fold('options','看懂每个选项','逐项释义与理由','<section data-options-id="'+esc(id)+'" data-options-eager><p class="fine muted" role="status">正在载入选项释义…</p></section>',full)
+    +vocab
+    +'<section class="translations" data-translation-id="'+esc(id)+'"><button type="button" class="secondary translation-toggle" data-act="translate" aria-expanded="false">显示翻译</button><div class="translation-content" hidden></div></section><div class="review-tools"><button type="button" class="secondary" data-act="report-issue" data-id="'+esc(id)+'">这题有问题</button><button type="button" class="secondary" data-act="copy-claude" data-id="'+esc(id)+'">复制问 Claude</button></div>';
 }
 export function validIssues(rows) {
   return rows===undefined || (Array.isArray(rows) && rows.every(r=>r && typeof r.id==='string' && /^[\w-]{1,100}$/.test(r.id) && reasons.includes(r.reason) && typeof r.note==='string' && r.note.length<=1000 && typeof r.text==='string' && r.text.length>0));

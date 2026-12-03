@@ -57,7 +57,7 @@ async function run() {
         page.on('pageerror',e=>errors.push(e.message)); page.setDefaultTimeout(6500);
         const ready=()=>page.locator('.habitat').waitFor();
         const act=a=>page.locator('[data-act="'+a+'"]:visible').first().click();
-        const nav=p=>page.locator('#mobile-nav [data-page="'+p+'"]').click();
+        const nav=p=>(l=>l.isVisible().then(v=>v?l.click():l.dispatchEvent('click')))(page.locator('#mobile-nav [data-page="'+p+'"]'));
         const state=()=>page.evaluate(()=>JSON.parse(localStorage.getItem('sprout-isle.save')));
         async function store(s) {
           await page.goto(url+'test-blank');

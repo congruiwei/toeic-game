@@ -1,61 +1,35 @@
-.option-details {
-  margin-top: 20px;
-  text-align: left;
-}
-.option-details > h3 {
-  margin: 0 0 12px;
-  font-size: 16px;
-}
-.option-detail {
-  margin-top: 9px;
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  background: var(--paper);
-  overflow: hidden;
-}
+.option-details { margin: 0; text-align: left; display: grid; gap: 0; }
+.option-details > h3 { display: none; }
+.option-detail { border-top: 1px solid var(--border); }
+.option-detail:first-child { border-top: 0; }
 .option-detail > summary {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  min-height: 52px;
-  padding: 13px 14px;
-  cursor: pointer;
-  list-style: none;
-  font-size: 14px;
-  line-height: 1.6;
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 2px 10px;
+  min-height: 52px; padding: 9px 2px;
+  cursor: pointer; list-style: none;
+  font-size: 16px; line-height: 1.45;
 }
 .option-detail > summary::-webkit-details-marker { display: none; }
-.option-detail > summary > span:first-child {
-  min-width: 0;
-  overflow-wrap: anywhere;
-}
+.option-detail > summary > span:first-child { min-width: 0; overflow-wrap: anywhere; font-family: var(--f-en); }
+.option-gloss { grid-column: 1; font-size: 14px; color: var(--muted); }
+.option-why { grid-column: 1 / -1; font-size: 14px; color: var(--ember); line-height: 1.55; }
 .option-result {
-  flex: none;
-  padding: 4px 7px;
-  border-radius: 6px;
-  background: var(--bg);
-  color: var(--muted);
-  font-size: 11px;
+  grid-column: 2; grid-row: 1;
+  flex: none; padding: 2px 8px; border-radius: 99px;
+  background: var(--soft); color: var(--muted);
+  font-size: 12px; font-weight: 650;
 }
-.option-result.is-correct {
-  background: var(--lilac);
-  color: var(--accent);
-}
-.option-detail[open] > summary { border-bottom: 1px solid var(--border); }
-.option-detail-body { padding: 14px; }
-.option-detail-body p { margin: 0 0 10px; line-height: 1.7; overflow-wrap: anywhere; }
-.option-detail-body p[lang=ja], .personal-word [lang=ja] {
-  font-family: 'Hiragino Kaku Gothic ProN', 'Yu Gothic', 'Noto Sans JP', system-ui, sans-serif;
-}
+.option-result.is-correct { background: var(--leaf-wash); color: var(--leaf); }
+.option-detail.is-chosen:not(:has(.is-correct)) .option-result { background: var(--ember-wash); color: var(--ember); }
+.option-detail-body { padding: 0 2px 14px; }
+.option-detail-body p { margin: 0 0 8px; line-height: 1.65; overflow-wrap: anywhere; }
+.option-detail-body p[lang=ja], .personal-word [lang=ja] { font-family: var(--f-ja); }
+.option-detail-body > p[lang=zh-CN] { display: none; }
 .option-pos, .personal-meta { color: var(--muted); font-size: 12px; }
-.option-reason {
-  border-top: 1px solid var(--border);
-  padding-top: 12px;
-  font-size: 13px;
-}
-.option-reason strong { color: var(--accent); }
-.option-collect-list { display: grid; gap: 8px; }
+.option-audio-actions { display: flex; gap: 8px; flex-wrap: wrap; margin: 4px 0 10px; }
+.option-audio-actions button { min-height: 40px; font-size: 14px; padding: 0 12px; }
+.option-reason { padding: 10px 12px; border-radius: var(--r-sm); background: var(--soft); font-size: 14px; }
+.option-reason strong { color: var(--ink); }
+.option-collect-list { display: grid; gap: 8px; margin-top: 10px; }
 .option-collect-list button {
   min-height: 46px;
   padding: 10px 12px;
@@ -67,14 +41,14 @@
 .personal-review-header { grid-template-columns: minmax(0,1fr) auto; }
 .personal-word {
   background: var(--paper);
-  border: 1px solid var(--border);
-  border-radius: 18px;
+  box-shadow: inset 0 0 0 1px var(--border);
+  border-radius: var(--r-lg);
   padding: 20px;
   margin-top: 15px;
   text-align: left;
   min-width: 0;
 }
-.personal-word h2 { font-size: 22px; margin: 0 0 7px; overflow-wrap: anywhere; }
+.personal-word h2 { font-family: var(--f-en); font-weight: 600; font-size: 28px; margin: 0 0 7px; overflow-wrap: anywhere; }
 .personal-word .vocab-art img { aspect-ratio: 5 / 3; object-fit: contain; }
 .personal-word p { margin: 8px 0; line-height: 1.7; overflow-wrap: anywhere; }
 .personal-word small { display: block; margin-top: 13px; line-height: 1.6; overflow-wrap: anywhere; }
@@ -90,9 +64,10 @@
   width: 100%;
   min-height: 48px;
   margin-top: 7px;
-  border: 1px solid var(--border);
-  border-radius: 12px;
+  border: 0;
+  border-radius: var(--r-md);
   background: var(--paper);
+  box-shadow: inset 0 0 0 1px var(--border);
   color: var(--ink);
   font-size: 16px;
   padding: 11px 13px;

@@ -11,7 +11,9 @@ module.exports=async({page,act,nav,state,store,quiz})=>{
   await quiz('vocab','','cloze');
   assert.equal(await page.locator('[data-act=read-aloud]').count(),0,'no reading aids before an answer');
   await act('unknown');
-  const example=await clickAndCheck('.lesson-word-note > blockquote [data-act=read-aloud][data-key$="/example/0"]');
+  // The business example and terms sit in the folded "更多例句" row.
+  await page.locator('[data-fold=example] > summary').click();
+  const example=await clickAndCheck('[data-fold=example] blockquote [data-act=read-aloud][data-key$="/example/0"]');
   assert(!example.includes('_____'));
   const humor=await clickAndCheck('.lesson-word-note .word-humor [data-act=read-aloud][data-key$="/humor/0"]');
   assert.notEqual(humor,example,'humor and the business example have separate speech targets');
@@ -47,7 +49,7 @@ module.exports=async({page,act,nav,state,store,quiz})=>{
   assert.equal(await page.locator('[data-act=read-aloud]').count(),0);
   await act('exam-submit');await act('exam-confirm');
   const review=page.locator('.exam-item-review').filter({has:page.locator('.lesson-source-text')}).last();
-  await review.locator('summary').click();
+  await review.locator(':scope > summary').click();
   const button=review.locator('[data-act=read-aloud]').first();
   await button.click();
   const sourceText=await button.getAttribute('data-text');

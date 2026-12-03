@@ -136,6 +136,8 @@ function save() {
 function applyPrefs() {
   document.documentElement.dataset.theme = s.settings.theme;
   document.documentElement.dataset.motion = s.settings.motion ? 'on' : 'off';
+  const focused = (page === 'practice' && Boolean(s.session)) || page === 'screen' || (page === 'exam' && Boolean(s.exam)) || (page === 'diagnosis' && Boolean(s.diagnosis?.active));
+  document.documentElement.toggleAttribute('data-focus', focused);
 }
 function act(id, txt, cls = '', attrs = '') {
   return `<button type="button" class="${cls}" data-act="${id}" ${attrs}>${txt}</button>`;
@@ -174,23 +176,42 @@ function go(p) {
 function meter(val, max, cl = '') {
   return `<span class="meter ${cl}"><i style="width:${Math.max(0, Math.min(100, (100 * val) / max))}%"></i></span>`;
 }
-function taskTile(mode) {
-  const [label, desc, art] = taskInfo[mode];
-  return `<button class="task ${art}" data-act="start" data-mode="${mode}"><div class="task-top"><span class="chip"><i></i>${label}</span>${tileArt(art)}</div><h3>${names[mode]}</h3><p>${desc}</p><div class="task-foot"><span>${icon('clock', 14)}${mode === 'reading' ? '约 5 分钟' : '约 3 分钟'}</span>${icon('arrow', 19)}</div></button>`;
+const quickRoutes = [
+  ['vocab', 'vocab', 'cards', '单词', '到期词优先'],
+  ['part2', 'listening', 'headphones', 'Part 2 问答', '听清首词与回应'],
+  ['grammar', 'grammar', 'grammar', 'Part 5 语法', '图解 + 句子填空'],
+  ['reading', 'reading', 'reading', 'Part 6·7 阅读', '短文与长文'],
+];
+function todayKey(date = new Date()) {
+  return date.getFullYear() + '-' + String(date.getMonth() + 1).padStart(2, '0') + '-' + String(date.getDate()).padStart(2, '0');
+}
+function dueWordCount(now = Date.now()) {
+  return Object.values(s.words || {}).filter((w) => w.tries > 0 && w.due <= now).length;
+}
+function heroAction() {
+  const run = s.session;
+  if (run && run.index < run.items.length)
+    return `<button type="button" class="hero-go" data-act="resume"><span><b>继续上次练习</b><small>${esc(run.title)} · 第 ${Math.min(run.index + 1, run.items.length)} / ${run.items.length} 题</small></span><i class="go-ring">${icon('play', 18)}</i></button>`;
+  const due = dueWordCount();
+  return `<button type="button" class="hero-go" data-act="start" data-mode="vocab"><span><b>${due ? '复习到期单词' : '开始练单词'}</b><small>${due ? due + ' 个词到了复习时间 · 约 3 分钟' : '一轮 10 题 · 约 3 分钟'}</small></span><i class="go-ring">${icon('play', 18)}</i></button>`;
 }
 function home() {
   const prediction = predictionSummary(s),
     lv = levelOf(s.xp),
-    date = new Intl.DateTimeFormat('zh-CN', {
-      month: 'long',
-      day: 'numeric',
-      weekday: 'long',
-    }).format(new Date());
-  return `<div class="welcome"><div><div class="eyebrow"><i></i> ISLAND DASHBOARD</div><h1>欢迎回到小岛<span class="hello-star">✦</span></h1></div>${s.session && s.session.index < s.session.items.length ? act('resume', '继续学习 ' + icon('play', 13), 'secondary top-resume') : `<small class="date">${icon('sun', 16)}${esc(date)}</small>`}</div>
- ${diagnosisHome(s)}<div class="overview"><section class="habitat">${landscape(s.stage, s.branch)}<div class="hab-text"><span class="hab-tag">${icon('leaf', 14)} 伙伴栖息地</span><h2>${forms[s.stage]}</h2><p>第 ${String(s.stage + 1).padStart(2, '0')} 形态 <b>·</b> ${s.stage ? labels[s.branch] + '特化' : '初生之芽'}</p></div><div class="hab-bottom"><div class="level"><b>Lv. ${String(lv).padStart(2, '0')}</b><span>${titleOf(s.xp)}</span></div>${meter(s.xp % 100, 100)}<div class="xp"><span>成长经验</span><b>${s.xp % 100} / 100 XP</b></div></div>${act('evolution', icon('route', 15) + '<span>进化路线</span>', 'route')}</section>
- <section class="stats panel"><div class="stats-head"><h2>${icon('chart')} 能力面板</h2>${act('evolution', icon('chev', 16), 'soft-round', 'aria-label="查看能力与进化条件"')}</div><div class="score"><div><span>预估 TOEIC 分数</span><strong>${prediction.low}–${prediction.high}<small>分</small></strong></div><small>仅供参考</small></div><div class="skills">${skills.map((k) => `<div class="skill ${k}"><i>${icon(icons[k], 16)}</i><label>${labels[k]}</label>${meter(s.stats[k], thresholds[Math.min(5, s.stage + 1)])}<b>${s.stats[k]}</b></div>`).join('')}</div></section></div>
- <section class="tasks">${sectionTitle('flag', '探索任务', '<span class="section-note">任选一个开始</span>')}<div class="task-grid">${tasks.map(taskTile).join('')}</div></section>
- <div class="continue"><span class="continue-icon">${icon('compass', 27)}</span><div><h3>${s.session ? '上次的探险' : '自由练习'}</h3><p>${s.session ? esc(s.session.title) + ' · ' + Math.min(s.session.index + 1, s.session.items.length) + ' / ' + s.session.items.length : '按主题与题型选择练习'}</p></div>${act(s.session ? 'resume' : 'nav', s.session ? '继续学习 ' + icon('arrow', 16) : '进入练习 ' + icon('arrow', 16), 'primary', 'data-page="learn"')}</div>`;
+    answered = s.report?.days?.[todayKey()] || 0,
+    due = dueWordCount();
+  return `<div class="home">
+ <section class="habitat">${landscape(s.stage, s.branch)}<div class="hab-text"><h2>${forms[s.stage]}</h2><p>第 ${s.stage + 1} 形态<b>·</b>${s.stage ? labels[s.branch] + '特化' : '初生之芽'}</p></div><div class="hab-bottom"><div class="level"><b>Lv.${lv}</b><span>${titleOf(s.xp)}</span></div>${meter(s.xp % 100, 100)}<div class="xp"><span>成长经验</span><b>${s.xp % 100} / 100</b></div></div>${act('evolution', icon('route', 14) + '<span>进化路线</span>', 'route')}${heroAction()}</section>
+ <section class="today" aria-label="今天">
+  <button type="button" data-act="start" data-mode="vocab"><strong>${due}</strong><span>待复习单词</span></button>
+  <div><strong>${answered}</strong><span>今天答题</span></div>
+  <button type="button" data-act="nav" data-page="report">${prediction.L.evidence + prediction.R.evidence >= 3 ? `<strong>${prediction.low}<small>–${prediction.high}</small></strong><span>预估分数</span>` : '<strong>—</strong><span>答几题后估分</span>'}</button>
+ </section>
+ ${diagnosisHome(s)}
+ <section class="home-wide"><div class="section-head"><h2>快速开始</h2>${act('nav', '全部练习', 'plain', 'data-page="learn"')}</div>
+ <div class="quick">${quickRoutes.map(([mode, hue, ico, name, note]) => `<button type="button" class="quick-tile ${hue}" data-act="start" data-mode="${mode}"><span class="q-ico">${icon(ico, 20)}</span><b>${name}</b><small>${note}</small></button>`).join('')}</div></section>
+ <section class="stats panel"><div class="stats-head"><h2>能力</h2>${act('evolution', icon('chev', 16), 'soft-round', 'aria-label="查看能力与进化条件"')}</div><div class="skills">${skills.map((k) => `<div class="skill ${k}"><i>${icon(icons[k], 16)}</i><label>${labels[k]}</label><b>${s.stats[k]}</b>${meter(s.stats[k], thresholds[Math.min(5, s.stage + 1)])}</div>`).join('')}</div></section>
+</div>`;
 }
 let translationModule, translationRuntime, translationRetry=0;
 let optionModule;
@@ -209,15 +230,15 @@ function hydrateVocabArt(scope) {
 function hydrateOptions(scope){
   hydrateVocabArt(scope);
   for(const panel of scope.querySelectorAll('[data-options-id]')){
-    if(panel.closest('details:not([open])')||optionPanels.has(panel))continue;
+    if((panel.closest('details:not([open])')&&!panel.hasAttribute('data-options-eager'))||optionPanels.has(panel))continue;
     const context=reviewedAnswer(panel.dataset.optionsId,(ref,q,selected)=>({ref,q,selected}));
     if(!context?.q.options?.length){panel.hidden=true;continue;}
     optionPanels.set(panel,{pending:true});
     optionUI().then(async ui=>{
       const details=await ui.loadOptionDetails(context.ref,context.q,{vocab:bank.vocab});
       if(!panel.isConnected||!reviewedAnswer(panel.dataset.optionsId,()=>true))return;
-      optionPanels.set(panel,{ui,details});panel.innerHTML=ui.renderOptionDetails(details,s);hydrateVocabArt(panel);
-      const host=document.createElement('div');host.dataset.answerComparison=context.ref.id;panel.append(host);
+      optionPanels.set(panel,{ui,details});panel.innerHTML=ui.renderOptionDetails(details,s,{selected:context.selected,open:s.settings.answerDetail==='full'});hydrateVocabArt(panel);
+      const host=document.createElement('div');host.dataset.answerComparison=context.ref.id;(panel.closest('.lesson-feedback')?.querySelector('[data-compare-host]')||panel).append(host);
       comparisonPanels.set(host,{context,details});hydrateAnswerComparison(host);
     }).catch(error=>{
       if(!panel.isConnected)return;optionPanels.delete(panel);
@@ -262,15 +283,27 @@ async function hydrateAnswerComparison(host){
     const trap=confusableData().part2Traps.find(t=>t.id===context.ref.id);
     if(!items.length&&!trap){host.remove();return;}
     const ui=await confusableUI();if(!allowed())return;
+    // Revealing the comparison row moves everything below it; wait for a held finger to lift.
+    await waitForHumorPointer(host);if(!allowed())return;
     if(trap){
       const index=details.options.findIndex(option=>!option.correct && option.text===trap.option);
-      const label=host.parentElement.querySelector(`.option-detail[data-option-index="${index}"] .option-result`);
+      const label=(host.closest('.lesson-feedback')||host.parentElement).querySelector(`.option-detail[data-option-index="${index}"] .option-result`);
       if(label)label.textContent='音近陷阱';
     }
     host.innerHTML=items.map(item=>ui.comparisonCard(item,{id:context.ref.id})).join('')+ui.standaloneTrap(context.ref.id,context.selected);
+    const fold=host.closest('[data-fold="compare"]');
+    if(fold){
+      const words=items.map(item=>item.group.members.map(id=>confusableData().words[id]?.word).filter(Boolean).join(' / '));
+      const duel=context.ref.mode==='confusable'||String(context.ref.id).startsWith('cf-');
+      const mixed=duel||items.some(item=>item.target&&item.chosen&&item.target.id!==item.chosen.id)||Boolean(trap&&context.selected===trap.option);
+      const note=fold.querySelector('summary small')||fold.querySelector('summary').appendChild(document.createElement('small'));
+      note.textContent=words.length?words.join('；'):'音近陷阱';if(words.length)note.lang='en';else note.removeAttribute('lang');
+      fold.hidden=false;if(mixed)fold.open=true;
+    }
   }catch{
     // Optional comparisons cannot replace usable option definitions or collection controls.
-    if(allowed())host.innerHTML='<p class="fine muted">易混词对比暂时无法载入，以上选项释义仍可使用。</p><button class="secondary" data-act="confusable-answer-retry">重试易混词对比</button>';
+    if(allowed())await waitForHumorPointer(host);
+    if(allowed()){host.innerHTML='<p class="fine muted">易混词对比暂时无法载入，选项释义仍可使用。</p><button class="secondary" data-act="confusable-answer-retry">重试易混词对比</button>';const fold=host.closest('[data-fold="compare"]');if(fold){fold.hidden=false;fold.open=true;}}
   }finally{state.pending=false;}
 }
 function hydrateComparisons(scope){
@@ -348,7 +381,8 @@ function wordLanguagePending() {
 }
 let humorModule;
 // Track presses before the lazy humor module arrives; only its own card waits.
-const humorCardSelector='.lesson-word-note,.lib-card-body,[data-screen-feedback]';
+// The whole answer area counts: late humor shifts every fold and example below the word card.
+const humorCardSelector='.lesson-feedback,.lib-card-body,[data-screen-feedback]';
 const humorPresses=new Map(),humorWaiters=new Set();
 function settleHumorPresses(){
   for(const [id,press] of humorPresses)if(!press.control.isConnected||!press.card.contains(press.control))humorPresses.delete(id);
@@ -361,7 +395,7 @@ const humorPressObserver=new MutationObserver(settleHumorPresses);
 document.addEventListener('pointerdown',event=>{
   const control=event.target.closest?.('button,summary,a,input,select,textarea,[role="button"]');
   const card=control?.closest(humorCardSelector);
-  if(!card?.querySelector('[data-humor-id]')||control.disabled)return;
+  if(!card?.querySelector('[data-humor-id],[data-compare-host]')||control.disabled)return;
   humorPresses.set(event.pointerId,{card,control});
   humorPressObserver.observe(document.body,{childList:true,subtree:true});
 },true);
@@ -525,7 +559,7 @@ dialog.addEventListener('click', (e) => {
 });
 function evolution(evolved = false) {
   modal(
-    `<div class="${evolved ? 'ceremony' : 'mini-pet'}"><svg viewBox="-110 -120 220 200" aria-label="${forms[s.stage]}">${creature(s.stage, s.branch)}</svg></div><div class="eyebrow">EVOLUTION</div><h2>${evolved ? '进化成功 · ' + forms[s.stage] : '伙伴进化路线'}</h2><p class="muted">同时达到预估分数与四项能力经验，即可进化。最强的能力决定新形态的特征。</p><div class="stage-list">${forms.map((f, i) => `<div class="${i === s.stage ? 'current' : ''}"><span>${icon(i < s.stage ? 'check' : i === s.stage ? 'sprout' : 'lock', 17)} ${f}</span><small>${400 + i * 100} 分 · 各 ${thresholds[i]} XP</small></div>`).join('')}</div>`,
+    `<div class="${evolved ? 'ceremony' : 'mini-pet'}"><svg viewBox="-110 -120 220 200" aria-label="${forms[s.stage]}">${creature(s.stage, s.branch)}</svg></div><h2>${evolved ? '进化成功 · ' + forms[s.stage] : '伙伴进化路线'}</h2><p class="muted">同时达到预估分数与四项能力经验，即可进化。最强的能力决定新形态的特征。</p><div class="stage-list">${forms.map((f, i) => `<div class="${i === s.stage ? 'current' : ''}"><span>${icon(i < s.stage ? 'check' : i === s.stage ? 'sprout' : 'lock', 17)} ${f}</span><small>${400 + i * 100} 分 · 各 ${thresholds[i]} XP</small></div>`).join('')}</div>`,
     evolved ? 'evolved' : '',
   );
 }
@@ -568,31 +602,21 @@ function settings() {
   if(page==='exam'&&exam.live){toast('考试中如需调整设置，请先保存离开。');return;}
   const p = s.settings;
   const option = (v, n, c) => `<option value="${v}" ${v === c ? 'selected' : ''}>${n}</option>`;
-  modal(`<div class="eyebrow">PREFERENCES</div><h2>小岛设置</h2><label class="setting">外观<select data-pref="theme">${[
-    ['auto', '跟随系统'],
-    ['light', '浅色'],
-    ['dark', '深色'],
-  ]
-    .map(([v, n]) => option(v, n, p.theme))
-    .join('')}</select></label>
- ${[
-   ['sound', '答题与进化音效'],
-   ['motion', '角色与进化动画'],
-   ['timed', '阅读计时'],
-   ['methodHints','首次遇到题型时显示方法卡'],
-   ['translationExpanded','翻译默认展开'],
-   ['vocabPictures','显示单词配图'],
- ]
-   .map(
-     ([v, n]) =>
-       `<label class="setting">${n}<input type="checkbox" data-pref="${v}" ${p[v] ? 'checked' : ''}></label>`,
-   )
-   .join('')}
- <label class="setting">单词题释义语言<select data-pref="vocabLanguage">${[['zh','中文'],['ja','日语'],['both','混合']].map(([v,n])=>option(v,n,p.vocabLanguage||'both')).join('')}</select></label>
- <label class="setting">翻译语言<select data-pref="translationLanguage">${[['zh','中'],['ja','日'],['both','中日']].map(([v,n])=>option(v,n,p.translationLanguage||'both')).join('')}</select></label>
- <label class="setting">目标记忆率<select data-pref="retention">${[.85,.90,.95].map(r=>option(r,Math.round(100*r)+'%',p.retention??.90)).join('')}</select></label><p class="fine muted">目标记忆率越高，复习越频繁。</p>
+  const toggle = ([v, n]) => `<label class="setting">${n}<input type="checkbox" data-pref="${v}" ${p[v] ? 'checked' : ''}></label>`;
+  modal(`<h2>设置</h2>
+ <h3>答题</h3>
+ <label class="setting">答后详解<select data-pref="answerDetail">${[['compact','精简（推荐）'],['full','全部展开']].map(([v,n])=>option(v,n,p.answerDetail||'compact')).join('')}</select></label><p class="fine muted">精简：先看答案和例句，选项释义、易混词等点开再看。</p>
+ ${[['vocabPictures','显示单词配图'],['methodHints','第一次遇到题型时显示方法卡'],['timed','阅读计时']].map(toggle).join('')}
+ <label class="setting">单词题释义语言<select data-pref="vocabLanguage">${[['zh','中文'],['ja','日语'],['both','中日混合']].map(([v,n])=>option(v,n,p.vocabLanguage||'both')).join('')}</select></label>
+ <label class="setting">目标记忆率<select data-pref="retention">${[.85,.90,.95].map(r=>option(r,Math.round(100*r)+'%',p.retention??.90)).join('')}</select></label><p class="fine muted">越高复习越频繁。</p>
+ <h3>翻译</h3>
+ <label class="setting">翻译语言<select data-pref="translationLanguage">${[['zh','中文'],['ja','日语'],['both','中日都显示']].map(([v,n])=>option(v,n,p.translationLanguage||'both')).join('')}</select></label>
+ ${toggle(['translationExpanded','翻译默认展开'])}
+ <h3>外观</h3>
+ <label class="setting">颜色<select data-pref="theme">${[['auto', '跟随系统'],['light', '浅色'],['dark', '深色']].map(([v, n]) => option(v, n, p.theme)).join('')}</select></label>
+ ${[['sound', '答题与进化音效'],['motion', '角色与进化动画']].map(toggle).join('')}
  <label class="setting">朗读速度 <span><output id="rate-val">${p.rate}×</output> <input aria-label="朗读速度" type="range" min="0.75" max="1.2" step="0.05" value="${p.rate}" data-pref="rate"></span></label>
- <section id="voice-controls">${voiceControls()}</section><div id="audio-settings-host"><p>正在打开离线音频设置…</p></div><p id="offline-status" class="fine muted">${offlineReady ? '离线题库已就绪' : '离线题库尚未就绪，请保持联网'}</p>${issueSettings(s.issues)}<div class="backup"><h3>进度备份</h3>${act('export', '导出进度', 'secondary')} ${act('import', '导入进度', 'secondary')}<input type="file" accept=".json,application/json" id="import-file" hidden></div>`);
+ <section id="voice-controls">${voiceControls()}</section><div id="audio-settings-host"><p>正在打开离线音频设置…</p></div><p id="offline-status" class="fine muted">${offlineReady ? '离线题库已就绪' : '离线题库尚未就绪，请保持联网'}</p>${issueSettings(s.issues)}<div class="backup"><h3>进度备份</h3><p class="fine muted">进度只存在这台手机上。建议每月导出一次，存到 iCloud Drive。</p><div>${act('export', '导出进度', 'secondary')} ${act('import', '导入进度', 'secondary')}</div><input type="file" accept=".json,application/json" id="import-file" hidden></div>`);
   hydrateAudioSettings();
 }
 let pending = null;
@@ -666,7 +690,7 @@ function answer(value) {
         s.settings.motion && !matchMedia('(prefers-reduced-motion: reduce)').matches
           ? 'smooth'
           : 'instant',
-      block: 'nearest',
+      block: 'start',
     });
   }
   if (value !== UNKNOWN && (ok || result.leveled || result.evolved))

@@ -20,6 +20,7 @@ module.exports=async({page,act,nav,state,store,width})=>{
   await act('unknown');
   const img=page.locator('.lesson-word-note [data-vocab-art="v-forklift"] img');
   await decoded(img);assert.match(await img.getAttribute('alt'),/货叉|叉车/);
+  await page.locator('.option-detail').first().waitFor({state:'attached'});await page.locator('[data-fold=options]').first().evaluate(d=>{d.open=true;d.querySelectorAll('.option-detail').forEach(x=>{x.open=true})});
   await page.locator('.option-detail .vocab-art-small img').first().waitFor();
 
   // Collect the actual displayed example and the sense-linked option, rather

@@ -32,7 +32,7 @@ const mime={'.html':'text/html','.js':'text/javascript','.json':'application/jso
    context=profile?await engine.launchPersistentContext(profile,{headless:true,...options}):await browser.newContext(options);
    let page=await context.newPage();const errors=[];
    const observe=p=>{p.on('pageerror',e=>errors.push(e.message));p.setDefaultTimeout(12000);};observe(page);
-   const nav=p=>page.locator('#mobile-nav [data-page="'+p+'"]').click();
+   const nav=p=>(l=>l.isVisible().then(v=>v?l.click():l.dispatchEvent('click')))(page.locator('#mobile-nav [data-page="'+p+'"]'));
    const open=async()=>{await nav('library');await page.locator('[data-act=library-tab][data-tab=morphemes]').click();await page.locator('.morph-index').waitFor();};
    const refresh=()=>page.evaluate(async()=>(await import('./js/morphemes.js')).loadMorphemes({refresh:true}));
    await page.goto(url);await page.locator('.habitat').waitFor();await page.waitForFunction(()=>navigator.serviceWorker.controller!==null);

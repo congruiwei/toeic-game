@@ -18,12 +18,12 @@ test('all curated senses, source keys, original choices, translations and projec
  for(const row of data.questions){const r=ref(row.id),q=question(r),details=confusableOptionDetails(r,q);assert.equal(details.options.length,q.options.length);assert.equal(details.options.filter(o=>o.correct).length,1);for(const o of details.options){assert(o.zh&&o.ja&&o.pos&&o.reasonZh);assert.equal(o.lexemes.length,1);assert.equal(o.lexemes[0].word,o.text);}}
 });
 test('canonical POS/sense drift and stale English projection are rejected',()=>{
- const d=structuredClone(data);d.words['v-access'].pos='v.';d.words['v-effective'].zh='有效果的';
+ const d=structuredClone(data);d.words['v-access'].pos='v.';d.words['v-effective-results'].zh='正式生效的';
  const errors=validateConfusables(d,vocab,{version:1,entries:{}},{zh:read('data/i18n/zh/confusables.json'),ja:read('data/i18n/ja/confusables.json')},read('data/part2.json'));
  for(const semanticAvoid of [{},[['assess']],[['assess','assess']],[[null,'access']]])assert.throws(()=>installConfusableCandidates({...projection,semanticAvoid}),/语义排除/);
  assert(confusableCandidates('v-access').includes('assess'),'invalid update preserves last usable projection');
  installConfusableCandidates({version:1,entries:projection.entries});installConfusableCandidates(projection);
- assert(errors.some(e=>e.id==='v-access'));assert(errors.some(e=>e.id==='v-effective'));assert(errors.some(e=>e.id==='projection'));
+ assert(errors.some(e=>e.id==='v-access'));assert(errors.some(e=>e.id==='v-effective-results'));assert(errors.some(e=>e.id==='projection'));
 });
 test('ordinary questions ignore retired family arrays and use only the English curated projection',()=>{
  assert(confusableCandidates('v-access').includes('assess'));
@@ -32,8 +32,8 @@ test('ordinary questions ignore retired family arrays and use only the English c
  assert.deepEqual(vocabularyOptions({...w,confusables:['imaginary-unsafe']},'english',vocab),vocabularyOptions({...w,confusables:[]},'english',vocab));
  for(const g of data.groups)if(g.type==='sound')for(const id of g.members){const w=vocab.find(w=>w.id===id);if(!w)continue;const opts=vocabularyOptions(w,'sound',vocab);if(['stationary','stationery','complement','compliment','principal','principle','stairs','route','sensor','waive'].includes(w.word))for(const other of g.members.filter(x=>x!==id))assert(!opts.includes(data.words[other].word),id);}
 });
-test('access and effective duels use exact existing noun and in-force adjective senses',()=>{
- for(const [id,wordId,zh]of [['cf-access','v-access','访问权限'],['cf-effective','v-effective','正式生效']]){const q=question(ref(id)),d=confusableOptionDetails(ref(id),q);const correct=d.options.find(o=>o.correct);assert.equal(q.wordId,wordId);assert.equal(correct.lexemes[0].wordId,wordId);assert(correct.zh.includes(zh));}
+test('access and effective duels use the exact noun sense and the common works-well adjective sense',()=>{
+ for(const [id,wordId,zh]of [['cf-access','v-access','访问权限'],['cf-effective','v-effective-results','有效']]){const q=question(ref(id)),d=confusableOptionDetails(ref(id),q);const correct=d.options.find(o=>o.correct);assert.equal(q.wordId,wordId);assert.equal(correct.lexemes[0].wordId,wordId);assert(correct.zh.includes(zh));}
  assert(!data.questions.some(q=>['cf-ensure','cf-alternatively','cf-receipt','cf-shareholder'].includes(q.id)),'overlapping readings do not become forced duels');
  const shareholder=vocab.find(w=>w.id==='v-shareholder');assert(!vocabularyOptions(shareholder,'english',vocab).includes('stakeholder'));
 });

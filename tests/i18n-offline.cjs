@@ -59,7 +59,7 @@ async function main() {
         return { page: opened, response };
       };
       const action = name => page.locator(`[data-act="${name}"]:visible`).first().click();
-      const nav = name => page.locator(`#mobile-nav [data-page="${name}"]`).click();
+      const nav = name => (l=>l.isVisible().then(v=>v?l.click():l.dispatchEvent('click')))(page.locator(`#mobile-nav [data-page="${name}"]`));
       const state = () => page.evaluate(() => JSON.parse(localStorage.getItem('sprout-isle.save')));
       const panel = () => page.locator('.lesson-feedback > .translations');
       const layout = () => page.evaluate(() => document.documentElement.scrollWidth <= innerWidth);

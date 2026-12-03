@@ -31,7 +31,7 @@ async function main(){
  page.on('pageerror',e=>errors.push(e.message));
  const url='http://127.0.0.1:'+server.address().port+'/island/';
  const action=(a)=>page.locator('[data-act="'+a+'"]:visible').first().click();
- const nav=p=>page.locator('#mobile-nav [data-page="'+p+'"]').click();
+ const nav=p=>(l=>l.isVisible().then(v=>v?l.click():l.dispatchEvent('click')))(page.locator('#mobile-nav [data-page="'+p+'"]'));
  const state=()=>page.evaluate(()=>JSON.parse(localStorage.getItem('sprout-isle.save')));
  const ready=()=>page.locator('.habitat').waitFor();
  await page.goto(url);await ready();

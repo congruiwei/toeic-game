@@ -65,7 +65,7 @@ module.exports=async({page,act,nav,state,store})=>{
   }
   await act('resume');
   for(const [index,item]of cases.entries()){
-    await page.locator('.lesson-question').waitFor();await act('unknown');await page.locator('.option-details').waitFor();
+    await page.locator('.lesson-question').waitFor();await act('unknown');await page.locator('[data-fold=options]').first().evaluate(d=>{d.open=true}).then(()=>page.locator('.option-details').waitFor()).then(()=>page.locator('.option-detail').evaluateAll(ds=>ds.forEach(d=>{d.open=true})));
     const option=page.locator('.option-detail').filter({has:page.locator('summary > span:first-child',{hasText:new RegExp(' · '+item.word+'$')})});
     assert.equal(await option.count(),1);
     assert.equal((await option.locator('.option-pos').textContent()).trim(),'v.');
