@@ -49,9 +49,15 @@ module.exports=async({page,quiz,act,nav,state,store,reset})=>{
     const saved=(await state()).expressions.items[i];
     for(const field of ['key','bank','en','zh','ja'])assert.equal(saved[field],snapshot[field]);
     assert.equal(saved.sourceId,snapshot.id);
-    // Disabled already-collected buttons are safe, and the model also rejects duplicates.
-    await panel.locator('[data-act=collect-expression]').nth(i).evaluate(el=>el.click());
-    assert.equal((await state()).expressions.items.length,i+1);
+    // The button is a toggle: a second tap removes the sentence, a third restores it.
+    const toggle=panel.locator('[data-act=collect-expression]').nth(i);
+    assert.equal(await toggle.getAttribute('aria-pressed'),'true');
+    await toggle.click();
+    await page.waitForFunction(n=>JSON.parse(localStorage.getItem('sprout-isle.save')).expressions.items.length===n,i);
+    assert.equal(await toggle.getAttribute('aria-pressed'),'false');
+    await toggle.click();
+    await page.waitForFunction(n=>JSON.parse(localStorage.getItem('sprout-isle.save')).expressions.items.length===n,i+1);
+    assert.equal((await state()).expressions.items.filter(item=>item.key===snapshot.key).length,1,'no duplicates');
   }
 
   await quiz('part2','response');
@@ -126,6 +132,15 @@ module.exports=async({page,quiz,act,nav,state,store,reset})=>{
   await store(retired);await open();await expectSnapshot(retired.expressions.items[0]);
   assert.equal((await state()).expressions.items[0].key,newKey);
   assert.equal(await page.evaluate(async()=> (await import('./js/bank.js')).catalog.has('retired-expression')),false);
+
+  // The book list can remove a sentence; a running review stays consistent.
+  await open();
+  const removeKey=(await state()).expressions.items[1].key;
+  await page.locator(`[data-act=expression-remove][data-key="${removeKey}"]`).click();
+  await page.waitForFunction(()=>JSON.parse(localStorage.getItem('sprout-isle.save')).expressions.items.length===1);
+  assert.equal(await page.locator('.expression-list .expression-entry').count(),1);
+  const afterRemove=(await state()).expressions;
+  assert(!afterRemove.run||afterRemove.run.keys.every(k=>afterRemove.items.some(i=>i.key===k)),'no review step points at a removed sentence');
 
   // A genuine old-version JSON without this field migrates without touching study progress.
   const legacy=structuredClone(backup);legacy.version=3;delete legacy.expressions;

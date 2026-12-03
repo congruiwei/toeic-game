@@ -33,6 +33,20 @@ export function collectExpression(s,unit,zh,ja,now=Date.now()) {
   s.expressions.items.push(item);
   return true;
 }
+export function removeExpression(s,key) {
+  migrateExpressions(s);
+  const at=s.expressions.items.findIndex(i=>i.key===key);
+  if(at<0)return false;
+  s.expressions.items.splice(at,1);
+  const r=s.expressions.run;
+  if(r) {
+    const pos=r.keys.indexOf(key);
+    if(pos>=0){const current=pos===r.index;r.keys.splice(pos,1);if(pos<r.index)r.index--;if(current)r.flipped=false;}
+    if(!r.keys.length)s.expressions.run=null;
+    else if(r.index===r.keys.length)r.flipped=false;
+  }
+  return true;
+}
 export function beginExpressions(s,direction,now=Date.now()) {
   migrateExpressions(s);if(!directions.includes(direction))return false;
   const items=[...s.expressions.items].sort((a,b)=>(a.fsrs?.due||0)-(b.fsrs?.due||0));

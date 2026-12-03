@@ -16,6 +16,13 @@ module.exports=async({page,context,act,nav,state,store,quiz})=>{
   const before=await state();
   const outside=page.locator('.option-detail').filter({has:page.locator('summary',{hasText:'inaccessible'})});
   await outside.locator('[data-act=option-collect]').first().click();
+  // Collect buttons toggle: a second tap removes the word, a third restores it.
+  const outsideToggle=outside.locator('[data-act=option-collect]').first();
+  const saved=n=>page.waitForFunction(n=>JSON.parse(localStorage.getItem('sprout-isle.save')).personalVocab.items.length===n,n);
+  await saved(1);await outsideToggle.and(page.locator('[aria-pressed=true]')).waitFor();
+  await outsideToggle.click();await saved(0);await outsideToggle.and(page.locator('[aria-pressed=false]')).waitFor();
+  assert.match(await outsideToggle.innerText(),/加入我的单词本/);
+  await outsideToggle.click();await saved(1);await outsideToggle.and(page.locator('[aria-pressed=true]')).waitFor();
   const canonical=page.locator('.option-detail').filter({has:page.locator('.option-result.is-correct')});
   await canonical.locator('[data-act=option-word]').first().click();
   await page.locator('#modal [data-option-word-study="v-available"]').waitFor();
@@ -137,4 +144,23 @@ module.exports=async({page,context,act,nav,state,store,quiz})=>{
   const matches=large.personalVocab.items.filter(item=>[item.word,item.zh,item.ja,item.pos].some(text=>text.toLowerCase().includes('請求')));
   assert.deepEqual(composition.after,{value:'請求',focused:true,cards:Math.min(50,matches.length)});assert(composition.trailingSame,'the trailing input event must not redraw the committed composition again');
   const unchanged=await state();assert.deepEqual(unchanged.personalVocab,largeSaved.personalVocab);assert.deepEqual(unchanged.words,largeSaved.words);assert.equal(unchanged.xp,largeSaved.xp);assert.equal(unchanged.stage,largeSaved.stage);
+
+  // Undoing a collection right away also drops the untouched word record the
+  // first tap created; answered words keep their progress.
+  const toggleState=await state();toggleState.personalVocab={version:1,items:[],run:null};toggleState.words={};
+  toggleState.session={mode:'vocab',title:'收藏切换',items:[{id:'v-available',mode:'vocab',format:'english'}],index:0,right:0,gain:0,elapsed:0,selected:null,intro:false,timed:false};
+  await store(toggleState);await act('resume');await act('unknown');
+  await page.locator('[data-fold=options]').first().evaluate(d=>{d.open=true;});
+  const distractor=page.locator('.option-detail').filter({hasNot:page.locator('.option-result.is-correct')}).locator('[data-act=option-collect]').first();
+  await distractor.waitFor({state:'attached'});
+  await page.locator('[data-fold=options] .option-detail').evaluateAll(ds=>ds.forEach(d=>{d.open=true}));
+  await distractor.click();
+  await page.waitForFunction(()=>JSON.parse(localStorage.getItem('sprout-isle.save')).personalVocab.items.length===1);
+  const added=await state(),wordId=added.personalVocab.items[0].wordId;
+  assert(wordId&&added.words[wordId],'collecting an unstudied card schedules it');
+  await distractor.click();
+  await page.waitForFunction(()=>JSON.parse(localStorage.getItem('sprout-isle.save')).personalVocab.items.length===0);
+  const undone=await state();
+  assert.equal(undone.words[wordId],undefined,'an immediate undo leaves no trace in word progress');
+  assert(undone.words['v-available'],'the answered word keeps its progress');
 };

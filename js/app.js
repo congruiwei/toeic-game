@@ -1,4 +1,4 @@
-import {collectExpression,beginExpressions,rateExpression} from './expressions.js';
+import {collectExpression,removeExpression,beginExpressions,rateExpression} from './expressions.js';
 import {playReadAloud,stopReadAloud} from './read-aloud.js';
 import {syncPersonalVocab,collectPersonalWord,beginPersonalVocab,flipPersonalWord,ratePersonalWord,removePersonalWord,personalVocabView,appendPersonalVocab} from './personal-vocab.js';
 import {speakJapanese,japaneseVoices} from './japanese-audio.js';
@@ -216,6 +216,17 @@ function home() {
 let translationModule, translationRuntime, translationRetry=0;
 let optionModule;
 const optionPanels=new WeakMap();
+// Word records that a collect tap created on this visit. Tapping again right away
+// is an undo, so such an untouched record goes too; otherwise progress stays.
+const freshlyCollected=new Set();
+function uncollectPersonalWord(key){
+  const wordId=s.personalVocab?.items.find(item=>item.key===key)?.wordId;
+  if(!removePersonalWord(s,key))return false;
+  const word=wordId&&s.words?.[wordId];
+  if(word&&freshlyCollected.has(wordId)&&!word.tries&&!word.right&&!(word.fsrs?.reps>0))delete s.words[wordId];
+  if(wordId)freshlyCollected.delete(wordId);
+  return true;
+}
 function optionUI(){
   if(!document.querySelector('link[data-option-style]')){const link=document.createElement('link');link.rel='stylesheet';link.href='./option-details.css';link.dataset.optionStyle='';link.onerror=()=>link.remove();document.head.append(link);}
   return optionModule??=import('./option-details.js').catch(error=>{optionModule=null;throw error;});
@@ -864,8 +875,12 @@ document.addEventListener('click', async (e) => {
     const row=host.humorRow; if(!row)return;
     if(a==='humor-ja'){stopReplay();speakJapanese(row.ja,s.settings,toast,{key:row.key,bank:'vocab'});return;}
     try {
-      if(collectExpression(s,{id:row.id,key:row.key,text:row.en,bank:'vocab'},row.zh,row.ja)&&save())toast('已收藏到表达本');
-      el.disabled=true;el.textContent='已收藏';
+      const saved=s.expressions?.items.some(item=>item.key===row.key);
+      if(saved?removeExpression(s,row.key):collectExpression(s,{id:row.id,key:row.key,text:row.en,bank:'vocab'},row.zh,row.ja)){
+        if(save())toast(saved?'已取消收藏':'已收藏到表达本，再点一次可取消');
+      }
+      const now=Boolean(s.expressions?.items.some(item=>item.key===row.key));
+      el.setAttribute('aria-pressed',String(now));el.textContent=now?'★ 已收藏':'☆ 收藏到表达本';
     } catch(error){toast(error.message);}
     return;
   }
@@ -903,13 +918,20 @@ document.addEventListener('click', async (e) => {
       if(!lexeme.wordId)return;
       try{await loadBank(['vocab']);const word=catalog.get(lexeme.wordId);if(word?.ref.mode==='vocab'&&host.isConnected)modal(wordDetailView(word.data),'word-detail');}catch{toast('词卡暂未下载，联网后请重试。');}
     }else try{
-      const result=collectPersonalWord(s,lexeme,{ref:current.details.ref,context:current.details.context,option:option.text});
+      const key=lexeme.wordId||'personal-'+lexeme.id;
+      const saved=Boolean(s.personalVocab?.items.some(item=>item.key===key));
+      if(saved)uncollectPersonalWord(key);
+      else{
+        const fresh=Boolean(lexeme.wordId)&&!s.words?.[lexeme.wordId];
+        if(collectPersonalWord(s,lexeme,{ref:current.details.ref,context:current.details.context,option:option.text}).added&&fresh)freshlyCollected.add(lexeme.wordId);
+      }
       if(save()){
+        const ui=await optionUI(),now=!saved;
         for(const button of host.querySelectorAll('[data-act="option-collect"]')){
           const item=current.details.options[Number(button.dataset.optionIndex)]?.lexemes[Number(button.dataset.lexemeIndex)];
-          if(item&&(item.wordId||'personal-'+item.id)===result.item.key){button.disabled=true;button.textContent='已收藏 · '+item.word+(item.sense?'（'+item.sense+'）':'（'+item.pos+'）');}
+          if(item&&(item.wordId||'personal-'+item.id)===key){button.setAttribute('aria-pressed',String(now));button.innerHTML=ui.collectLabel(item,now);}
         }
-        toast(result.added?'已加入我的单词本，复习时间已安排':'这个词已经收藏过了');}
+        toast(saved?'已从我的单词本移除':'已加入我的单词本，再点一次可取消');}
     }catch(error){toast(error.message);}
     return;
   }
@@ -923,7 +945,7 @@ document.addEventListener('click', async (e) => {
   if(a==='personal-start'&&page==='personal'){if(beginPersonalVocab(s,el.dataset.direction)&&save()){personalPractice=true;render();}return;}
   if(a==='personal-flip'&&page==='personal'){if(flipPersonalWord(s)&&save())render();return;}
   if(a==='personal-rate'&&page==='personal'){if(ratePersonalWord(s,Number(el.dataset.grade))&&save())render();return;}
-  if(a==='personal-remove'&&page==='personal'){if(removePersonalWord(s,el.dataset.key)&&save())render();return;}
+  if(a==='personal-remove'&&page==='personal'){if(uncollectPersonalWord(el.dataset.key)&&save())render();return;}
   if(a==='personal-speak'&&page==='personal'){
     const item=s.personalVocab.items.find(item=>item.key===el.dataset.key);if(!item)return;
     const language=el.dataset.language,run=s.personalVocab.run;
@@ -979,9 +1001,12 @@ document.addEventListener('click', async (e) => {
       const unit=ui.unitsForPanel(panel).find(unit=>unit.key===el.dataset.key&&unit.bank===el.dataset.bank&&unit.kind==='sentence');
       if(!unit)return;
       const {translated}=await import('./translations.js');if(!translationAllowed(panel))return;
-      if(collectExpression(s,unit,translated(unit.bank,unit.key,'zh'),translated(unit.bank,unit.key,'ja'))&&save()){
-        for(const button of document.querySelectorAll('[data-act=collect-expression]'))if(button.dataset.key===unit.key){button.textContent='已收藏';button.disabled=true;}
-        toast('已收藏到表达本');
+      const saved=Boolean(s.expressions?.items.some(item=>item.key===unit.key));
+      if((saved?removeExpression(s,unit.key):collectExpression(s,unit,translated(unit.bank,unit.key,'zh'),translated(unit.bank,unit.key,'ja')))&&save()){
+        for(const button of document.querySelectorAll('[data-act=collect-expression]'))if(button.dataset.key===unit.key)ui.setExpressionButton(button,!saved);
+        // The humor sentence row shows the same bookmark.
+        for(const button of document.querySelectorAll('[data-act=humor-collect]'))if(button.closest('[data-humor-id]')?.humorRow?.key===unit.key){button.setAttribute('aria-pressed',String(!saved));button.textContent=!saved?'★ 已收藏':'☆ 收藏到表达本';}
+        toast(saved?'已取消收藏':'已收藏到表达本，再点一次可取消');
       }
     }catch(error){toast(error.message);}
     return;
@@ -996,6 +1021,9 @@ document.addEventListener('click', async (e) => {
     const run=s.expressions?.run;
     if(run&&run.index<run.keys.length){run.flipped=true;if(save())render();}
     return;
+  }
+  if(a==='expression-remove'&&page==='expressions'&&!expressionPractice){
+    if(removeExpression(s,el.dataset.key)&&save()){toast('已取消收藏');render();}return;
   }
   if(a==='expression-rate'&&page==='expressions'){
     if(rateExpression(s,Number(el.dataset.grade))&&save())render();return;

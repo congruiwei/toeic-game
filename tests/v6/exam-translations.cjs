@@ -85,7 +85,7 @@ module.exports = async ({page, nav, act, state, store}) => {
       JSON.parse(localStorage.getItem('sprout-isle.save')).expressions.items.length === count, collected);
     const saved = (await state()).expressions.items.find(item => item.key === snapshot.key);
     for (const field of ['key','bank','en','zh','ja']) assert.equal(saved[field], snapshot[field]);
-    assert.equal(await collect.textContent(), '已收藏');
+    assert.equal(await collect.textContent(), '★ 已收藏');assert.equal(await collect.getAttribute('aria-pressed'), 'true');
     await detail.locator(':scope > summary').click();
   }
   const after = await state();
@@ -103,6 +103,6 @@ module.exports = async ({page, nav, act, state, store}) => {
   await card.locator(':scope > summary').click();
   await firstPanel.locator('.translation-line [lang=ja]').first().waitFor();
   const same = firstPanel.locator(`[data-act=collect-expression][data-key="${after.expressions.items[0].key}"]`);
-  assert.equal(await same.textContent(), '已收藏');
-  assert.equal(await same.isDisabled(), true);
+  assert.equal(await same.textContent(), '★ 已收藏');assert.equal(await same.getAttribute('aria-pressed'), 'true');
+  assert.equal(await same.isDisabled(), false, 'a saved bookmark stays tappable so it can be undone');
 };

@@ -34,7 +34,15 @@ module.exports=async({page,state,store,act,nav})=>{
   await host.locator('[data-act=humor-collect]').click();
   const saved=(await state()).expressions.items.find(row=>row.key===key);
   assert(saved);assert.deepEqual({en:saved.en,zh:saved.zh,ja:saved.ja},expected);
-  assert(await host.locator('[data-act=humor-collect]').isDisabled());
+  const toggle=host.locator('[data-act=humor-collect]');
+  assert.equal(await toggle.getAttribute('aria-pressed'),'true');assert(!await toggle.isDisabled(),'a saved bookmark can be tapped again');
+  // A second tap removes the bookmark; a third restores it.
+  await toggle.click();
+  assert.equal(await toggle.getAttribute('aria-pressed'),'false');
+  assert(!(await state()).expressions.items.some(row=>row.key===key));
+  await toggle.click();
+  assert.equal(await toggle.getAttribute('aria-pressed'),'true');
+  assert((await state()).expressions.items.some(row=>row.key===key));
   await nav('library');
   const card=page.locator('details.lib-card[open] .word-humor').first();
   await card.locator('blockquote').waitFor();assert(await card.getByRole('heading',{name:'职场趣句'}).isVisible());

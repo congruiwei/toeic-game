@@ -1,6 +1,6 @@
 import test from 'node:test';import assert from 'node:assert/strict';
 import {fresh} from '../js/state.js';
-import {collectExpression,beginExpressions,rateExpression,migrateExpressions,expressionStats} from '../js/expressions.js';
+import {collectExpression,removeExpression,beginExpressions,rateExpression,migrateExpressions,expressionStats} from '../js/expressions.js';
 const unit={key:'p2-010/options/1/0',id:'p2-010',bank:'part2',text:"I'll get back to you."};
 test('collected sentence is a portable trilingual snapshot with duplicate protection',()=>{
  const s=fresh();assert(collectExpression(s,unit,'我会再联系您。','折り返しご連絡いたします。',100));
@@ -111,4 +111,22 @@ test('both front faces hide the other two languages; flipped views escape all sn
   assert(!back.includes('<send>'));assert(!back.includes('<請求書>'));assert.equal((back.match(/data-act="expression-rate"/g)||[]).length,4);
  }
  assert.match(expressionReport(s),/收藏 1 · 已掌握 0/);
+});
+test('a second tap removes a bookmark and keeps any running review valid',()=>{
+ const units=['a','b','c'].map(k=>({key:'p2-010/options/'+k,id:'p2-010',bank:'part2',text:'Line '+k+'.'}));
+ const s=fresh();for(const u of units)collectExpression(s,u,'中文','日本語',100);
+ assert(!removeExpression(s,'p2-010/options/zzz'),'unknown keys change nothing');
+ assert(beginExpressions(s,'ja-en',100));s.expressions.run.index=1;s.expressions.run.flipped=true;
+ // Removing the card under review moves on without a stale flipped answer.
+ assert(removeExpression(s,'p2-010/options/b'));
+ assert.deepEqual(s.expressions.run.keys,['p2-010/options/a','p2-010/options/c']);
+ assert.equal(s.expressions.run.index,1);assert.equal(s.expressions.run.flipped,false);
+ // Removing an earlier card keeps the same current card.
+ assert(removeExpression(s,'p2-010/options/a'));assert.equal(s.expressions.run.index,0);
+ assert.equal(s.expressions.run.keys[0],'p2-010/options/c');
+ migrateExpressions(s);
+ assert(removeExpression(s,'p2-010/options/c'));assert.equal(s.expressions.run,null);
+ assert.equal(s.expressions.items.length,0);migrateExpressions(s);
+ // Collecting again after removal starts fresh.
+ assert(collectExpression(s,units[0],'中文','日本語',200));assert.equal(s.expressions.items[0].addedAt,200);
 });
