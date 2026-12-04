@@ -63,7 +63,9 @@ for i in "${!PARTS[@]}"; do
 done
 rm -f "${TOKENS}".part-*.json
 run "2/5 识别检查（Whisper）" "${PY}" scripts/audit-bank-audio.py --workdir "${WORK}" --threads "${THREADS}" --tokens-file "${TOKENS}"
-run "3/5 有差异的放慢重录" "${PY}" scripts/retry-bank-audio.py --workdir "${WORK}" --threads "${THREADS}" --tokens-file "${TOKENS}" --wait --stream-retries
+# Scope the retake to this batch. Without --allow-incomplete the retry first
+# re-audits the whole bank, which re-judges older evidence outside this batch.
+run "3/5 有差异的放慢重录" "${PY}" scripts/retry-bank-audio.py --workdir "${WORK}" --threads "${THREADS}" --tokens-file "${TOKENS}" --allow-incomplete --stream-retries
 run "4/5 同步清单" "${PY}" scripts/generate-bank-audio.py --workdir "${WORK}" --sync-only
 say "4/5 复听队列"
 node scripts/build-review-queue.mjs >> "${LOG}" 2>&1 || say "复听队列没有重建（见日志末尾），继续校验"
