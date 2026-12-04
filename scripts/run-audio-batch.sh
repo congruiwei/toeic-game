@@ -65,7 +65,8 @@ rm -f "${TOKENS}".part-*.json
 run "2/5 识别检查（Whisper）" "${PY}" scripts/audit-bank-audio.py --workdir "${WORK}" --threads "${THREADS}" --tokens-file "${TOKENS}"
 run "3/5 有差异的放慢重录" "${PY}" scripts/retry-bank-audio.py --workdir "${WORK}" --threads "${THREADS}" --tokens-file "${TOKENS}" --wait --stream-retries
 run "4/5 同步清单" "${PY}" scripts/generate-bank-audio.py --workdir "${WORK}" --sync-only
-run "4/5 复听队列" node scripts/build-review-queue.mjs
+say "4/5 复听队列"
+node scripts/build-review-queue.mjs >> "${LOG}" 2>&1 || say "复听队列没有重建（见日志末尾），继续校验"
 say "5/5 校验"
 if node scripts/validate-bank-audio.mjs >> "${LOG}" 2>&1; then say "校验通过"; else say "校验没有通过（见日志末尾）"; fi
 node -e 'const v=require("./data/audio/validation.json");console.log(JSON.stringify({ok:v.ok,required:v.required,generated:v.generated,audited:v.audited,unresolved:v.unresolved,errors:(v.errors||[]).length}))' >> "${STATUS}" 2>/dev/null
