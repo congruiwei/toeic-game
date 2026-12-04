@@ -383,4 +383,6 @@ node scripts/validate-bank-audio.mjs --strict-quality
 caffeinate -dimsu bash scripts/run-audio-batch.sh docs/audio-pending-2026-12.txt
 ```
 
-脚本依次执行：确认工作区干净、确认 `data/audio/source.json` 与题库一致、Kokoro 生成、Whisper 识别（批筛查 + 逐文件复核）、差异键放慢重录与再识别、同步索引、重建复听队列和默认校验。进度写在 `$TOEIC_TTS_DIR/batch-status.txt`，完整输出在 `$TOEIC_TTS_DIR/logs/batch-<清单名>.log`。它不提交也不推送；检查结果后再提交。早先运行留下的 `bank-processes.json` 只在其中的录音进程确实已结束时才改名存档。
+脚本依次执行：确认工作区干净（中断后只剩录音改动时接着做）、确认 `data/audio/source.json` 与题库一致、Kokoro 分组生成、Whisper small 识别（批筛查 + 逐文件复核）、本批差异键放慢重录与再识别、仍有差异的键用 `whisper-large-v3-turbo` 逐文件强识别复查（复听页只收有强识别证据的录音）、同步索引、归档被替换的旧录音（先复制到 `$TOEIC_TTS_DIR/tmp/audio-history` 并核对 SHA，再从仓库移除）、重建复听队列和默认校验。校验结果另存为 `$TOEIC_TTS_DIR/tmp/batch-<清单名>-validation.json`。重试只处理清单内的键，不会重新评判其他题库的旧证据。进度写在 `$TOEIC_TTS_DIR/batch-status.txt`，完整输出在 `$TOEIC_TTS_DIR/logs/batch-<清单名>.log`。它不提交也不推送；检查结果后再提交。早先运行留下的 `bank-processes.json` 只在其中的录音进程确实已结束时才改名存档。
+
+归档索引 `archive.json` 以「原路径 + SHA」区分版本：同一朗读输入的新录音可能写回曾归档过的路径，两版的记录都保留。

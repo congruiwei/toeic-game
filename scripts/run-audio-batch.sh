@@ -1,6 +1,8 @@
 #!/bin/bash
 # Record one incremental batch end to end on the authoring Mac:
-#   Kokoro synthesis -> Whisper check -> one slower re-take for differences -> sync -> validate.
+#   Kokoro synthesis -> Whisper small check -> one slower re-take for differences
+#   -> large-v3-turbo recheck of what still differs -> sync, archive replaced takes,
+#   review queue -> validate.
 # Usage (from the repository root):
 #   caffeinate -dimsu bash scripts/run-audio-batch.sh docs/audio-pending-2026-12.txt
 # The token list holds one language:bank:key per line. Progress goes to
@@ -17,6 +19,7 @@ NAME="$(basename "${LIST}" .txt)"
 LOG="${WORK}/logs/batch-${NAME}.log"
 STATUS="${WORK}/batch-status.txt"
 TOKENS="${WORK}/tmp/batch-${NAME}-tokens.json"
+REVIEW="${WORK}/tmp/batch-${NAME}-review.json"
 export PATH="/usr/local/bin:/opt/homebrew/bin:${HOME}/.homebrew/bin:${PATH}"
 mkdir -p "${WORK}/logs" "${WORK}/tmp"
 say() { echo "$(date '+%Y-%m-%d %H:%M:%S') $*" | tee -a "${STATUS}"; }
@@ -59,17 +62,37 @@ node -e 'const fs=require("fs");const t=JSON.parse(fs.readFileSync(process.argv[
   for(let i=0;i*n<t.length;i++)fs.writeFileSync(`${process.argv[2]}-${String(i).padStart(3,"0")}.json`,JSON.stringify(t.slice(i*n,i*n+n)));' "${TOKENS}" "${TOKENS}.part" "${CHUNK:-100}" || fail "分组"
 PARTS=("${TOKENS}".part-*.json)
 for i in "${!PARTS[@]}"; do
-  run "1/5 生成录音（Kokoro）第 $((i+1)) / ${#PARTS[@]} 组" "${PY}" scripts/generate-bank-audio.py --workdir "${WORK}" --threads "${THREADS}" --tokens-file "${PARTS[$i]}"
+  run "1/6 生成录音（Kokoro）第 $((i+1)) / ${#PARTS[@]} 组" "${PY}" scripts/generate-bank-audio.py --workdir "${WORK}" --threads "${THREADS}" --tokens-file "${PARTS[$i]}"
 done
 rm -f "${TOKENS}".part-*.json
-run "2/5 识别检查（Whisper）" "${PY}" scripts/audit-bank-audio.py --workdir "${WORK}" --threads "${THREADS}" --tokens-file "${TOKENS}"
+run "2/6 识别检查（Whisper small）" "${PY}" scripts/audit-bank-audio.py --workdir "${WORK}" --threads "${THREADS}" --tokens-file "${TOKENS}"
 # Scope the retake to this batch. Without --allow-incomplete the retry first
 # re-audits the whole bank, which re-judges older evidence outside this batch.
-run "3/5 有差异的放慢重录" "${PY}" scripts/retry-bank-audio.py --workdir "${WORK}" --threads "${THREADS}" --tokens-file "${TOKENS}" --allow-incomplete --stream-retries
-run "4/5 同步清单" "${PY}" scripts/generate-bank-audio.py --workdir "${WORK}" --sync-only
-say "4/5 复听队列"
-node scripts/build-review-queue.mjs >> "${LOG}" 2>&1 || say "复听队列没有重建（见日志末尾），继续校验"
-say "5/5 校验"
-if node scripts/validate-bank-audio.mjs >> "${LOG}" 2>&1; then say "校验通过"; else say "校验没有通过（见日志末尾）"; fi
-node -e 'const v=require("./data/audio/validation.json");console.log(JSON.stringify({ok:v.ok,required:v.required,generated:v.generated,audited:v.audited,unresolved:v.unresolved,errors:(v.errors||[]).length}))' >> "${STATUS}" 2>/dev/null
+run "3/6 有差异的放慢重录" "${PY}" scripts/retry-bank-audio.py --workdir "${WORK}" --threads "${THREADS}" --tokens-file "${TOKENS}" --allow-incomplete --stream-retries
+
+# What still differs is rechecked with the stronger model, as earlier releases
+# were; the review page only lists recordings that have that stronger check.
+STRONG="$(node -e 'const fs=require("fs");const t=JSON.parse(fs.readFileSync(process.argv[1]));const out=[],banks=new Set(),audits={};
+  for(const token of t){const [language,bank,...rest]=token.split(":"),file=`data/audio/audit/${language}/${bank}.json`;
+    audits[file]??=JSON.parse(fs.readFileSync(file,"utf8"));
+    if(audits[file].records[rest.join(":")]?.status==="review"){out.push(token);banks.add(bank);}}
+  fs.writeFileSync(process.argv[2],JSON.stringify(out));console.log([out.length,...banks].join(" "))' "${TOKENS}" "${REVIEW}")" || fail "挑出需要复查的录音"
+STRONG_COUNT="${STRONG%% *}"
+if [ "${STRONG_COUNT}" -gt 0 ]; then
+  STRONG_BANKS="${STRONG#* }"
+  # shellcheck disable=SC2086 # one argument per bank name
+  run "4/6 强模型复查（large-v3-turbo）${STRONG_COUNT} 条" "${PY}" scripts/audit-bank-audio.py --workdir "${WORK}" --threads "${THREADS}" --model whisper-large-v3-turbo --individual-only --tokens-file "${REVIEW}" --banks ${STRONG_BANKS}
+else
+  say "4/6 没有需要强模型复查的录音"
+fi
+
+run "5/6 同步清单" "${PY}" scripts/generate-bank-audio.py --workdir "${WORK}" --sync-only
+# Replaced first takes are copied to ${WORK}/tmp/audio-history, verified, and
+# only then removed from the repository; publication validation requires it.
+run "5/6 归档被替换的旧录音" node scripts/archive-bank-audio-history.mjs --apply
+run "5/6 复听队列" node scripts/build-review-queue.mjs
+say "6/6 校验"
+RESULT="${WORK}/tmp/batch-${NAME}-validation.json"
+if node scripts/validate-bank-audio.mjs > "${RESULT}" 2>> "${LOG}"; then say "校验通过"; else say "校验没有通过（见 ${RESULT}）"; fi
+node -e 'const v=JSON.parse(require("fs").readFileSync(process.argv[1],"utf8"));console.log(JSON.stringify({ok:v.ok,required:v.required,generated:v.generated,audited:v.audited,unresolved:v.unresolved,errors:(v.errors||[]).length}))' "${RESULT}" | tee -a "${STATUS}"
 say "DONE（还没有提交，等 Claude 检查）"
