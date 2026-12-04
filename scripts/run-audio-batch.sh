@@ -19,15 +19,21 @@ STATUS="$WORK/batch-status.txt"
 TOKENS="$WORK/tmp/batch-$NAME-tokens.json"
 export PATH="/usr/local/bin:/opt/homebrew/bin:$HOME/.homebrew/bin:$PATH"
 mkdir -p "$WORK/logs" "$WORK/tmp"
-: > "$STATUS"
 say() { echo "$(date '+%Y-%m-%d %H:%M:%S') $*" | tee -a "$STATUS"; }
 fail() { say "FAILED: $*"; say "详细信息在 $LOG"; exit 1; }
 run() { local label="$1"; shift; say "$label"; "$@" >> "$LOG" 2>&1 || fail "$label"; }
 
-say "START $NAME (threads $THREADS)"
-[ -x "$PY" ] || fail "找不到录音环境 $PY"
-command -v node >/dev/null || fail "找不到 node"
-[ -z "$(git status --porcelain)" ] || { git status --short | head -20 | tee -a "$STATUS"; fail "仓库里有没提交的改动，先处理再录"; }
+[ -x "$PY" ] || { echo "找不到录音环境 $PY"; exit 1; }
+command -v node >/dev/null || { echo "找不到 node"; exit 1; }
+# A batch interrupted part-way leaves only audio and its indexes changed: resume it.
+CHANGED="$(git status --porcelain)"
+if [ -z "$CHANGED" ]; then
+  : > "$STATUS"; say "START $NAME (threads $THREADS)"
+elif ! printf '%s\n' "$CHANGED" | grep -qvE '^.. "?(audio/|data/audio/)'; then
+  say "RESUME $NAME：接着上次没录完的部分 (threads $THREADS)"
+else
+  git status --short | head -20 | tee -a "$STATUS"; fail "仓库里有录音以外的改动，先处理再录"
+fi
 
 # Earlier writer records describe finished runs. Refuse only if one of those
 # scripts is really still running; otherwise archive the stale record.
@@ -47,7 +53,15 @@ say "清单 $(node -e 'console.log(JSON.parse(require("fs").readFileSync(process
 run "检查来源清单" node scripts/build-audio-source.mjs --output "$WORK/tmp/batch-source-check.json"
 cmp -s "$WORK/tmp/batch-source-check.json" data/audio/source.json || fail "data/audio/source.json 与题库不一致"
 
-run "1/5 生成录音（Kokoro）" "$PY" scripts/generate-bank-audio.py --workdir "$WORK" --threads "$THREADS" --tokens-file "$TOKENS"
+# A long-lived generator process slows down as it runs, so record in chunks,
+# each in a fresh process. Finished clips are reused instantly on the next pass.
+node -e 'const fs=require("fs");const t=JSON.parse(fs.readFileSync(process.argv[1]));const n=Number(process.argv[3]);
+  for(let i=0;i*n<t.length;i++)fs.writeFileSync(`${process.argv[2]}-${String(i).padStart(3,"0")}.json`,JSON.stringify(t.slice(i*n,i*n+n)));' "$TOKENS" "$TOKENS.part" "${CHUNK:-100}" || fail "分组"
+PARTS=("$TOKENS".part-*.json)
+for i in "${!PARTS[@]}"; do
+  run "1/5 生成录音（Kokoro）第 $((i+1)) / ${#PARTS[@]} 组" "$PY" scripts/generate-bank-audio.py --workdir "$WORK" --threads "$THREADS" --tokens-file "${PARTS[$i]}"
+done
+rm -f "$TOKENS".part-*.json
 run "2/5 识别检查（Whisper）" "$PY" scripts/audit-bank-audio.py --workdir "$WORK" --threads "$THREADS" --tokens-file "$TOKENS"
 run "3/5 有差异的放慢重录" "$PY" scripts/retry-bank-audio.py --workdir "$WORK" --threads "$THREADS" --tokens-file "$TOKENS" --wait --stream-retries
 run "4/5 同步清单" "$PY" scripts/generate-bank-audio.py --workdir "$WORK" --sync-only
