@@ -64,7 +64,12 @@ if(!checked.ok)throw Error('Final coverage/provenance validation failed: '+check
 manifest=await read(path.join(root,'data/audio/manifest.json'),{});
 const active=new Set();for(const meta of manifest.packs){const pack=await read(path.join(root,meta.src),{});for(const clip of Object.values(pack.clips))active.add(clip.src);}
 const archiveDir=path.join(work,'tmp/audio-history');await fs.mkdir(archiveDir,{recursive:true});
-const archive=await read(path.join(root,'data/audio/archive.json'),{version:1,files:[]});const archived=new Map(archive.files.map(row=>[row.formerSrc,row]));
+const archive=await read(path.join(root,'data/audio/archive.json'),{version:1,files:[]});
+// The generator names a file by its input, so a later retake of the same input
+// can reuse an archived path with new bytes. Key each copy by path AND content
+// so the earlier version's record is kept instead of being overwritten.
+const archiveKey=(src,digest)=>src+'|'+digest;
+const archived=new Map(archive.files.map(row=>[archiveKey(row.formerSrc,row.sha256),row]));
 const metadataArchived=new Map((archive.metadataFiles||[]).map(row=>[row.formerSrc+'|'+row.sha256,row]));
 for(const src of checked.orphanFiles){
   if(active.has(src))throw Error('Refusing to archive an active media file');
@@ -72,7 +77,7 @@ for(const src of checked.orphanFiles){
   await fs.writeFile(target,bytes);const copied=await fs.readFile(target);
   if(copied.length!==bytes.length||sha(copied)!==digest)throw Error('Archive verification failed for '+src);
   let metadata={};try{metadata=m4aMetadata(bytes);}catch(e){metadata={containerError:e.message};}
-  archived.set(src,{formerSrc:src,sha256:digest,bytes:bytes.length,duration:metadata.duration??null,containerError:metadata.containerError,copyVerified:true,published:false});
+  archived.set(archiveKey(src,digest),{formerSrc:src,sha256:digest,bytes:bytes.length,duration:metadata.duration??null,containerError:metadata.containerError,copyVerified:true,published:false});
 }
 const metadataToRemove=[];
 await fs.mkdir(path.join(archiveDir,'metadata'),{recursive:true});
@@ -91,7 +96,7 @@ const retries=await read(path.join(root,'data/audio/retries.json'),{version:1,re
 for(const entry of [...Object.values(retries.records),...(retries.archivedCases||[])]){
   for(const version of [entry.initial,...(entry.priorRetries||[]),entry.retry,...(entry.failedRecognitionAttempts||[])]){
     const clip=version?.clip;if(!clip||active.has(clip.src))continue;
-    const record=archived.get(clip.src);
+    const record=archived.get(archiveKey(clip.src,clip.sha256));
     if(!record||record.sha256!==clip.sha256||record.bytes!==clip.bytes)throw Error('Cannot bind archived historical audio '+entry.token);
     version.archive={published:false,sha256:record.sha256,bytes:record.bytes,copyVerified:true};
   }
@@ -105,7 +110,7 @@ if(quality){
     if(row.repair?.complete!==true||row.repair.disposition!=='system-fallback')continue;
     for(const version of [row.repair.original,row.repair.candidate]){
       const clip=version?.clip;if(!clip||active.has(clip.src))continue;
-      const record=archived.get(clip.src);
+      const record=archived.get(archiveKey(clip.src,clip.sha256));
       if(!record||record.sha256!==clip.sha256||record.bytes!==clip.bytes)throw Error('Cannot bind archived system-fallback evidence '+row.token);
       version.archive={published:false,sha256:record.sha256,bytes:record.bytes,copyVerified:true};
     }

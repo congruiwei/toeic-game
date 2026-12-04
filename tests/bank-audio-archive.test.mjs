@@ -132,6 +132,26 @@ test('apply verifies external copies, annotates every history variant, and publi
  const validation=run(f,['scripts/validate-bank-audio.mjs'],{cwd:publicClone});succeeded(validation);const report=JSON.parse(validation.stdout);assert.equal(report.ok,true);assert.equal(report.historicalFiles,2);assert.deepEqual(report.orphanFiles,[]);assert.deepEqual(report.unexpectedMetadataFiles,[]);
 });
 
+test('a retake that reuses an archived path keeps both archived versions bound',syncRequired,async t=>{
+ const f=await fixture(t),other=await media(f,12),earlier=await media(f,13);
+ // The earlier version was archived by a previous cleanup; a new retake of the same input then wrote different bytes to the same path.
+ const newer=m4a(14),later={...earlier,sha256:hash(newer),bytes:newer.length};await fs.writeFile(path.join(f.repo,earlier.src),newer);
+ await fs.unlink(path.join(f.repo,other.src));const otherBytes=m4a(12);await fs.writeFile(path.join(f.repo,other.src),otherBytes);
+ const previous={formerSrc:earlier.src,sha256:earlier.sha256,bytes:earlier.bytes,duration:1.234,copyVerified:true,published:false};
+ await write(path.join(f.repo,'data/audio/archive.json'),{version:1,location:'fixture',files:[previous],metadataFiles:[]});
+ const old=history(other,earlier);old.retry.archive={published:false,sha256:earlier.sha256,bytes:earlier.bytes,copyVerified:true};
+ await write(path.join(f.repo,'data/audio/retries.json'),{version:1,records:{retired:history(other,later)},archivedCases:[old]});
+ const result=run(f,['scripts/archive-bank-audio-history.mjs','--apply']);succeeded(result);
+ const archive=await json(path.join(f.repo,'data/audio/archive.json'));
+ assert.deepEqual(archive.files.map(row=>row.formerSrc+'|'+row.sha256).sort(),[earlier.src+'|'+earlier.sha256,earlier.src+'|'+later.sha256,other.src+'|'+other.sha256].sort());
+ assert.deepEqual(archive.files.find(row=>row.sha256===earlier.sha256),previous,'the earlier archive record is kept as it was');
+ assert.equal(hash(await fs.readFile(path.join(f.work,'tmp/audio-history',later.sha256+'.m4a'))),later.sha256);
+ await assert.rejects(fs.access(path.join(f.repo,earlier.src)),{code:'ENOENT'});
+ const saved=await json(path.join(f.repo,'data/audio/retries.json'));
+ for(const item of [...Object.values(saved.records),...saved.archivedCases])for(const v of [item.initial,item.retry])assert.deepEqual(v.archive,{published:false,sha256:v.clip.sha256,bytes:v.clip.bytes,copyVerified:true});
+ assert.equal((await json(path.join(f.repo,'data/audio/validation.json'))).ok,true);
+});
+
 test('a corrupted metadata copy aborts before deleting the original duplicate or temporary file',syncRequired,async t=>{
  const f=await fixture(t),unexpected=await extraMetadata(f);
  const before=new Map(await Promise.all(unexpected.map(async src=>[src,hash(await fs.readFile(path.join(f.repo,src)))])));
