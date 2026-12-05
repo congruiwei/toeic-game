@@ -13,7 +13,7 @@ const once = (text, part) => text.indexOf(part) >= 0 && text.indexOf(part) === t
 export const marked = text => text.replace(/\[([^\[\]]*)\]/g, '$1');
 const marksOK = text => /^[^\[\]]*(\[[^\[\]]+\][^\[\]]*)*$/.test(text);
 // Dictionary-style IPA as shown to the learner; the recording script converts it.
-const ipaOK = x => typeof x === 'string' && /^[ˈˌ ]*(?:(?:eɪ|aɪ|aʊ|ɔɪ|oʊ|dʒ|tʃ|[bdfhijklmnprstuvwzæɑɔəɛɜɪʊʌðŋgθʃʒɾ])[ˈˌ ]*)+$/.test(x);
+const ipaOK = x => typeof x === 'string' && /^[ˈˌ ]*(?:(?:eɪ|aɪ|aʊ|ɔɪ|oʊ|dʒ|tʃ|[bdfhijklmnprstuvwzæɑɔəɛɜɪʊʌðŋgθʃʒɾʔ])[ˈˌ ]*)+$/.test(x);
 
 export function validSoundsBank(data) {
   if (!record(data) || data.version !== 1 || !Array.isArray(data.types) || !Array.isArray(data.items) || !data.items.length) return false;

@@ -26,6 +26,8 @@ class Conversion(unittest.TestCase):
         self.assertEqual(mod.ipa_to_misaki('əˈnaʊər'), 'ənˈWəɹ')
         self.assertEqual(mod.ipa_to_misaki('aɪv ˈgɑɾə'), 'Iv ɡˈɑTə')
         self.assertEqual(mod.ipa_to_misaki('ˌɪnərˈnæʃənl'), 'ˌɪnəɹnˈæʃənl')
+        self.assertEqual(mod.ipa_to_misaki('ˈkænʔ'), 'kˈænʔ')
+        self.assertEqual(mod.ipa_to_misaki('ˌræˈnaʊɾə'), 'ɹˌænˈWTə')
 
     def test_bad_input_is_refused(self):
         for bad in ['ˈ', 'dˈ ə', 'kæt!', 'ˈxə']:

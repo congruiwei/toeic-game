@@ -28,7 +28,8 @@ CAREFUL_SPEED = 0.85
 PAIRS = (('eɪ', 'A'), ('aɪ', 'I'), ('aʊ', 'W'), ('ɔɪ', 'Y'), ('oʊ', 'O'), ('dʒ', 'ʤ'), ('tʃ', 'ʧ'))
 SINGLE = {'ɾ': 'T', 'r': 'ɹ', 'g': 'ɡ'}
 VOWELS = set('iuæɑɔəɛɜɪʊʌAIWYO')
-MISAKI = set('bdfhijklmnpstuvwzæɑɔəɛɜɪʊʌðŋɡθʃʒʤʧɹAIWYOTᵊ ˈˌ')
+# ʔ is in the Kokoro vocabulary though misaki never writes it: an unreleased final t.
+MISAKI = set('bdfhijklmnpstuvwzæɑɔəɛɜɪʊʌðŋɡθʃʒʤʧɹAIWYOTᵊʔ ˈˌ')
 
 
 def ipa_to_misaki(ipa):
