@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "id": "ea1de02d5e1369ba842166a1f58cbdbf9eacd675d5cf539cc9b065fd0391a8c1",
+  "language": "en",
+  "generation": {
+    "model": "whisper-small",
+    "modelSha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+    "device": "cpu",
+    "computeType": "int8",
+    "packages": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1"
+    },
+    "beamSize": 1,
+    "conditionOnPreviousText": false,
+    "prompt": null,
+    "vadFilter": false,
+    "wordTimestamps": true,
+    "batchSeconds": 24,
+    "leadingPadSeconds": 0.4,
+    "gapSeconds": 0.6,
+    "boundaryToleranceSeconds": 0.12,
+    "assignment": "word-midpoint-in-actual-file-offset; strict-exact-v1"
+  },
+  "duration": 9.541437499999999,
+  "elapsedSeconds": 2.018,
+  "inputs": [
+    {
+      "offset": 0.4,
+      "end": 2.2346875,
+      "sha256": "d71ce1bcc4d686b4d8961aedef634037e3ec0cf371a63d728bad2dd1412ee210",
+      "src": "./audio/generated/en/am_puck/b7e0e421fe0ec9a7ace5db892ec60851.m4a"
+    },
+    {
+      "offset": 2.8346875000000002,
+      "end": 4.541375,
+      "sha256": "26dc454915d10b1fd7d908eabe282566aa903039f25efc5bea41009c12adb975",
+      "src": "./audio/generated/en/am_puck/f7da96e7052582dac03154d8c4a7f08f.m4a"
+    },
+    {
+      "offset": 5.141375,
+      "end": 6.8480625,
+      "sha256": "8d65fcda2948783754703494ba8a49fbea73fb7d9c7a6445e28c1d520e5ade12",
+      "src": "./audio/generated/en/af_bella/0c7745940cb0f4c09bade6bdd221a783.m4a"
+    },
+    {
+      "offset": 7.4480625,
+      "end": 8.9414375,
+      "sha256": "2528bb0b8e4e41be5b4c6690d2a3a1119b4fda8321bbf0d40e189ae6f0131fa1",
+      "src": "./audio/generated/en/af_bella/f346ecb91cc1a65275aaac6c12b4c9f5.m4a"
+    }
+  ],
+  "words": [
+    {
+      "word": " Did",
+      "start": 0.0,
+      "end": 0.58,
+      "probability": 0.8618676662445068
+    },
+    {
+      "word": " they",
+      "start": 0.58,
+      "end": 0.74,
+      "probability": 0.9923343062400818
+    },
+    {
+      "word": " hire",
+      "start": 0.74,
+      "end": 0.94,
+      "probability": 0.9987422823905945
+    },
+    {
+      "word": " a",
+      "start": 0.94,
+      "end": 1.12,
+      "probability": 0.9025759100914001
+    },
+    {
+      "word": " data",
+      "start": 1.12,
+      "end": 1.26,
+      "probability": 0.9868472218513489
+    },
+    {
+      "word": " analyst?",
+      "start": 1.26,
+      "end": 1.84,
+      "probability": 0.9947425127029419
+    },
+    {
+      "word": " I'm",
+      "start": 5.0,
+      "end": 5.42,
+      "probability": 0.9068685472011566
+    },
+    {
+      "word": " meeting",
+      "start": 5.42,
+      "end": 5.6,
+      "probability": 0.9964402318000793
+    },
+    {
+      "word": " a",
+      "start": 5.6,
+      "end": 5.8,
+      "probability": 0.9975630044937134
+    },
+    {
+      "word": " client",
+      "start": 5.8,
+      "end": 6.08,
+      "probability": 0.994574785232544
+    },
+    {
+      "word": " at",
+      "start": 6.08,
+      "end": 6.26,
+      "probability": 0.9956191182136536
+    },
+    {
+      "word": " noon.",
+      "start": 6.26,
+      "end": 6.48,
+      "probability": 0.9936426877975464
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.84,
+      "text": " Did they hire a data analyst?",
+      "avgLogprob": -0.23237046524882315,
+      "noSpeechProb": 0.044774383306503296
+    },
+    {
+      "start": 5.0,
+      "end": 6.48,
+      "text": " I'm meeting a client at noon.",
+      "avgLogprob": -0.23237046524882315,
+      "noSpeechProb": 0.044774383306503296
+    }
+  ]
+}

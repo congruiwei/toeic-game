@@ -1,0 +1,572 @@
+{
+  "version": 1,
+  "id": "6dd52d82113fe864e63ee147ffbe8a9200b4cea63eb89988f88370491980bfab",
+  "language": "en",
+  "generation": {
+    "model": "whisper-small",
+    "modelSha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+    "device": "cpu",
+    "computeType": "int8",
+    "packages": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1"
+    },
+    "beamSize": 1,
+    "conditionOnPreviousText": false,
+    "prompt": null,
+    "vadFilter": false,
+    "wordTimestamps": true,
+    "batchSeconds": 24,
+    "leadingPadSeconds": 0.4,
+    "gapSeconds": 0.6,
+    "boundaryToleranceSeconds": 0.12,
+    "assignment": "word-midpoint-in-actual-file-offset; strict-exact-v1"
+  },
+  "duration": 23.338812500000003,
+  "elapsedSeconds": 3.069,
+  "inputs": [
+    {
+      "offset": 0.4,
+      "end": 2.3626875,
+      "sha256": "1b0aad12d72a2e3ed184808a2d2bda7402c7bb375a8b98cdd6ee3eaef4ecca5c",
+      "src": "./audio/generated/en/am_puck/06af28b330389de52c2e8dbfbb6883fc.m4a"
+    },
+    {
+      "offset": 2.9626875,
+      "end": 4.7120625,
+      "sha256": "43b83d663e221ba11e934598a507bd0ae97188a1b077e19f620461e59210744b",
+      "src": "./audio/generated/en/af_bella/3bb9935e5c5163fe12f5dc955215f1c8.m4a"
+    },
+    {
+      "offset": 5.3120625,
+      "end": 7.01875,
+      "sha256": "e934976b72c173d8384d98bcfc31a31b057a432b03886619164bfe6017eaa160",
+      "src": "./audio/generated/en/af_bella/79b2433d4b29419a53b101e1c85d4608.m4a"
+    },
+    {
+      "offset": 7.6187499999999995,
+      "end": 9.5814375,
+      "sha256": "b5a3f64e0c4492f4eebdf0b470382d7ef1ae9261276434f3da264f98d58ed25d",
+      "src": "./audio/generated/en/af_heart/13193e88f2234fec616800f0c2d82d45.m4a"
+    },
+    {
+      "offset": 10.1814375,
+      "end": 12.016124999999999,
+      "sha256": "3b2b64480a2bac1f6e86a50bf690f21866d89509069233f8117ea6a14c52d966",
+      "src": "./audio/generated/en/af_heart/643da8899a65ca32f57c29f189033188.m4a"
+    },
+    {
+      "offset": 12.616124999999998,
+      "end": 14.536124999999998,
+      "sha256": "50da803c5b153740f8903e21e7cccdae848bc93167a34f78f8405681043277f3",
+      "src": "./audio/generated/en/am_puck/cca6dbe47014b68d536d64dc75581355.m4a"
+    },
+    {
+      "offset": 15.136124999999998,
+      "end": 16.800124999999998,
+      "sha256": "308e37b17dddf6ec59b3466875877a9eb41da25afb15409bb8418eca8db66bd1",
+      "src": "./audio/generated/en/am_puck/f55bc602146a2f0a2df3ec72d1f5ad5b.m4a"
+    },
+    {
+      "offset": 17.400125,
+      "end": 18.5948125,
+      "sha256": "a43d49b2efdefdc9ad12f107c22dcd0e10175e9b9b7b986106eeb1bf2462e354",
+      "src": "./audio/generated/en/af_bella/aa24e5c5b4c25eb290a456fc2570c722.m4a"
+    },
+    {
+      "offset": 19.1948125,
+      "end": 20.218812500000002,
+      "sha256": "c4d2f5a83d4723bdd2348bea8db6239e8cf93b0b398c06705bc9ae2b3e0036f3",
+      "src": "./audio/generated/en/af_bella/4324780172933ead40f06006fc6c9e06.m4a"
+    },
+    {
+      "offset": 20.818812500000003,
+      "end": 22.7388125,
+      "sha256": "4c3271743e6fdd1c54fd9cbec22e0c10f6319d04a10ba5860786c46b087bc548",
+      "src": "./audio/generated/en/af_heart/e960a82ec2ee8c9bbacc5afe94bfaf20.m4a"
+    }
+  ],
+  "words": [
+    {
+      "word": " Please",
+      "start": 0.0,
+      "end": 0.66,
+      "probability": 0.8631220459938049
+    },
+    {
+      "word": " fill",
+      "start": 0.66,
+      "end": 0.88,
+      "probability": 0.9729490280151367
+    },
+    {
+      "word": " it",
+      "start": 0.88,
+      "end": 1.0,
+      "probability": 0.987963080406189
+    },
+    {
+      "word": " out",
+      "start": 1.0,
+      "end": 1.18,
+      "probability": 0.9983789920806885
+    },
+    {
+      "word": " and",
+      "start": 1.18,
+      "end": 1.32,
+      "probability": 0.9865411520004272
+    },
+    {
+      "word": " return",
+      "start": 1.32,
+      "end": 1.62,
+      "probability": 0.9892738461494446
+    },
+    {
+      "word": " it",
+      "start": 1.62,
+      "end": 1.74,
+      "probability": 0.9916185736656189
+    },
+    {
+      "word": " to",
+      "start": 1.74,
+      "end": 1.84,
+      "probability": 0.9984622001647949
+    },
+    {
+      "word": " me.",
+      "start": 1.84,
+      "end": 2.02,
+      "probability": 0.999485969543457
+    },
+    {
+      "word": " Turn",
+      "start": 2.8,
+      "end": 3.2,
+      "probability": 0.6387159824371338
+    },
+    {
+      "word": " it",
+      "start": 3.2,
+      "end": 3.34,
+      "probability": 0.9971509575843811
+    },
+    {
+      "word": " off",
+      "start": 3.34,
+      "end": 3.5,
+      "probability": 0.997391939163208
+    },
+    {
+      "word": " when",
+      "start": 3.5,
+      "end": 3.7,
+      "probability": 0.9921095967292786
+    },
+    {
+      "word": " you",
+      "start": 3.7,
+      "end": 3.82,
+      "probability": 0.9986981153488159
+    },
+    {
+      "word": " leave",
+      "start": 3.82,
+      "end": 3.98,
+      "probability": 0.9992303848266602
+    },
+    {
+      "word": " the",
+      "start": 3.98,
+      "end": 4.16,
+      "probability": 0.9991040825843811
+    },
+    {
+      "word": " room.",
+      "start": 4.16,
+      "end": 4.44,
+      "probability": 0.9977983236312866
+    },
+    {
+      "word": " Turn",
+      "start": 5.24,
+      "end": 5.52,
+      "probability": 0.13509492576122284
+    },
+    {
+      "word": " it",
+      "start": 5.52,
+      "end": 5.66,
+      "probability": 0.9980411529541016
+    },
+    {
+      "word": " off",
+      "start": 5.66,
+      "end": 5.9,
+      "probability": 0.9989582300186157
+    },
+    {
+      "word": " when",
+      "start": 5.9,
+      "end": 6.14,
+      "probability": 0.9959962368011475
+    },
+    {
+      "word": " you",
+      "start": 6.14,
+      "end": 6.26,
+      "probability": 0.9993589520454407
+    },
+    {
+      "word": " leave",
+      "start": 6.26,
+      "end": 6.4,
+      "probability": 0.9994346499443054
+    },
+    {
+      "word": " the",
+      "start": 6.4,
+      "end": 6.54,
+      "probability": 0.9995251893997192
+    },
+    {
+      "word": " room.",
+      "start": 6.54,
+      "end": 6.84,
+      "probability": 0.999560534954071
+    },
+    {
+      "word": " It",
+      "start": 7.62,
+      "end": 7.8,
+      "probability": 0.991680920124054
+    },
+    {
+      "word": " takes",
+      "start": 7.8,
+      "end": 8.02,
+      "probability": 0.9980146884918213
+    },
+    {
+      "word": " about",
+      "start": 8.02,
+      "end": 8.26,
+      "probability": 0.9993259906768799
+    },
+    {
+      "word": " an",
+      "start": 8.26,
+      "end": 8.4,
+      "probability": 0.9959211349487305
+    },
+    {
+      "word": " hour",
+      "start": 8.4,
+      "end": 8.66,
+      "probability": 0.9982542395591736
+    },
+    {
+      "word": " to",
+      "start": 8.66,
+      "end": 8.88,
+      "probability": 0.9992589354515076
+    },
+    {
+      "word": " get",
+      "start": 8.88,
+      "end": 9.02,
+      "probability": 0.9997119307518005
+    },
+    {
+      "word": " there.",
+      "start": 9.02,
+      "end": 9.32,
+      "probability": 0.9993895292282104
+    },
+    {
+      "word": " It",
+      "start": 10.18,
+      "end": 10.34,
+      "probability": 0.7462193369865417
+    },
+    {
+      "word": " takes",
+      "start": 10.34,
+      "end": 10.58,
+      "probability": 0.9981503486633301
+    },
+    {
+      "word": " about",
+      "start": 10.58,
+      "end": 10.82,
+      "probability": 0.9988841414451599
+    },
+    {
+      "word": " an",
+      "start": 10.82,
+      "end": 11.04,
+      "probability": 0.9973201155662537
+    },
+    {
+      "word": " hour",
+      "start": 11.04,
+      "end": 11.2,
+      "probability": 0.9995879530906677
+    },
+    {
+      "word": " to",
+      "start": 11.2,
+      "end": 11.42,
+      "probability": 0.9993170499801636
+    },
+    {
+      "word": " get",
+      "start": 11.42,
+      "end": 11.54,
+      "probability": 0.999638557434082
+    },
+    {
+      "word": " there.",
+      "start": 11.54,
+      "end": 11.84,
+      "probability": 0.9993482232093811
+    },
+    {
+      "word": " Let's",
+      "start": 12.68,
+      "end": 12.98,
+      "probability": 0.9956526458263397
+    },
+    {
+      "word": " look",
+      "start": 12.98,
+      "end": 13.16,
+      "probability": 0.998754620552063
+    },
+    {
+      "word": " at",
+      "start": 13.16,
+      "end": 13.26,
+      "probability": 0.9922401905059814
+    },
+    {
+      "word": " it",
+      "start": 13.26,
+      "end": 13.36,
+      "probability": 0.998163640499115
+    },
+    {
+      "word": " again",
+      "start": 13.36,
+      "end": 13.54,
+      "probability": 0.9993151426315308
+    },
+    {
+      "word": " tomorrow.",
+      "start": 13.54,
+      "end": 14.0,
+      "probability": 0.9898566007614136
+    },
+    {
+      "word": " Let's",
+      "start": 15.24,
+      "end": 15.42,
+      "probability": 0.8601260185241699
+    },
+    {
+      "word": " look",
+      "start": 15.42,
+      "end": 15.58,
+      "probability": 0.9992035031318665
+    },
+    {
+      "word": " at",
+      "start": 15.58,
+      "end": 15.66,
+      "probability": 0.9895399212837219
+    },
+    {
+      "word": " it",
+      "start": 15.66,
+      "end": 15.76,
+      "probability": 0.9992190599441528
+    },
+    {
+      "word": " again",
+      "start": 15.76,
+      "end": 15.96,
+      "probability": 0.9996298551559448
+    },
+    {
+      "word": " tomorrow.",
+      "start": 15.96,
+      "end": 16.38,
+      "probability": 0.998478353023529
+    },
+    {
+      "word": " Is",
+      "start": 17.28,
+      "end": 17.64,
+      "probability": 0.9761248230934143
+    },
+    {
+      "word": " it",
+      "start": 17.64,
+      "end": 17.76,
+      "probability": 0.9971868395805359
+    },
+    {
+      "word": " ready",
+      "start": 17.76,
+      "end": 17.96,
+      "probability": 0.9953091740608215
+    },
+    {
+      "word": " yet?",
+      "start": 17.96,
+      "end": 18.28,
+      "probability": 0.994407057762146
+    },
+    {
+      "word": " Is",
+      "start": 19.14,
+      "end": 19.4,
+      "probability": 0.9528082013130188
+    },
+    {
+      "word": " it",
+      "start": 19.4,
+      "end": 19.54,
+      "probability": 0.9984982013702393
+    },
+    {
+      "word": " ready",
+      "start": 19.54,
+      "end": 19.72,
+      "probability": 0.9976922273635864
+    },
+    {
+      "word": " yet?",
+      "start": 19.72,
+      "end": 20.0,
+      "probability": 0.9986520409584045
+    },
+    {
+      "word": " We'll",
+      "start": 20.64,
+      "end": 21.06,
+      "probability": 0.9882614314556122
+    },
+    {
+      "word": " set",
+      "start": 21.06,
+      "end": 21.24,
+      "probability": 0.9808956980705261
+    },
+    {
+      "word": " up",
+      "start": 21.24,
+      "end": 21.4,
+      "probability": 0.9959861636161804
+    },
+    {
+      "word": " a",
+      "start": 21.4,
+      "end": 21.48,
+      "probability": 0.9987683892250061
+    },
+    {
+      "word": " meeting",
+      "start": 21.48,
+      "end": 21.7,
+      "probability": 0.9993013143539429
+    },
+    {
+      "word": " next",
+      "start": 21.7,
+      "end": 22.06,
+      "probability": 0.9986749291419983
+    },
+    {
+      "word": " week.",
+      "start": 22.06,
+      "end": 22.4,
+      "probability": 0.9997778534889221
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.02,
+      "text": " Please fill it out and return it to me.",
+      "avgLogprob": -0.2535150261486278,
+      "noSpeechProb": 0.11245232075452805
+    },
+    {
+      "start": 2.8,
+      "end": 4.44,
+      "text": " Turn it off when you leave the room.",
+      "avgLogprob": -0.2535150261486278,
+      "noSpeechProb": 0.11245232075452805
+    },
+    {
+      "start": 5.24,
+      "end": 6.84,
+      "text": " Turn it off when you leave the room.",
+      "avgLogprob": -0.2535150261486278,
+      "noSpeechProb": 0.11245232075452805
+    },
+    {
+      "start": 7.62,
+      "end": 9.32,
+      "text": " It takes about an hour to get there.",
+      "avgLogprob": -0.2535150261486278,
+      "noSpeechProb": 0.11245232075452805
+    },
+    {
+      "start": 10.18,
+      "end": 11.84,
+      "text": " It takes about an hour to get there.",
+      "avgLogprob": -0.2535150261486278,
+      "noSpeechProb": 0.11245232075452805
+    },
+    {
+      "start": 12.68,
+      "end": 14.0,
+      "text": " Let's look at it again tomorrow.",
+      "avgLogprob": -0.2535150261486278,
+      "noSpeechProb": 0.11245232075452805
+    },
+    {
+      "start": 15.24,
+      "end": 16.38,
+      "text": " Let's look at it again tomorrow.",
+      "avgLogprob": -0.2535150261486278,
+      "noSpeechProb": 0.11245232075452805
+    },
+    {
+      "start": 17.28,
+      "end": 18.28,
+      "text": " Is it ready yet?",
+      "avgLogprob": -0.2535150261486278,
+      "noSpeechProb": 0.11245232075452805
+    },
+    {
+      "start": 19.14,
+      "end": 20.0,
+      "text": " Is it ready yet?",
+      "avgLogprob": -0.2535150261486278,
+      "noSpeechProb": 0.11245232075452805
+    },
+    {
+      "start": 20.64,
+      "end": 22.4,
+      "text": " We'll set up a meeting next week.",
+      "avgLogprob": -0.2535150261486278,
+      "noSpeechProb": 0.11245232075452805
+    }
+  ]
+}
