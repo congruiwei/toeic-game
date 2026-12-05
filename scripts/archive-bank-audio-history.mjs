@@ -133,7 +133,7 @@ for(const entry of [...Object.values(retries.records),...(retries.archivedCases|
     version.archive={published:false,sha256:record.sha256,bytes:record.bytes,copyVerified:true};
   }
 }
-await write(path.join(root,'data/audio/retries.json'),retries);
+await write(path.join(root,'data/audio/retries.json'),retries,true);
 // Repair snapshots are independent of immutable baseline/comparison evidence.
 // Bind archive copies before removing unreferenced candidates or originals.
 const quality=await read(path.join(root,'data/audio/quality-review.json'),null);

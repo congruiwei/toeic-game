@@ -65,7 +65,13 @@ def atomic(path, value):
                                      prefix=path.name+'.',suffix='.tmp',delete=False) as stream:
         tmp=Path(stream.name)
         try:
-            stream.write(json.dumps(value, ensure_ascii=False, indent=2) + '\n')
+            # The two large history ledgers are written without indentation
+            # (55 MB indented vs 32 MB compact for retries.json); GitHub warns at
+            # 50 MB and rejects files over 100 MB.
+            if path.name in ('retries.json', 'quality-review.json'):
+                stream.write(json.dumps(value, ensure_ascii=False, separators=(',', ':')) + '\n')
+            else:
+                stream.write(json.dumps(value, ensure_ascii=False, indent=2) + '\n')
             stream.flush()
             os.fsync(stream.fileno())
             tmp.replace(path)
