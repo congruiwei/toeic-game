@@ -9,6 +9,7 @@ scripts/correct-bank-audio.py applies; the plan in the repository stays
 phoneme-free so it can be reviewed as text.
 """
 import argparse
+import hashlib
 import importlib.util
 import json
 from pathlib import Path
@@ -27,6 +28,8 @@ def main():
     bank = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(bank)
     plan = json.loads(args.plan.read_text())
+    retries = json.loads((ROOT / 'data/audio/retries.json').read_text())['records']
+    packs = {}
     engines, report = {}, []
     for entry in plan['entries']:
         reading = entry.get('reading')
@@ -45,6 +48,16 @@ def main():
                 applied.append(old)
         if not phonemes.strip():
             raise ValueError('Empty phonemes for ' + entry['token'])
+        # A correction must change the recording. Compare with the take it
+        # replaces: the current clip, or the recorded initial take on resume.
+        language_, bank_, key = entry['token'].split(':', 2)
+        if (language_, bank_) not in packs:
+            packs[(language_, bank_)] = json.loads((ROOT / f'data/audio/{language_}/{bank_}.json').read_text())['clips']
+        case = retries.get(entry['token']) or {}
+        before = case['initial']['clip'] if case.get('kind') == 'confirmed-input-correction' else packs[(language_, bank_)].get(key)
+        if (before and before.get('phonemeSha256') == hashlib.sha256(phonemes.encode()).hexdigest()
+                and float(before.get('synthesisSpeed', 1)) == float(entry['override'].get('speed', 1))):
+            raise ValueError('Same phonemes and speed as the current take; this is not an input correction: ' + entry['token'])
         entry['override']['phonemes'] = phonemes
         report.append({'token': entry['token'], 'phonemes': phonemes, 'fixesApplied': applied})
     args.out.parent.mkdir(parents=True, exist_ok=True)

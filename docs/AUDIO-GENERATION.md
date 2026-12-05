@@ -395,13 +395,15 @@ caffeinate -dimsu bash scripts/run-audio-batch.sh docs/audio-pending-2026-12.txt
 caffeinate -dimsu bash scripts/run-audio-corrections.sh docs/audio-corrections-2026-12.json
 ```
 
-清单（`docs/audio-corrections-*.json`）是 `correct-bank-audio.py` 的计划：每条锁定来源原文、写明理由，`override.spoken` 是朗读与比较用的文字。规则：
+清单（`docs/audio-corrections-*.json`）是 `correct-bank-audio.py` 的计划：每条锁定来源原文、写明理由，`override.spoken` 是比较用的朗读稿，`reading` 是合成用的读音。规则：
 
-- 汉字数字加量词先换成阿拉伯数字再走默认规范化，朗读稿和识别出的数字得到同一个假名读法（例如「四十人」→「よんじゅうにん」），不会再被歧义汉字检查拦下。
-- 字典读错的词（见本市、営業日、上の階、角の席等）在 `reading` 里写成假名；Mac 上的 `fill-correction-phonemes.py` 用固定版本的 misaki 把 `reading` 转成音素写进 `override.phonemes`，仓库里的清单只保留文字。带音素的键只有在识别文字与朗读稿一致时才算匹配。
+- 每条纠音都由音素合成（校验器要求每条已确认的纠音都有目标音素）。Mac 上的 `fill-correction-phonemes.py` 用固定版本的 misaki 把 `reading` 转成音素写进 `override.phonemes`，仓库里的清单只保留文字。带音素的键只有在识别文字（经同样的规范化）与朗读稿一致时才算匹配。
+- 汉字数字加量词在朗读稿里先换成阿拉伯数字再走默认规范化，朗读稿和识别出的数字得到同一个假名读法（例如「六月末」→「ろくがつ末」）。
+- 字典读错的词（見本市、営業日、上の階、角の席等）在 `reading` 里写成假名。
 - `phonemeFixes` 是对 G2P 结果的精确替换（例如 installation 保持 /s/），只在出现时替换并记录。
 - 释义之间的全角分号读作停顿（「；」→「、」）。
+- 纠音必须改变录音。新音素和语速与被替换的那条完全相同时，填充脚本直接拒绝：那条录音本来就读对了，不算纠音。
 
 脚本依次执行：生成音素、预检、`correct-bank-audio.py --apply`（先保存旧录音的真实识别，再改输入、重录、识别）、仍有差异的键用 large-v3-turbo 复查、同步、归档被替换的录音、复听队列、校验。中断后用同一份清单再跑会接着做。纠音后的新录音即使仍是 `review` 也保留，旧、新两份证据都在 `retries.json`。
 
-2026-12 的第一份清单有 39 条：19 条数字读法、5 条分号、10 条字典误读，另有 5 条在原文改写后仍沿用旧句音素、录音念成了旧句子（lex-conf-stares、cf-effective、两条 cg-installation-installment、cf-installation）。
+2026-12 的第一份清单有 27 条：7 条数字读法、5 条分号、10 条字典误读，另有 5 条在原文改写后仍沿用旧句音素、录音念成了旧句子（lex-conf-stares、cf-effective、两条 cg-installation-installment、cf-installation）。最初还列了 12 条数字句，在 Mac 上合成出的音素与原录音完全相同（misaki 本来就把这些汉字数字读对了），因此移出清单，留在复听队列。
