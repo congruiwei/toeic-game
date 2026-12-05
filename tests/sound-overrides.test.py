@@ -71,6 +71,18 @@ class Splice(unittest.TestCase):
         self.assertEqual(flap['careful'], 'ðə mˈiTɪŋ stˈɑɹts æt tˈu θˈɜɹti.')
         self.assertEqual(mod.overrides_for({'id': 'y', 'focus': 'two thirty', 'ipa': 'ˈtu ˈθɜrɾi'}, flap)['en:sounds:y/careful']['speed'], 0.85)
 
+    def test_a_retried_take_keeps_its_recorded_speed(self):
+        retried = {'phonemes': 'lɑɡˈɪn', 'reason': 'Actual ASR discrepancy: local re-synthesis at slower pace', 'speed': 0.9}
+        entries = {'en:sounds:a/natural': dict(retried), 'en:sounds:b/natural': {'phonemes': 'old', 'reason': 'r'},
+                   'en:sounds:a/careful': {'reason': 'retry', 'speed': 0.9}}
+        planned = {'en:sounds:a/natural': {'phonemes': 'lɑɡˈɪn', 'reason': 'new'}, 'en:sounds:b/natural': {'phonemes': 'new', 'reason': 'r'},
+                   'en:sounds:a/careful': {'reason': 'careful', 'speed': 0.85}, 'en:sounds:c/careful': {'reason': 'careful', 'speed': 0.85}}
+        self.assertEqual(mod.merge(entries, planned), 2)
+        self.assertEqual(entries['en:sounds:a/natural'], retried)
+        self.assertEqual(entries['en:sounds:a/careful'], {'reason': 'retry', 'speed': 0.9})
+        self.assertEqual(entries['en:sounds:b/natural']['phonemes'], 'new')
+        self.assertIn('en:sounds:c/careful', entries)
+
     def test_a_partial_word_is_not_a_span(self):
         with self.assertRaises(ValueError):
             mod.plan_item({'id': 'z', 'focus': 'Did yo', 'ipa': 'ˈdɪdʒə'}, 'Did you send it?', self.fake)

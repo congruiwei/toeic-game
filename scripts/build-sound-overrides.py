@@ -12,8 +12,9 @@ twice from the same text and voice:
 
 Only the marked words change; the rest of the line keeps misaki's own phonemes and
 prosody. The overrides are written to data/audio/overrides.json and a review table
-goes to the work directory. Run it again after editing data/sounds.json; unchanged
-entries are left alone.
+goes to the work directory. Run it again after editing data/sounds.json; an entry
+whose phonemes are unchanged is left alone, including a slower speed that the batch
+retry step recorded for it.
 """
 import argparse
 import importlib.util
@@ -102,6 +103,20 @@ def overrides_for(item, plan):
     return {f'en:sounds:{item["id"]}/careful': careful, f'en:sounds:{item["id"]}/natural': natural}
 
 
+def merge(entries, planned):
+    """Write planned entries. An existing entry with the same phonemes stays as it is:
+    the batch retry step may have re-recorded that take more slowly and recorded the
+    new speed and reason there, and the published clip depends on them."""
+    changed = 0
+    for token, value in planned.items():
+        current = entries.get(token)
+        if current is not None and current.get('phonemes') == value.get('phonemes'):
+            continue
+        entries[token] = value
+        changed += 1
+    return changed
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--report', type=Path,
@@ -128,11 +143,9 @@ def main():
             raise ValueError(f'{item["id"]}: normalization changed "{item["focus"]}" -> {spoken}')
         plan = plan_item(item, spoken, g2p)
         rows.append('\t'.join([item['id'], item['focus'], plan['span'], plan['naturalSpan'], plan['carefulSpan'], plan['natural']]))
-        for token, value in overrides_for(item, plan).items():
-            wanted.add(token)
-            if entries.get(token) != value:
-                entries[token] = value
-                changed += 1
+        planned = overrides_for(item, plan)
+        wanted.update(planned)
+        changed += merge(entries, planned)
     stale = [t for t in entries if t.startswith('en:sounds:') and t not in wanted]
     for token in stale:
         del entries[token]
