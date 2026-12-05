@@ -79,6 +79,38 @@ for(const src of checked.orphanFiles){
   let metadata={};try{metadata=m4aMetadata(bytes);}catch(e){metadata={containerError:e.message};}
   archived.set(archiveKey(src,digest),{formerSrc:src,sha256:digest,bytes:bytes.length,duration:metadata.duration??null,containerError:metadata.containerError,copyVerified:true,published:false});
 }
+// The generator names a file by its input, so generating the same input again
+// can overwrite a take in place. When a take that history still refers to is no
+// longer on disk under its recorded hash, recover the exact bytes from the git
+// history of its path into the archive. Nothing is guessed: length and SHA-256
+// must match the recorded clip.
+function fromGit(src,digest,size){
+  const rel=src.replace(/^\.\//,'');
+  const log=spawnSync('git',['log','--format=%H','--',rel],{cwd:root,encoding:'utf8'});
+  if(log.status!==0)return null;
+  for(const rev of log.stdout.split('\n').filter(Boolean)){
+    const shown=spawnSync('git',['show',`${rev}:${rel}`],{cwd:root,maxBuffer:256*1024*1024});
+    if(shown.status===0&&shown.stdout.length===size&&sha(shown.stdout)===digest)return {bytes:shown.stdout,rev};
+  }
+  return null;
+}
+const historyFiles=await read(path.join(root,'data/audio/retries.json'),{version:1,records:{}});
+const historyQuality=await read(path.join(root,'data/audio/quality-review.json'),null);
+const historicalClips=[];
+for(const entry of [...Object.values(historyFiles.records),...(historyFiles.archivedCases||[])])
+  for(const version of [entry.initial,...(entry.priorRetries||[]),entry.retry,...(entry.failedRecognitionAttempts||[])])if(version?.clip)historicalClips.push(version.clip);
+for(const row of Object.values(historyQuality?.records||{}))
+  if(row.repair?.complete===true&&row.repair.disposition==='system-fallback')
+    for(const version of [row.repair.original,row.repair.candidate])if(version?.clip)historicalClips.push(version.clip);
+for(const clip of historicalClips){
+  if(active.has(clip.src)||archived.has(archiveKey(clip.src,clip.sha256)))continue;
+  const found=fromGit(clip.src,clip.sha256,clip.bytes);if(!found)continue;
+  const target=path.join(archiveDir,clip.sha256+'.m4a');
+  await fs.writeFile(target,found.bytes);const copied=await fs.readFile(target);
+  if(copied.length!==clip.bytes||sha(copied)!==clip.sha256)throw Error('Archive verification failed for recovered '+clip.src);
+  let metadata={};try{metadata=m4aMetadata(found.bytes);}catch(e){metadata={containerError:e.message};}
+  archived.set(archiveKey(clip.src,clip.sha256),{formerSrc:clip.src,sha256:clip.sha256,bytes:clip.bytes,duration:metadata.duration??null,containerError:metadata.containerError,copyVerified:true,published:false,recoveredFrom:'git:'+found.rev});
+}
 const metadataToRemove=[];
 await fs.mkdir(path.join(archiveDir,'metadata'),{recursive:true});
 for(const src of checked.unexpectedMetadataFiles){

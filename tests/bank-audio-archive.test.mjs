@@ -152,6 +152,23 @@ test('a retake that reuses an archived path keeps both archived versions bound',
  assert.equal((await json(path.join(f.repo,'data/audio/validation.json'))).ok,true);
 });
 
+test('a take overwritten in place is recovered from git history before binding',syncRequired,async t=>{
+ const f=await fixture(t),other=await media(f,12),earlier=await media(f,13);
+ const git=(...args)=>{const r=spawnSync('git',args,{cwd:f.repo,encoding:'utf8',env:{...process.env,GIT_AUTHOR_NAME:'fixture',GIT_AUTHOR_EMAIL:'fixture@example.invalid',GIT_COMMITTER_NAME:'fixture',GIT_COMMITTER_EMAIL:'fixture@example.invalid'}});assert.equal(r.status,0,r.stderr);};
+ git('init','-q');git('add',earlier.src.slice(2));git('commit','-q','-m','earlier take');
+ // Generating the same input again wrote different bytes to the committed path.
+ const newer=m4a(14),later={...earlier,sha256:hash(newer),bytes:newer.length};await fs.writeFile(path.join(f.repo,earlier.src),newer);
+ await write(path.join(f.repo,'data/audio/retries.json'),{version:1,records:{retired:history(other,later)},archivedCases:[history(other,earlier)]});
+ const result=run(f,['scripts/archive-bank-audio-history.mjs','--apply']);succeeded(result);
+ const archive=await json(path.join(f.repo,'data/audio/archive.json'));
+ const recovered=archive.files.find(row=>row.formerSrc===earlier.src&&row.sha256===earlier.sha256);
+ assert.match(recovered?.recoveredFrom||'',/^git:[0-9a-f]{40}$/);
+ assert.equal(hash(await fs.readFile(path.join(f.work,'tmp/audio-history',earlier.sha256+'.m4a'))),earlier.sha256);
+ const saved=await json(path.join(f.repo,'data/audio/retries.json'));
+ for(const item of [...Object.values(saved.records),...saved.archivedCases])for(const v of [item.initial,item.retry])assert.deepEqual(v.archive,{published:false,sha256:v.clip.sha256,bytes:v.clip.bytes,copyVerified:true});
+ assert.equal((await json(path.join(f.repo,'data/audio/validation.json'))).ok,true);
+});
+
 test('a corrupted metadata copy aborts before deleting the original duplicate or temporary file',syncRequired,async t=>{
  const f=await fixture(t),unexpected=await extraMetadata(f);
  const before=new Map(await Promise.all(unexpected.map(async src=>[src,hash(await fs.readFile(path.join(f.repo,src)))])));
