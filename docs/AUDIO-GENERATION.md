@@ -386,3 +386,22 @@ caffeinate -dimsu bash scripts/run-audio-batch.sh docs/audio-pending-2026-12.txt
 脚本依次执行：确认工作区干净（中断后只剩录音改动时接着做）、确认 `data/audio/source.json` 与题库一致、Kokoro 分组生成、Whisper small 识别（批筛查 + 逐文件复核）、本批差异键放慢重录与再识别、仍有差异的键用 `whisper-large-v3-turbo` 逐文件强识别复查（复听页只收有强识别证据的录音）、同步索引、归档被替换的旧录音（先复制到 `$TOEIC_TTS_DIR/tmp/audio-history` 并核对 SHA，再从仓库移除）、重建复听队列和默认校验。校验结果另存为 `$TOEIC_TTS_DIR/tmp/batch-<清单名>-validation.json`。重试只处理清单内的键，不会重新评判其他题库的旧证据。进度写在 `$TOEIC_TTS_DIR/batch-status.txt`，完整输出在 `$TOEIC_TTS_DIR/logs/batch-<清单名>.log`。它不提交也不推送；检查结果后再提交。早先运行留下的 `bank-processes.json` 只在其中的录音进程确实已结束时才改名存档。
 
 归档索引 `archive.json` 以「原路径 + SHA」区分版本：同一朗读输入的新录音可能写回曾归档过的路径，两版的记录都保留。
+
+## 一条命令修正读音（2026-12 起）
+
+已经录好但读错、或因读音字典误读而卡在复听的键，用逐条核对过的修正清单重录：
+
+```sh
+caffeinate -dimsu bash scripts/run-audio-corrections.sh docs/audio-corrections-2026-12.json
+```
+
+清单（`docs/audio-corrections-*.json`）是 `correct-bank-audio.py` 的计划：每条锁定来源原文、写明理由，`override.spoken` 是朗读与比较用的文字。规则：
+
+- 汉字数字加量词先换成阿拉伯数字再走默认规范化，朗读稿和识别出的数字得到同一个假名读法（例如「四十人」→「よんじゅうにん」），不会再被歧义汉字检查拦下。
+- 字典读错的词（见本市、営業日、上の階、角の席等）在 `reading` 里写成假名；Mac 上的 `fill-correction-phonemes.py` 用固定版本的 misaki 把 `reading` 转成音素写进 `override.phonemes`，仓库里的清单只保留文字。带音素的键只有在识别文字与朗读稿一致时才算匹配。
+- `phonemeFixes` 是对 G2P 结果的精确替换（例如 installation 保持 /s/），只在出现时替换并记录。
+- 释义之间的全角分号读作停顿（「；」→「、」）。
+
+脚本依次执行：生成音素、预检、`correct-bank-audio.py --apply`（先保存旧录音的真实识别，再改输入、重录、识别）、仍有差异的键用 large-v3-turbo 复查、同步、归档被替换的录音、复听队列、校验。中断后用同一份清单再跑会接着做。纠音后的新录音即使仍是 `review` 也保留，旧、新两份证据都在 `retries.json`。
+
+2026-12 的第一份清单有 39 条：19 条数字读法、5 条分号、10 条字典误读，另有 5 条在原文改写后仍沿用旧句音素、录音念成了旧句子（lex-conf-stares、cf-effective、两条 cg-installation-installment、cf-installation）。
