@@ -407,3 +407,12 @@ caffeinate -dimsu bash scripts/run-audio-corrections.sh docs/audio-corrections-2
 脚本依次执行：生成音素、预检、`correct-bank-audio.py --apply`（先保存旧录音的真实识别，再改输入、重录、识别）、仍有差异的键用 large-v3-turbo 复查、同步、归档被替换的录音、复听队列、校验。中断后用同一份清单再跑会接着做。纠音后的新录音即使仍是 `review` 也保留，旧、新两份证据都在 `retries.json`。
 
 2026-12 的第一份清单有 27 条：7 条数字读法、5 条分号、10 条字典误读，另有 5 条在原文改写后仍沿用旧句音素、录音念成了旧句子（lex-conf-stares、cf-effective、两条 cg-installation-installment、cf-installation）。最初还列了 12 条数字句，在 Mac 上合成出的音素与原录音完全相同（misaki 本来就把这些汉字数字读对了），因此移出清单，留在复听队列。
+
+## 日语读音词表与读音导出（2026-12）
+
+Kokoro 的日语 G2P（misaki Cutlet）按 UniDic 的 `pron` 朗读，识别检查也用同一部字典读识别文字，所以字典读错的词（営業日→えいぎょうひ、何を→なんを、一晩→いちばん）只要识别器写出同样的汉字就会被判为匹配，错误看不出来。
+
+- 导出：`~/.local/share/toeic-kokoro/venv/bin/python scripts/dump-ja-readings.py --out <仓库外路径>` 输出每条已发布日语录音的分词与读音（音素覆盖的条目只标记、不分词）。只读。
+- 词表：`generate-bank-audio.py` 的 `normalize(…, 'ja')` 末尾有一份逐条核对过的读音表（曜日、X日、何を／が／も／に／か、数字加量词、开ける／あく等），把字典读错的词写成假名。识别文字比较前也经过同一个函数，两边一致。整词替换，避免汉字落单。
+- 词表改动会改变受影响条目的朗读稿，需要用批处理重录这些键；有音素覆盖的键在 `overrides.json` 里固定 `spoken` 为原朗读稿，录音和已确认的纠音记录保持不变。
+- 2026-12 第一版：导出 8,672 条，词表改动 585 条朗读稿，其中 341 条按新读音重录（`docs/audio-pending-2026-12-readings.txt`），155 条音素覆盖的键固定原朗读稿，其余是系统语音或显式朗读稿。

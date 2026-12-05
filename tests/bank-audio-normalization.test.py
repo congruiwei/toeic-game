@@ -25,8 +25,27 @@ class NormalizationTest(unittest.TestCase):
         self.assertEqual(bank.normalize('14日以内','ja'),'じゅうよっか以内')
         self.assertEqual(bank.normalize('1日分','ja'),'いちにち分')
     def test_unaffected_number_contexts_keep_dictionary_reading(self):
-        for source,expected in [('1箱','一箱'),('4年','四年'),('1冊','一冊'),('4か月','四か月')]:
+        for source,expected in [('1箱','一箱'),('4年','四年'),('4か月','四か月')]:
             self.assertEqual(bank.normalize(source,'ja'),expected)
+        # The dictionary reads 一冊 as いちさつ, so the reviewed lexicon spells it.
+        self.assertEqual(bank.normalize('1冊','ja'),'いっさつ')
+    def test_reviewed_japanese_readings_cover_dictionary_misreadings(self):
+        cases={
+            '聞き手は何を見学しようとしていますか。':'聞き手はなにを見学しようとしていますか。',
+            '何かを忘れました。':'なにかを忘れました。','何か月かかりますか。':'何か月かかりますか。',
+            '月曜日と土曜日に届きます。':'げつようびとどようびに届きます。',
+            '誕生日ケーキは購入日に配達されます。':'たんじょうびケーキはこうにゅうびに配達されます。',
+            '店は営業日数が多い。':'店はえいぎょうにっすうが多い。','見本市のブース':'みほんいちのブース',
+            '雇用主の名前':'こようぬしの名前','箱を開けて、会議を開けるか確かめる。':'箱をあけて、会議をひらけるか確かめる。',
+            'ドアが開く前に':'ドアがあく前に','開いた本':'開いた本','テーブルの下に置く':'テーブルのしたに置く',
+            '一晩中、一晩':'ひとばんじゅう、ひとばん','椅子が一脚と六脚':'椅子がいっきゃくとろっきゃく',
+            '一週間か一か月':'いっしゅうかんかいっかげつ','十件から八十件へ':'じゅっけんから八十件へ',
+            '二着目の制服':'二着目の制服','その点に着目する':'その点にちゃくもくする',
+            '日中に連絡し、今日中に返す':'にっちゅうに連絡し、今日中に返す','一日中':'いちにちじゅう',
+            '3日間滞在':'みっかかん滞在','3日間に合う':'みっか間に合う','待つ間に':'待つあいだに',
+        }
+        for source,expected in cases.items():
+            with self.subTest(source=source):self.assertEqual(bank.normalize(source,'ja'),expected)
     def test_counters_are_contextual(self):
         cases={'1本':'いっぽん','2本':'にほん','3本':'さんぼん','6本':'ろっぽん','8本':'はっぽん','80本':'はちじゅっぽん','160本':'ひゃくろくじゅっぽん','1分':'いっぷん','2分':'にふん','1足':'いっそく','1個':'いっこ','1枚':'いちまい','3階':'さんがい','2人':'ふたり'}
         for source,expected in cases.items():
