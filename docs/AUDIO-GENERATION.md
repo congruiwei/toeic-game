@@ -416,3 +416,26 @@ Kokoro 的日语 G2P（misaki Cutlet）按 UniDic 的 `pron` 朗读，识别检�
 - 词表：`generate-bank-audio.py` 的 `normalize(…, 'ja')` 末尾有一份逐条核对过的读音表（曜日、X日、何を／が／も／に／か、数字加量词、开ける／あく等），把字典读错的词写成假名。识别文字比较前也经过同一个函数，两边一致。整词替换，避免汉字落单。
 - 词表改动会改变受影响条目的朗读稿，需要用批处理重录这些键；有音素覆盖的键在 `overrides.json` 里固定 `spoken` 为原朗读稿，录音和已确认的纠音记录保持不变。
 - 2026-12 第一版：导出 8,672 条，词表改动 585 条朗读稿，其中 341 条按新读音重录（`docs/audio-pending-2026-12-readings.txt`），155 条音素覆盖的键固定原朗读稿，其余是系统语音或显式朗读稿。
+
+## 练习题库录音：换个说法与音变（2026-12）
+
+两个练习各有自己的录音分类（`bank`）：
+
+- `paraphrase`：「换个说法」每题的原文一条（`pp-NNN/original/0`），给「先听原文」模式用。来源是 `data/paraphrase.json` 的 `original`，必录。清单发布前页面用设备语音朗读。
+- `sounds`：「音变」每题同一句话录两遍，同一个声音：`snd-NNN/careful`（慢速原形）和 `snd-NNN/natural`（自然语速）。来源是 `data/sounds.json` 的 `text`，两条都必录。
+
+两条音变录音的文字相同，朗读输入只通过 `data/audio/overrides.json` 区分。覆盖由 `scripts/build-sound-overrides.py` 在作者 Mac 上生成：
+
+- `natural`：整句先用 misaki 正常转音素，只把标出的词（`focus`）换成题目里核对过的弱化读法。题目写的是词典式 IPA（`ipa`，如 `ˈdɪdʒə`），脚本换成 misaki 符号（`dˈɪʤə`，重音号移到元音前）。句子其余部分保持 misaki 自己的音素和语调。
+- `careful`：0.85 倍速朗读原文。如果 misaki 在标出的词里已经把 t 读成闪音（`T`），慢速版把它改回清楚的 `t`。
+- 对照表写到 `$TOEIC_TTS_DIR/tmp/sound-phonemes.tsv`：每题的 misaki 原读法、换上的弱化读法和整句音素。改了 `data/sounds.json` 后重跑脚本即可，没变的条目不动。
+
+识别检查：Whisper 可能把弱化读法照音写成 gonna、wanna、didja 等。`audio-compare.py` 的缩约表把这些写法逐一对应回原词（gonna = going to），不放宽别的比较。
+
+录制命令（仓库根目录）：
+
+```sh
+git pull --ff-only && ~/.local/share/toeic-kokoro/venv/bin/python scripts/build-sound-overrides.py && caffeinate -dimsu bash scripts/run-audio-batch.sh docs/audio-pending-2026-12-drills.txt
+```
+
+清单 `docs/audio-pending-2026-12-drills.txt` 共 301 条：换个说法 101 条、音变 200 条。覆盖文件改动属于录音改动，批处理脚本会按「接着做」继续。

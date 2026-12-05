@@ -21,6 +21,10 @@ const routes = [
 const row = (attrs, hue, ico, name, note, badge = '') =>
   `<button type="button" class="route-row" ${attrs}><span class="route-ico ${hue}">${icon(ico, 20)}</span><span class="route-text"><b>${name}</b><small>${note}</small></span>${badge}${icon('chev', 17)}</button>`;
 const mode = (m, hue, ico, name, note) => row(`data-act="configure" data-mode="${m}"`, hue, ico, name, note);
+const soundsNote = state => {
+  const r = state.sounds?.run;
+  return r && r.index < r.ids.length ? `继续上一轮 · ${r.index + 1} / ${r.ids.length}` : '连读、吞音、弱读 · 听出自然语速里的词';
+};
 const paraphraseNote = state => {
   const r = state.paraphrase?.run;
   return r && r.index < r.ids.length ? `继续上一轮 · ${r.index + 1} / ${r.ids.length}` : '认出答案里换掉的说法 · 听力和阅读都考';
@@ -45,6 +49,7 @@ export function learnView(state) {
     ${mode('part2', 'listening', 'headphones', 'Part 2 问答', '听清首词，选合适的回应')}
     ${mode('dialogue', 'listening', 'headphones', 'Part 3·4 对话与独白', '抓细节、意图和图表')}
     ${mode('dictation', 'listening', 'note', '听写', '听原句，补全单词')}
+    ${row('data-act="snd-open"', 'listening', 'wave', '音变', soundsNote(state))}
   </div></section>
   <section class="route-group"><h2>阅读</h2><div class="route-list">
     ${mode('grammar', 'grammar', 'grammar', 'Part 5 语法', '先看图解，再做句子填空')}

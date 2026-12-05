@@ -5,6 +5,7 @@ const paths = {
  swap:'<path d="M4 8h14l-3.5-3.5M20 16H6l3.5 3.5"/>',
  compass:'<circle cx="12" cy="12" r="9"/><path d="m16 7-2.5 6.5L7 17l3-7z"/>',
  sprout:'<path d="M12 20v-9M12 14C5 15 3 10 3 6c6 0 9 3 9 8Zm0-4c0-6 4-8 9-8 0 5-3 10-9 8Z"/>',
+ wave:'<path d="M2 12h3l2-4 3 9 3-12 3 14 2-7h4"/>',
  sound:'<path d="M3 9h4l5-5v16l-5-5H3zm12 0q3 3 0 6m3-9q6 6 0 12"/>',
  headphones:'<path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="12" width="4" height="8" rx="2"/><rect x="17" y="12" width="4" height="8" rx="2"/>',
  grammar:'<path d="m5 17 2-5L17 2l5 5-10 10-7 2zm9-12 5 5M3 22h18"/>',

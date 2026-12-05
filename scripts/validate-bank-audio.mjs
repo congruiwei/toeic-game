@@ -140,7 +140,7 @@ export const AUDIO_METADATA_REPORTS=Object.freeze([
 export async function unexpectedAudioMetadata(root,index){
   const allowedFiles=new Set(AUDIO_METADATA_REPORTS.map(name=>'./data/audio/'+name));
   for(const meta of index.packs||[]){
-    if(!/^(en|ja)$/.test(meta.language)||!/^(vocab|part1|part2|grammar|listening|reading|methods|terms|labels)$/.test(meta.bank))continue;
+    if(!/^(en|ja)$/.test(meta.language)||!/^(vocab|part1|part2|grammar|listening|reading|methods|terms|labels|paraphrase|sounds)$/.test(meta.bank))continue;
     const src=`./data/audio/${meta.language}/${meta.bank}.json`;
     if(meta.src!==src)continue;
     allowedFiles.add(src);allowedFiles.add(`./data/audio/audit/${meta.language}/${meta.bank}.json`);
@@ -423,6 +423,12 @@ export async function validateAudio({root=ROOT,allowIncomplete=false,strictQuali
   }
   const terms=JSON.parse(await fs.readFile(path.join(root,'data/i18n/ja/terms.json'))).entries;
   for(const [key,text] of Object.entries(terms))expect(units.get(`ja:terms:${key}`)?.text===text,`Japanese term changed ${key}`,errors);
+  // Drill banks: the original line of each 换个说法 item, and both takes of each 音变 item.
+  const drill=async file=>{try{return JSON.parse(await fs.readFile(path.join(root,file))).items;}catch(e){if(e.code==='ENOENT')return [];throw e;}};
+  for(const item of await drill('data/paraphrase.json'))
+    expect(units.get(`en:paraphrase:${item.id}/original/0`)?.text===item.original&&units.get(`en:paraphrase:${item.id}/original/0`).required,`Paraphrase source changed ${item.id}`,errors);
+  for(const item of await drill('data/sounds.json'))for(const take of ['careful','natural'])
+    expect(units.get(`en:sounds:${item.id}/${take}`)?.text===item.text&&units.get(`en:sounds:${item.id}/${take}`).required,`Sound-change source changed ${item.id}/${take}`,errors);
   errors.push(...await validateVocabularyAudioCoverage(root,source));
   const seen=new Set();
   for(const meta of index.packs){

@@ -4,7 +4,7 @@ const base = () => new URL('../', import.meta.url);
 const record = value => value !== null && typeof value === 'object' && !Array.isArray(value);
 const normalized = value => String(value ?? '').normalize('NFC').trim().replace(/\s+/gu, ' ');
 const validLanguage = value => ['en','ja'].includes(value);
-const validBank = value => /^(vocab|part1|part2|grammar|listening|reading|methods|terms|labels)$/.test(value);
+const validBank = value => /^(vocab|part1|part2|grammar|listening|reading|methods|terms|labels|paraphrase|sounds)$/.test(value);
 const sha = value => typeof value === 'string' && /^[a-f0-9]{64}$/.test(value);
 const count = value => Number.isSafeInteger(value)&&value>=0;
 const optionalFallbackCounts = value => ['fallbackCount','requiredFallbackCount'].every(key=>value[key]===undefined||count(value[key]))&&(value.requiredPlaybackComplete===undefined||typeof value.requiredPlaybackComplete==='boolean')&&(value.fallbackCount===undefined||value.requiredFallbackCount===undefined||value.requiredFallbackCount<=value.fallbackCount);
@@ -75,6 +75,10 @@ function registerPack(value) {
     const text=normalized(group.map(clip=>clip.text).join(' '));if(!groups.has(text))groups.set(text,[]);groups.get(text).push(group);
   }
   const loaded={value,byText,groups};packs.set(value.language+'/'+value.bank,loaded);return value;
+}
+/** True once the loaded manifest lists this pack; drills only ask for recordings that exist. */
+export function hasAudioPack(bank,language='en') {
+  return Boolean(index?.packs.some(pack=>pack.bank===bank&&pack.language===language));
 }
 export async function loadAudioPack(bank,language='en') {
   if(!validBank(bank)||!validLanguage(language))throw Error('录音分类无效');

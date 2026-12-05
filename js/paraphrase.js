@@ -24,7 +24,7 @@ export function validParaphraseBank(data) {
 export function migrateParaphrase(s) {
   const p = s.paraphrase;
   if (p === undefined) return;
-  if (!record(p) || p.version !== 1 || !record(p.items) || Object.keys(p.items).length > 2000
+  if (!record(p) || p.version !== 1 || !record(p.items) || Object.keys(p.items).length > 2000 || !(p.listen === undefined || typeof p.listen === 'boolean')
     || !Object.entries(p.items).every(([id, v]) => idOK(id) && record(v) && count(v.tries) && v.tries > 0 && count(v.right, v.tries)
       && count(v.last, 8640000000000000) && typeof v.ok === 'boolean'))
     throw Error('换个说法记录有误');
@@ -53,6 +53,12 @@ export function pickRound(s, items, size = ROUND) {
     if (!picked.includes(item)) picked.push(item);
   }
   return picked.map(i => i.id);
+}
+
+/** 先听原文: the original line stays hidden behind its recording until the answer. */
+export function setParaphraseListen(s, on) {
+  s.paraphrase ??= {version: 1, items: {}, run: null};
+  s.paraphrase.listen = Boolean(on);
 }
 
 export function beginParaphrase(s, items) {

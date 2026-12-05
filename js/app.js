@@ -136,7 +136,7 @@ function save() {
 function applyPrefs() {
   document.documentElement.dataset.theme = s.settings.theme;
   document.documentElement.dataset.motion = s.settings.motion ? 'on' : 'off';
-  const focused = (page === 'practice' && Boolean(s.session)) || page === 'screen' || (page === 'paraphrase' && Boolean(paraphraseUI?.activeParaphrase(s))) || (page === 'exam' && Boolean(s.exam)) || (page === 'diagnosis' && Boolean(s.diagnosis?.active));
+  const focused = (page === 'practice' && Boolean(s.session)) || page === 'screen' || (page === 'paraphrase' && Boolean(paraphraseUI?.activeParaphrase(s))) || (page === 'sounds' && Boolean(soundsUI?.activeSounds(s))) || (page === 'exam' && Boolean(s.exam)) || (page === 'diagnosis' && Boolean(s.diagnosis?.active));
   document.documentElement.toggleAttribute('data-focus', focused);
 }
 function act(id, txt, cls = '', attrs = '') {
@@ -458,6 +458,14 @@ async function openParaphrase() {
   }catch{paraphraseUI=undefined;toast('换个说法暂时未能打开，联网后请重试。');return;}
   paraphraseUI.prepareParaphrase(s);save();go('paraphrase');
 }
+let soundsUI;
+async function openSounds() {
+  try{
+    soundsUI ??= await import('./sounds-view.js');
+    await soundsUI.loadSoundsBank();
+  }catch{soundsUI=undefined;toast('音变练习暂时未能打开，联网后请重试。');return;}
+  soundsUI.prepareSounds(s);save();go('sounds');
+}
 let expressionUI, expressionPractice=false;
 async function openExpressions(practice=false) {
   try{
@@ -480,7 +488,7 @@ function render() {
   frame();
   if(wordLanguagePending())return;
   root.innerHTML =
-    page==='paraphrase'&&paraphraseUI?paraphraseUI.paraphraseView(s):page==='personal'?personalVocabView(s,{practice:personalPractice,filter:personalFilter,limit:personalLimit}):page==='examPrepare'?examPreparationView(exam.preparation):page==='expressions'?expressionUI.expressionView(s,expressionPractice):page==='methods'?methodIndex():page==='diagnosis'?diagnosisView(s):page==='screen'?screenView(s):page==='report'?reportView(s,bank)+predictionView(s,predictionRange,Date.now(),predictionSeries)+diagnosisHistory(s):page==='examLobby'?examLobby(s.exam):page==='exam'&&s.exam?examView(s.exam):page === 'home'
+    page==='paraphrase'&&paraphraseUI?paraphraseUI.paraphraseView(s):page==='sounds'&&soundsUI?soundsUI.soundsView(s):page==='personal'?personalVocabView(s,{practice:personalPractice,filter:personalFilter,limit:personalLimit}):page==='examPrepare'?examPreparationView(exam.preparation):page==='expressions'?expressionUI.expressionView(s,expressionPractice):page==='methods'?methodIndex():page==='diagnosis'?diagnosisView(s):page==='screen'?screenView(s):page==='report'?reportView(s,bank)+predictionView(s,predictionRange,Date.now(),predictionSeries)+diagnosisHistory(s):page==='examLobby'?examLobby(s.exam):page==='exam'&&s.exam?examView(s.exam):page === 'home'
       ? home()
       : page === 'learn'
         ? learnView(s)
@@ -1020,6 +1028,8 @@ document.addEventListener('click', async (e) => {
     return;
   }
   if(a==='para-open'){await openParaphrase();return;}
+  if(a==='snd-open'){await openSounds();return;}
+  if(a.startsWith('snd-')&&page==='sounds'&&soundsUI){soundsUI.soundsAction(a,el,{state:()=>s,save,render,go,toast});return;}
   if(a.startsWith('para-')&&page==='paraphrase'&&paraphraseUI){paraphraseUI.paraphraseAction(a,el,{state:()=>s,save,render,go,toast});return;}
   if(a==='expression-open'){await openExpressions();return;}
   if(a==='expression-resume'&&s.expressions?.run){await openExpressions(true);return;}

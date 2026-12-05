@@ -130,6 +130,25 @@ if(morphology) {
     add('vocab',language,key,text,extra);addedRequired.add(token);
   }
 }
+// 「换个说法」: the original line is heard before it is read in 先听原文 mode.
+let paraphrase;
+try {paraphrase=JSON.parse(await fs.readFile(path.join(root,'data/paraphrase.json'),'utf8'));}
+catch(error){if(error.code!=='ENOENT')throw error;}
+if(paraphrase)for(const item of paraphrase.items) {
+  const key=`${item.id}/original/0`,token=`en:paraphrase:${key}`;
+  if(seen.has(token)||typeof item.original!=='string'||!item.original.trim())throw new Error(`Invalid paraphrase audio key: ${token}`);
+  add('paraphrase','en',key,item.original,{group:item.id,kind:'sentence'});addedRequired.add(token);
+}
+// 「音变」: the same line twice in one voice, careful and natural. Their synthesis
+// inputs differ only through data/audio/overrides.json (scripts/build-sound-overrides.py).
+let sounds;
+try {sounds=JSON.parse(await fs.readFile(path.join(root,'data/sounds.json'),'utf8'));}
+catch(error){if(error.code!=='ENOENT')throw error;}
+if(sounds)for(const item of sounds.items)for(const take of ['careful','natural']) {
+  const key=`${item.id}/${take}`,token=`en:sounds:${key}`;
+  if(seen.has(token)||typeof item.text!=='string'||!item.text.trim())throw new Error(`Invalid sound-change audio key: ${token}`);
+  add('sounds','en',key,item.text,{group:item.id,kind:'sentence'});addedRequired.add(token);
+}
 const terms=JSON.parse(await fs.readFile(path.join(root,'data/i18n/ja/terms.json'),'utf8')).entries;
 for(const [key,text] of Object.entries(terms))add('terms','ja',key,text,{kind:'term'});
 for(const voiceId of voices.en)for(const letter of 'ABCD')

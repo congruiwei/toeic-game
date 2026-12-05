@@ -1,0 +1,1932 @@
+{
+ "version": 1,
+ "types": [
+  {
+   "id": "linking",
+   "zh": "连读",
+   "hint": "前一个词的辅音结尾，直接接上后一个词的元音开头"
+  },
+  {
+   "id": "assimilation",
+   "zh": "同化",
+   "hint": "t、d、s、z 碰到 you、your，合成 ch、j、sh、zh"
+  },
+  {
+   "id": "weak",
+   "zh": "弱读",
+   "hint": "to、of、have、and、them 这类虚词缩成轻轻的 ə"
+  },
+  {
+   "id": "elision",
+   "zh": "省音",
+   "hint": "辅音挤在一起时，中间的 t、d 常被吞掉"
+  },
+  {
+   "id": "flap",
+   "zh": "闪音",
+   "hint": "美音的 t 夹在元音之间弹成轻 d；nt 里的 t 常被吞掉"
+  }
+ ],
+ "items": [
+  {
+   "id": "snd-001",
+   "type": "assimilation",
+   "level": 450,
+   "text": "Did you send the invoice to the client?",
+   "focus": "Did you",
+   "options": [
+    "Did you",
+    "Didn't you",
+    "Do you",
+    "Would you"
+   ],
+   "written": "Di[d] [y]ou",
+   "heard": "di[ja]",
+   "ipa": "ˈdɪdʒə",
+   "why": "d 碰上 you 的 y，合成一个 j 音：Did you 听起来像 didja。Didn't you 会先冒出 n 的鼻音（didn-cha），Would you 开头是圆唇的 w。",
+   "zh": "你把发票发给客户了吗？",
+   "ja": "請求書をクライアントに送りましたか。"
+  },
+  {
+   "id": "snd-002",
+   "type": "assimilation",
+   "level": 450,
+   "text": "Would you check these figures before lunch?",
+   "focus": "Would you",
+   "options": [
+    "Would you",
+    "Could you",
+    "Did you",
+    "Do you"
+   ],
+   "written": "Woul[d] [y]ou",
+   "heard": "wu[ja]",
+   "ipa": "ˈwʊdʒə",
+   "why": "Would 的 d 和 you 的 y 合成 j：wuja。Could you 是 kuja，只差开头：w 要圆唇，k 卡在喉咙。Did you 开头是 d。",
+   "zh": "午饭前你能核对一下这些数字吗？",
+   "ja": "昼食前にこの数字を確認していただけますか。"
+  },
+  {
+   "id": "snd-003",
+   "type": "assimilation",
+   "level": 400,
+   "text": "Could you forward me the agenda?",
+   "focus": "Could you",
+   "options": [
+    "Could you",
+    "Would you",
+    "Can you",
+    "Did you"
+   ],
+   "written": "Coul[d] [y]ou",
+   "heard": "ku[ja]",
+   "ipa": "ˈkʊdʒə",
+   "why": "Could you 的 d + y 合成 j：kuja。Can you 是 ken-yu，中间是清楚的 n，没有 j 音。",
+   "zh": "你能把议程转发给我吗？",
+   "ja": "議題を転送していただけますか。"
+  },
+  {
+   "id": "snd-004",
+   "type": "assimilation",
+   "level": 500,
+   "text": "Don't you have a meeting at noon?",
+   "focus": "Don't you",
+   "options": [
+    "Don't you",
+    "Do you",
+    "Didn't you",
+    "Won't you"
+   ],
+   "written": "Don'[t] [y]ou",
+   "heard": "don[cha]",
+   "ipa": "ˈdoʊntʃə",
+   "why": "t + y 合成 ch：Don't you 听起来像 doncha。Won't you 开头是 w（woncha），Didn't you 是两个音节的 didn-cha，Do you 没有 ch。",
+   "zh": "你中午不是有个会吗？",
+   "ja": "お昼に会議があるんじゃないですか。"
+  },
+  {
+   "id": "snd-005",
+   "type": "assimilation",
+   "level": 550,
+   "text": "Didn't you meet the new director?",
+   "focus": "Didn't you",
+   "options": [
+    "Didn't you",
+    "Did you",
+    "Don't you",
+    "Won't you"
+   ],
+   "written": "Didn'[t] [y]ou",
+   "heard": "didn[cha]",
+   "ipa": "ˈdɪdntʃə",
+   "why": "Didn't 的 t 和 you 合成 ch：didn-cha，中间有一个短促的 n。只听到 dija、没有 n，就是 Did you；doncha 是 Don't you。",
+   "zh": "你没见过新来的总监吗？",
+   "ja": "新しい部長にお会いになりませんでしたか。"
+  },
+  {
+   "id": "snd-006",
+   "type": "assimilation",
+   "level": 500,
+   "text": "I'll let you know by Friday.",
+   "focus": "let you know",
+   "options": [
+    "let you know",
+    "let him know",
+    "let them know",
+    "let her know"
+   ],
+   "written": "le[t] [y]ou know",
+   "heard": "le[cha] know",
+   "ipa": "ˈlɛtʃə ˈnoʊ",
+   "why": "let 的 t 碰到 you，合成 ch：lecha know。let him、let her 的 h 常被省掉，t 又弹成轻 d：le-dim、le-der；let them 是 le-dem。三个都没有 ch。",
+   "zh": "我周五前告诉你。",
+   "ja": "金曜日までにお知らせします。"
+  },
+  {
+   "id": "snd-007",
+   "type": "assimilation",
+   "level": 500,
+   "text": "I'll send you the revised contract this afternoon.",
+   "focus": "send you",
+   "options": [
+    "send you",
+    "send them",
+    "send him",
+    "send her"
+   ],
+   "written": "sen[d] [y]ou",
+   "heard": "sen[ja]",
+   "ipa": "ˈsɛndʒə",
+   "why": "send 的 d + you 的 y 合成 j：senja。send him、send her 的 h 弱化后是 sen-dim、sen-der，send them 是 sen-dem，都没有 j。",
+   "zh": "今天下午我把修改后的合同发给你。",
+   "ja": "修正した契約書を今日の午後にお送りします。"
+  },
+  {
+   "id": "snd-008",
+   "type": "assimilation",
+   "level": 550,
+   "text": "We need you to sign the form before you leave.",
+   "focus": "need you",
+   "options": [
+    "need you",
+    "need them",
+    "need him",
+    "needed you"
+   ],
+   "written": "nee[d] [y]ou",
+   "heard": "nee[ja]",
+   "ipa": "ˈnidʒə",
+   "why": "need 的 d + y 合成 j：neeja。needed you 多一个音节（nee-did-ja），need them 是 nee-dem。",
+   "zh": "你离开前需要在表格上签字。",
+   "ja": "お帰りになる前に、この用紙に署名していただく必要があります。"
+  },
+  {
+   "id": "snd-009",
+   "type": "assimilation",
+   "level": 550,
+   "text": "The conference was held in Osaka last year.",
+   "focus": "last year",
+   "options": [
+    "last year",
+    "this year",
+    "that year",
+    "each year"
+   ],
+   "written": "las[t] [y]ear",
+   "heard": "las[cheer]",
+   "ipa": "ˈlæstʃɪr",
+   "why": "last 的 t 和 year 的 y 合成 ch：las-cheer。this year 是 s + y 变成 sh（thi-sheer），that year 开头是 th（tha-cheer），each year 是 ee-cheer。",
+   "zh": "去年会议在大阪举行。",
+   "ja": "昨年、会議は大阪で開催されました。"
+  },
+  {
+   "id": "snd-010",
+   "type": "assimilation",
+   "level": 600,
+   "text": "Is your manager available this afternoon?",
+   "focus": "Is your",
+   "options": [
+    "Is your",
+    "Was your",
+    "Is our",
+    "Is their"
+   ],
+   "written": "I[s] [y]our",
+   "heard": "i[zher]",
+   "ipa": "ɪʒər",
+   "why": "Is 的 s 读 z，碰到 your 合成 zh 音：izher。Is our 中间能听到 ow（iz-ower），Is their 有 th，Was your 开头是 w。",
+   "zh": "你们经理今天下午有空吗？",
+   "ja": "部長は今日の午後お手すきですか。"
+  },
+  {
+   "id": "snd-011",
+   "type": "assimilation",
+   "level": 600,
+   "text": "As you know, the office will be closed on Monday.",
+   "focus": "As you",
+   "options": [
+    "As you",
+    "As we",
+    "As they",
+    "As I"
+   ],
+   "written": "A[s] [y]ou",
+   "heard": "a[zha]",
+   "ipa": "ˈæʒə",
+   "why": "As 的 z 碰到 you，合成 zh：azha know。As we 是 az-wee，As they 是 az-they，As I 是 az-eye。",
+   "zh": "大家知道，办公室周一不开。",
+   "ja": "ご存じのとおり、月曜日はオフィスが休みです。"
+  },
+  {
+   "id": "snd-012",
+   "type": "assimilation",
+   "level": 450,
+   "text": "Can I get you anything to drink?",
+   "focus": "get you",
+   "options": [
+    "get you",
+    "get him",
+    "get them",
+    "bring you"
+   ],
+   "written": "ge[t] [y]ou",
+   "heard": "ge[cha]",
+   "ipa": "ˈgɛtʃə",
+   "why": "get 的 t + you 合成 ch：getcha。get him 的 h 弱化后像 ge-dim，get them 像 ge-dem；bring you 开头是 br。",
+   "zh": "要给你拿点喝的吗？",
+   "ja": "何かお飲み物をお持ちしましょうか。"
+  },
+  {
+   "id": "snd-013",
+   "type": "assimilation",
+   "level": 550,
+   "text": "I got your message about the delivery.",
+   "focus": "got your",
+   "options": [
+    "got your",
+    "got our",
+    "got her",
+    "got their"
+   ],
+   "written": "go[t] [y]our",
+   "heard": "go[cher]",
+   "ipa": "ˈgɑtʃər",
+   "why": "got 的 t + your 合成 ch：gotcher。got our 的 t 在元音前弹成轻 d（go-dower），got her 的 h 常省掉（go-der），got their 中间有 th。",
+   "zh": "我收到你关于送货的留言了。",
+   "ja": "配送についてのメッセージを受け取りました。"
+  },
+  {
+   "id": "snd-014",
+   "type": "assimilation",
+   "level": 500,
+   "text": "Is this what you ordered?",
+   "focus": "what you",
+   "options": [
+    "what you",
+    "what we",
+    "what they",
+    "what she"
+   ],
+   "written": "wha[t] [y]ou",
+   "heard": "wha[cha]",
+   "ipa": "ˈwʌtʃə",
+   "why": "what 的 t + you 合成 ch：whatcha。what we、what they、what she 的 t 只是停顿一下（wha'-we），后面的 w、th、sh 都很清楚。",
+   "zh": "这是你点的吗？",
+   "ja": "こちらがご注文の品ですか。"
+  },
+  {
+   "id": "snd-015",
+   "type": "assimilation",
+   "level": 600,
+   "text": "What did you think of the presentation?",
+   "focus": "What did you",
+   "options": [
+    "What did you",
+    "What do you",
+    "What would you",
+    "What could you"
+   ],
+   "written": "Wha[t] di[d] [y]ou",
+   "heard": "wha-di[ja]",
+   "ipa": "ˈwʌdɪdʒə",
+   "why": "What 的 t 被后面的 d 吞掉，did 的 d 再和 you 合成 j：wha-dija。What do you 是 whadda-ya，结尾没有 j；What would you 中间能听到 w。",
+   "zh": "你觉得那场演示怎么样？",
+   "ja": "プレゼンテーションはいかがでしたか。"
+  },
+  {
+   "id": "snd-016",
+   "type": "assimilation",
+   "level": 450,
+   "text": "I'll meet you at the station.",
+   "focus": "meet you",
+   "options": [
+    "meet you",
+    "meet them",
+    "meet him",
+    "see you"
+   ],
+   "written": "mee[t] [y]ou",
+   "heard": "mee[cha]",
+   "ipa": "ˈmitʃə",
+   "why": "meet 的 t + you 合成 ch：meecha。meet them 的 t 停住，后面是 th；meet him 像 mee-dim；see you 开头是 s。",
+   "zh": "我在车站和你碰头。",
+   "ja": "駅でお会いしましょう。"
+  },
+  {
+   "id": "snd-017",
+   "type": "assimilation",
+   "level": 600,
+   "text": "Has your order been shipped?",
+   "focus": "Has your",
+   "options": [
+    "Has your",
+    "Had your",
+    "Has our",
+    "Has their"
+   ],
+   "written": "Ha[s] [y]our",
+   "heard": "ha[zher]",
+   "ipa": "hæʒər",
+   "why": "Has 的 z + your 合成 zh：hazher。Had your 的 d + y 合成的是 j：hajer。听是软的 zh 还是带爆破的 j。",
+   "zh": "你的订单发货了吗？",
+   "ja": "ご注文の品は発送されましたか。"
+  },
+  {
+   "id": "snd-018",
+   "type": "assimilation",
+   "level": 600,
+   "text": "This year's budget is smaller.",
+   "focus": "This year's",
+   "options": [
+    "This year's",
+    "Last year's",
+    "Next year's",
+    "Each year's"
+   ],
+   "written": "Thi[s] [y]ear's",
+   "heard": "thi[sheer]z",
+   "ipa": "ðɪˈʃɪrz",
+   "why": "This 的 s 碰到 year 的 y，合成 sh：thi-sheerz。Last year 和 Next year 是 t + y，合成的是 ch：las-cheer、nex-cheer。",
+   "zh": "今年的预算更少。",
+   "ja": "今年の予算はより少なくなっています。"
+  },
+  {
+   "id": "snd-019",
+   "type": "assimilation",
+   "level": 550,
+   "text": "Did your team finish the survey?",
+   "focus": "Did your",
+   "options": [
+    "Did your",
+    "Does your",
+    "Will your",
+    "Can your"
+   ],
+   "written": "Di[d] [y]our",
+   "heard": "di[jer]",
+   "ipa": "ˈdɪdʒər",
+   "why": "Did 的 d + your 合成 j：dijer。Does your 的 z + y 合成 zh（duzher），Will your 中间是 l。",
+   "zh": "你们组把调查做完了吗？",
+   "ja": "チームはアンケートを終えましたか。"
+  },
+  {
+   "id": "snd-020",
+   "type": "assimilation",
+   "level": 500,
+   "text": "I told you the meeting was moved.",
+   "focus": "told you",
+   "options": [
+    "told you",
+    "told them",
+    "told him",
+    "told her"
+   ],
+   "written": "tol[d] [y]ou",
+   "heard": "tol[ja]",
+   "ipa": "ˈtoʊldʒə",
+   "why": "told 的 d + you 合成 j：tolja。told them、told him、told her 的 d 后面跟 th、h，听起来是 tol-dem、tol-dim、tol-der。",
+   "zh": "我跟你说过会议改时间了。",
+   "ja": "会議の時間が変更になったとお伝えしましたよね。"
+  },
+  {
+   "id": "snd-021",
+   "type": "weak",
+   "level": 400,
+   "text": "I want to change my reservation.",
+   "focus": "want to",
+   "options": [
+    "want to",
+    "wanted to",
+    "need to",
+    "have to"
+   ],
+   "written": "wan[t to]",
+   "heard": "wan[na]",
+   "ipa": "ˈwɑnə",
+   "why": "want to 在口语里缩成 wanna：t 被吞掉，to 弱成 ə。wanted to 多一个 -did 音节，need to 开头是 n，have to 是 haf-tə。",
+   "zh": "我想改一下预约。",
+   "ja": "予約を変更したいのですが。"
+  },
+  {
+   "id": "snd-022",
+   "type": "weak",
+   "level": 400,
+   "text": "We're going to launch the new product in May.",
+   "focus": "going to",
+   "options": [
+    "going to",
+    "planning to",
+    "hoping to",
+    "trying to"
+   ],
+   "written": "go[ing to]",
+   "heard": "go[nna]",
+   "ipa": "ˈgʌnə",
+   "why": "表示打算的 going to 常缩成 gonna，只有两个音节。planning to、hoping to、trying to 都更长，能听到 -ing。",
+   "zh": "我们打算五月推出新产品。",
+   "ja": "5月に新製品を発売する予定です。"
+  },
+  {
+   "id": "snd-023",
+   "type": "weak",
+   "level": 450,
+   "text": "I've got to finish this report by five.",
+   "focus": "I've got to",
+   "options": [
+    "I've got to",
+    "I have to",
+    "I want to",
+    "I need to"
+   ],
+   "written": "I've go[t to]",
+   "heard": "I've go[tta]",
+   "ipa": "aɪv ˈgɑɾə",
+   "why": "got to 缩成 gotta：两个 t 合成一个轻弹的 d 音（ga-də），前面的 I've 只剩一个轻轻的 v。I have to 是 haf-tə，I want to 是 wanna。",
+   "zh": "我得在五点前写完这份报告。",
+   "ja": "5時までにこの報告書を仕上げなければなりません。"
+  },
+  {
+   "id": "snd-024",
+   "type": "weak",
+   "level": 450,
+   "text": "You have to show your badge at the front desk.",
+   "focus": "have to",
+   "options": [
+    "have to",
+    "had to",
+    "want to",
+    "need to"
+   ],
+   "written": "ha[ve] to",
+   "heard": "ha[f]-ta",
+   "ipa": "ˈhæftə",
+   "why": "have to 的 v 被后面的 t 带成清音 f：haf-tə。had to 是 ha-tə（d 被 t 吞掉），听不到 f 的摩擦声。",
+   "zh": "你得在前台出示工牌。",
+   "ja": "受付で社員証を提示する必要があります。"
+  },
+  {
+   "id": "snd-025",
+   "type": "weak",
+   "level": 500,
+   "text": "She has to approve the budget first.",
+   "focus": "has to",
+   "options": [
+    "has to",
+    "had to",
+    "wants to",
+    "needs to"
+   ],
+   "written": "ha[s] to",
+   "heard": "ha[s]-ta",
+   "ipa": "ˈhæstə",
+   "why": "has to 的 z 被后面的 t 带成清音 s：has-tə。had to 没有 s 的嘶声，needs to 开头是 n。",
+   "zh": "预算得先由她批准。",
+   "ja": "まず彼女が予算を承認しなければなりません。"
+  },
+  {
+   "id": "snd-026",
+   "type": "weak",
+   "level": 500,
+   "text": "It's kind of difficult to find parking here.",
+   "focus": "kind of",
+   "options": [
+    "kind of",
+    "a bit",
+    "really",
+    "quite"
+   ],
+   "written": "kin[d of]",
+   "heard": "kin[da]",
+   "ipa": "ˈkaɪndə",
+   "why": "kind of 缩成 kinda：of 只剩一个 ə，v 完全不发。a bit 结尾的 t 停住，really 有清楚的 l。",
+   "zh": "这附近有点难找停车位。",
+   "ja": "この辺りは駐車場を見つけるのが少し難しいです。"
+  },
+  {
+   "id": "snd-027",
+   "type": "weak",
+   "level": 450,
+   "text": "A lot of customers asked about the discount.",
+   "focus": "A lot of",
+   "options": [
+    "A lot of",
+    "A couple of",
+    "Several",
+    "Most"
+   ],
+   "written": "A lo[t of]",
+   "heard": "a lo[tta]",
+   "ipa": "ə ˈlɑɾə",
+   "why": "a lot of 读成 a-lotta：t 夹在元音之间弹成轻 d，of 弱成 ə。A couple of 也弱读成 a-cupla，但开头是 k。",
+   "zh": "很多顾客问了折扣的事。",
+   "ja": "多くのお客様から割引について問い合わせがありました。"
+  },
+  {
+   "id": "snd-028",
+   "type": "weak",
+   "level": 650,
+   "text": "Please tell them the meeting is canceled.",
+   "focus": "tell them",
+   "options": [
+    "tell them",
+    "tell him",
+    "tell her",
+    "tell us"
+   ],
+   "written": "tell [th]em",
+   "heard": "tell-[']em",
+   "ipa": "ˈtɛləm",
+   "why": "them 弱读时 th 常常消失，只剩 əm：tell-em。tell him 也会掉 h，听起来是 tell-im——区别在元音：em 是 ə，im 是 ɪ。tell her 是 tell-er。",
+   "zh": "请告诉他们会议取消了。",
+   "ja": "会議が中止になったと彼らに伝えてください。"
+  },
+  {
+   "id": "snd-029",
+   "type": "weak",
+   "level": 550,
+   "text": "I can attend the workshop on Friday.",
+   "focus": "can",
+   "options": [
+    "can",
+    "can't",
+    "could",
+    "will"
+   ],
+   "written": "c[a]n",
+   "heard": "k[ə]n",
+   "ipa": "kən",
+   "why": "肯定句里的 can 弱读成 kən，几乎听不到元音，重音落在后面的动词 attend 上。can't 反而读得重、元音饱满（kæn），t 常常只是一个短停顿。",
+   "zh": "我周五可以参加研讨会。",
+   "ja": "金曜日のワークショップに参加できます。"
+  },
+  {
+   "id": "snd-030",
+   "type": "weak",
+   "level": 450,
+   "text": "We offer coffee and tea in the lobby.",
+   "focus": "coffee and tea",
+   "options": [
+    "coffee and tea",
+    "coffee or tea",
+    "coffee and cake",
+    "coffee and juice"
+   ],
+   "written": "coffee [and] tea",
+   "heard": "coffee-[n]-tea",
+   "ipa": "ˈkɔfi ən ˈti",
+   "why": "and 弱读成 ən，甚至只剩一个 n：coffee-n-tea。or 弱读成 ər：coffee-er-tea。听中间是鼻音 n 还是卷舌的 r。",
+   "zh": "大堂提供咖啡和茶。",
+   "ja": "ロビーではコーヒーと紅茶をご用意しています。"
+  },
+  {
+   "id": "snd-031",
+   "type": "weak",
+   "level": 500,
+   "text": "I'll wait for you at the entrance.",
+   "focus": "for you",
+   "options": [
+    "for you",
+    "with you",
+    "near you",
+    "for them"
+   ],
+   "written": "f[or] you",
+   "heard": "f[er]-ya",
+   "ipa": "fər jə",
+   "why": "for 弱读成 fər，you 弱读成 yə：fer-ya。with you 中间有 th 的摩擦，for them 结尾是 əm。",
+   "zh": "我在入口等你。",
+   "ja": "入口でお待ちしています。"
+  },
+  {
+   "id": "snd-032",
+   "type": "weak",
+   "level": 400,
+   "text": "Could I have a cup of coffee?",
+   "focus": "a cup of",
+   "options": [
+    "a cup of",
+    "a pot of",
+    "some",
+    "more"
+   ],
+   "written": "a cu[p of]",
+   "heard": "a cu[ppa]",
+   "ipa": "ə ˈkʌpə",
+   "why": "of 弱读只剩 ə，和前面的 p 连成 cuppa。a pot of 是 a-podda（t 弹成轻 d），some 和 more 都没有 p 的爆破。",
+   "zh": "能给我来杯咖啡吗？",
+   "ja": "コーヒーを一杯いただけますか。"
+  },
+  {
+   "id": "snd-033",
+   "type": "weak",
+   "level": 600,
+   "text": "We should have ordered more paper.",
+   "focus": "should have",
+   "options": [
+    "should have",
+    "could have",
+    "would have",
+    "must have"
+   ],
+   "written": "should [have]",
+   "heard": "should-[a]",
+   "ipa": "ˈʃʊdə",
+   "why": "should have 弱读成 shoulda：have 只剩 ə。could have（coulda）、would have（woulda）只差开头的 sh、k、w，must have 是 musta。",
+   "zh": "我们本该多订些纸的。",
+   "ja": "もっと用紙を注文しておくべきでした。"
+  },
+  {
+   "id": "snd-034",
+   "type": "weak",
+   "level": 600,
+   "text": "You could have called me earlier.",
+   "focus": "could have",
+   "options": [
+    "could have",
+    "should have",
+    "would have",
+    "must have"
+   ],
+   "written": "could [have]",
+   "heard": "could-[a]",
+   "ipa": "ˈkʊdə",
+   "why": "could have 读成 coulda，开头是卡在喉咙的 k；should have 开头是 sh，would have 开头要圆唇。",
+   "zh": "你本可以早点给我打电话的。",
+   "ja": "もっと早く電話してくれてもよかったのに。"
+  },
+  {
+   "id": "snd-035",
+   "type": "weak",
+   "level": 600,
+   "text": "What do you need for the presentation?",
+   "focus": "What do you",
+   "options": [
+    "What do you",
+    "What did you",
+    "What would you",
+    "What will you"
+   ],
+   "written": "Wha[t do y]ou",
+   "heard": "wha[dda]ya",
+   "ipa": "ˈwʌdəjə",
+   "why": "What do you 缩成 whaddaya：t 被 d 吞掉，do 和 you 都弱读成 ə。What did you 结尾有 j（wha-dija），What will you 中间是 l。",
+   "zh": "演示需要准备什么？",
+   "ja": "プレゼンには何が必要ですか。"
+  },
+  {
+   "id": "snd-036",
+   "type": "weak",
+   "level": 650,
+   "text": "Did you call him back?",
+   "focus": "call him",
+   "options": [
+    "call him",
+    "call them",
+    "call her",
+    "call us"
+   ],
+   "written": "call [h]im",
+   "heard": "cal-[l]im",
+   "ipa": "ˈkɔlɪm",
+   "why": "him 弱读时 h 消失，和 call 连成 cal-lim。call them 是 cal-lem，call her 是 cal-ler：听结尾是 m 还是 r。",
+   "zh": "你给他回电话了吗？",
+   "ja": "彼に折り返し電話しましたか。"
+  },
+  {
+   "id": "snd-037",
+   "type": "weak",
+   "level": 650,
+   "text": "I'll ask her to send the files.",
+   "focus": "ask her",
+   "options": [
+    "ask her",
+    "ask him",
+    "ask them",
+    "tell her"
+   ],
+   "written": "ask [h]er",
+   "heard": "as-[k]er",
+   "ipa": "ˈæskər",
+   "why": "her 弱读时 h 消失，和 ask 连成 as-ker。ask him 是 as-kim，ask them 是 as-kem：听结尾是 r 还是 m。",
+   "zh": "我会请她把文件发过来。",
+   "ja": "彼女にファイルを送ってもらうよう頼みます。"
+  },
+  {
+   "id": "snd-038",
+   "type": "weak",
+   "level": 500,
+   "text": "The shipment from Osaka arrived this morning.",
+   "focus": "from",
+   "options": [
+    "from",
+    "for",
+    "to",
+    "in"
+   ],
+   "written": "fr[o]m",
+   "heard": "fr[ə]m",
+   "ipa": "frəm",
+   "why": "from 弱读成 frəm，元音几乎听不到，只剩 fr 和结尾的 m。for 弱读是 fər，没有 m；to 弱读是 tə。",
+   "zh": "从大阪发来的货今天早上到了。",
+   "ja": "大阪からの荷物が今朝届きました。"
+  },
+  {
+   "id": "snd-039",
+   "type": "weak",
+   "level": 450,
+   "text": "Please leave your coat at the reception desk.",
+   "focus": "leave your",
+   "options": [
+    "leave your",
+    "leave our",
+    "leave their",
+    "bring your"
+   ],
+   "written": "leave y[our]",
+   "heard": "leave-y[er]",
+   "ipa": "ˈliv jər",
+   "why": "your 弱读成 yər。leave our 的 v 直接连到 our（lee-vower），leave their 中间有 th，bring your 开头是 br。",
+   "zh": "请把外套放在前台。",
+   "ja": "コートは受付にお預けください。"
+  },
+  {
+   "id": "snd-040",
+   "type": "weak",
+   "level": 500,
+   "text": "Would you like some more coffee?",
+   "focus": "some more",
+   "options": [
+    "some more",
+    "any more",
+    "some hot",
+    "a little more"
+   ],
+   "written": "s[o]me more",
+   "heard": "s[ə]m-more",
+   "ipa": "səm ˈmɔr",
+   "why": "some 弱读成 səm，和 more 的 m 连在一起，像一个拉长的 m：s'more。any more 开头是清楚的 e 音（en-ee）。",
+   "zh": "要再来点咖啡吗？",
+   "ja": "コーヒーのおかわりはいかがですか。"
+  },
+  {
+   "id": "snd-041",
+   "type": "elision",
+   "level": 450,
+   "text": "The package will arrive the next day.",
+   "focus": "next day",
+   "options": [
+    "next day",
+    "same day",
+    "last day",
+    "next week"
+   ],
+   "written": "nex[t] day",
+   "heard": "nex-day",
+   "ipa": "ˈnɛks ˈdeɪ",
+   "why": "next 结尾的 t 夹在 ks 和 d 之间，被吞掉：nex-day。last day 也会吞 t，但元音是 æ（las-day）；same day 开头是 s。",
+   "zh": "包裹第二天到。",
+   "ja": "荷物は翌日に届きます。"
+  },
+  {
+   "id": "snd-042",
+   "type": "elision",
+   "level": 450,
+   "text": "I just need a few more minutes.",
+   "focus": "just need",
+   "options": [
+    "just need",
+    "just needed",
+    "still need",
+    "only need"
+   ],
+   "written": "jus[t] need",
+   "heard": "jus-need",
+   "ipa": "ˈdʒʌs ˈnid",
+   "why": "just 的 t 夹在 s 和 n 之间被吞掉：jus-need。just needed 结尾多一个 -did 音节；still need 开头是 st。",
+   "zh": "我只需要再多几分钟。",
+   "ja": "あと数分だけ時間をください。"
+  },
+  {
+   "id": "snd-043",
+   "type": "elision",
+   "level": 450,
+   "text": "We must be at the airport by noon.",
+   "focus": "must be",
+   "options": [
+    "must be",
+    "might be",
+    "should be",
+    "will be"
+   ],
+   "written": "mus[t] be",
+   "heard": "mus-be",
+   "ipa": "ˈmʌs bi",
+   "why": "must 的 t 在 b 前面被吞掉：mus-be。might be 的元音是 ai（my-be），should be 开头是 sh。",
+   "zh": "我们必须中午前到机场。",
+   "ja": "正午までに空港に着いていなければなりません。"
+  },
+  {
+   "id": "snd-044",
+   "type": "elision",
+   "level": 400,
+   "text": "Is this your first time in Tokyo?",
+   "focus": "first time",
+   "options": [
+    "first time",
+    "first trip",
+    "last time",
+    "third time"
+   ],
+   "written": "firs[t] time",
+   "heard": "firs-time",
+   "ipa": "ˈfɜrs ˈtaɪm",
+   "why": "first 的 t 和 time 的 t 挨着，只发一次：firs-time。last time 开头是 l，third time 没有 s 的嘶声。",
+   "zh": "这是你第一次来东京吗？",
+   "ja": "東京は初めてですか。"
+  },
+  {
+   "id": "snd-045",
+   "type": "elision",
+   "level": 400,
+   "text": "Let me check the schedule.",
+   "focus": "Let me",
+   "options": [
+    "Let me",
+    "Let's",
+    "Let him",
+    "Let us"
+   ],
+   "written": "Le[t] me",
+   "heard": "le[mme]",
+   "ipa": "ˈlɛmi",
+   "why": "Let me 的 t 被 m 吞掉，读成 lemme。Let's 结尾是 s；Let him 的 h 省掉后像 le-dim；Let us 是 le-dus。",
+   "zh": "我查一下日程。",
+   "ja": "スケジュールを確認させてください。"
+  },
+  {
+   "id": "snd-046",
+   "type": "elision",
+   "level": 400,
+   "text": "Give me a call when you arrive.",
+   "focus": "Give me",
+   "options": [
+    "Give me",
+    "Give us",
+    "Give him",
+    "Give them"
+   ],
+   "written": "Gi[ve] me",
+   "heard": "gi[mme]",
+   "ipa": "ˈgɪmi",
+   "why": "Give me 的 v 被 m 吞掉，读成 gimme。Give us 的 v 连到 us（gi-vus），Give him 像 gi-vim，Give them 像 gi-vem。",
+   "zh": "你到了给我打个电话。",
+   "ja": "着いたら電話してください。"
+  },
+  {
+   "id": "snd-047",
+   "type": "elision",
+   "level": 550,
+   "text": "I can't make it to the dinner tonight.",
+   "focus": "can't",
+   "options": [
+    "can't",
+    "can",
+    "could",
+    "won't"
+   ],
+   "written": "can'[t]",
+   "heard": "kan",
+   "ipa": "ˈkæn",
+   "why": "否定的 can't 读得重，元音是饱满的 æ，结尾的 t 常常只是一个短停顿，几乎听不见。分辨 can 和 can't 要听元音：轻的 kən 是 can，重的 kæn 是 can't。",
+   "zh": "我今晚的晚餐去不了了。",
+   "ja": "今夜の夕食会には行けません。"
+  },
+  {
+   "id": "snd-048",
+   "type": "elision",
+   "level": 450,
+   "text": "I don't know where the files are.",
+   "focus": "don't know",
+   "options": [
+    "don't know",
+    "didn't know",
+    "do know",
+    "won't know"
+   ],
+   "written": "don'[t] know",
+   "heard": "don-know",
+   "ipa": "doʊn ˈnoʊ",
+   "why": "don't 的 t 夹在 n 和 n 之间被吞掉：don-know。didn't know 多一个音节（didn-know），won't know 开头是 w。",
+   "zh": "我不知道文件在哪里。",
+   "ja": "ファイルがどこにあるかわかりません。"
+  },
+  {
+   "id": "snd-049",
+   "type": "elision",
+   "level": 650,
+   "text": "She asked me to review the proposal.",
+   "focus": "asked me",
+   "options": [
+    "asked me",
+    "asks me",
+    "asked him",
+    "told me"
+   ],
+   "written": "as[k]ed me",
+   "heard": "ast-me",
+   "ipa": "ˈæst mi",
+   "why": "asked 的 k 夹在 s 和 t 之间被吞掉，只剩 ast，t 也很轻。asks me 结尾是 s 的嘶声（asks-me），过去时反而更短。",
+   "zh": "她让我审阅提案。",
+   "ja": "彼女に提案書の確認を頼まれました。"
+  },
+  {
+   "id": "snd-050",
+   "type": "elision",
+   "level": 450,
+   "text": "The store opened last month.",
+   "focus": "last month",
+   "options": [
+    "last month",
+    "last week",
+    "this month",
+    "last March"
+   ],
+   "written": "las[t] month",
+   "heard": "las-month",
+   "ipa": "ˈlæs ˈmʌnθ",
+   "why": "last 的 t 在 m 前被吞掉：las-month。不要等那个 t，听不到是正常的。this month 开头是 th。",
+   "zh": "这家店上个月开业了。",
+   "ja": "その店は先月オープンしました。"
+  },
+  {
+   "id": "snd-051",
+   "type": "elision",
+   "level": 450,
+   "text": "Please send the documents by Friday.",
+   "focus": "send the",
+   "options": [
+    "send the",
+    "send these",
+    "send those",
+    "sign the"
+   ],
+   "written": "sen[d] the",
+   "heard": "sen-the",
+   "ipa": "ˈsɛn ðə",
+   "why": "send 的 d 夹在 n 和 th 之间被吞掉：sen-the。send these、send those 的 th 后面元音更长；sign the 的元音是 ai。",
+   "zh": "请在周五前把文件寄过来。",
+   "ja": "金曜日までに書類を送ってください。"
+  },
+  {
+   "id": "snd-052",
+   "type": "elision",
+   "level": 450,
+   "text": "We need to hire two more people.",
+   "focus": "need to",
+   "options": [
+    "need to",
+    "needed to",
+    "want to",
+    "have to"
+   ],
+   "written": "nee[d] to",
+   "heard": "nee-ta",
+   "ipa": "ˈni tə",
+   "why": "need 的 d 碰到 to 的 t，只发一个 t：nee-tə。needed to 多一个音节（nee-did-tə），want to 是 wanna。",
+   "zh": "我们需要再招两个人。",
+   "ja": "あと二人採用する必要があります。"
+  },
+  {
+   "id": "snd-053",
+   "type": "elision",
+   "level": 500,
+   "text": "I used to work in the sales department.",
+   "focus": "used to",
+   "options": [
+    "used to",
+    "want to",
+    "have to",
+    "plan to"
+   ],
+   "written": "use[d] to",
+   "heard": "yus-ta",
+   "ipa": "ˈjustə",
+   "why": "used to 的 d 被 t 吞掉，s 也变成清音：yus-tə，和 use to 听起来一样。have to 是 haf-tə，want to 是 wanna。",
+   "zh": "我以前在销售部工作。",
+   "ja": "以前は営業部で働いていました。"
+  },
+  {
+   "id": "snd-054",
+   "type": "elision",
+   "level": 550,
+   "text": "You're supposed to sign in at the front desk.",
+   "focus": "supposed to",
+   "options": [
+    "supposed to",
+    "going to",
+    "able to",
+    "asked to"
+   ],
+   "written": "suppose[d] to",
+   "heard": "s'pos-ta",
+   "ipa": "səˈpoʊstə",
+   "why": "supposed to 的 d 被 t 吞掉：suppos-tə；口语里开头的 sə 也常常弱化，变成 s'posta。",
+   "zh": "你应该在前台签到。",
+   "ja": "受付で記帳することになっています。"
+  },
+  {
+   "id": "snd-055",
+   "type": "elision",
+   "level": 600,
+   "text": "Shipping costs have gone up.",
+   "focus": "costs",
+   "options": [
+    "costs",
+    "times",
+    "rates",
+    "fees"
+   ],
+   "written": "cos[t]s",
+   "heard": "coss",
+   "ipa": "ˈkɑs",
+   "why": "costs 结尾 sts 三个辅音挤在一起，中间的 t 被吞掉，听起来像一个拉长的 s：coss。复数的线索就是那个长 s。",
+   "zh": "运费涨了。",
+   "ja": "送料が値上がりしました。"
+  },
+  {
+   "id": "snd-056",
+   "type": "elision",
+   "level": 550,
+   "text": "The project will take six months.",
+   "focus": "six months",
+   "options": [
+    "six months",
+    "six weeks",
+    "sixteen months",
+    "two months"
+   ],
+   "written": "six mon[th]s",
+   "heard": "six mons",
+   "ipa": "ˈsɪks ˈmʌns",
+   "why": "months 结尾的 th 夹在 n 和 s 之间，母语者常常直接省掉：mons。sixteen 的重音在后（six-TEEN）。",
+   "zh": "这个项目要花六个月。",
+   "ja": "このプロジェクトには6か月かかります。"
+  },
+  {
+   "id": "snd-057",
+   "type": "elision",
+   "level": 500,
+   "text": "Could you hand me that folder?",
+   "focus": "hand me",
+   "options": [
+    "hand me",
+    "send me",
+    "hand him",
+    "bring me"
+   ],
+   "written": "han[d] me",
+   "heard": "han-me",
+   "ipa": "ˈhæn mi",
+   "why": "hand 的 d 夹在 n 和 m 之间被吞掉：han-me。send me 开头是 s，hand him 的 h 弱化后是 han-dim。",
+   "zh": "能把那个文件夹递给我吗？",
+   "ja": "そのフォルダーを取っていただけますか。"
+  },
+  {
+   "id": "snd-058",
+   "type": "elision",
+   "level": 450,
+   "text": "Most people prefer the morning session.",
+   "focus": "Most people",
+   "options": [
+    "Most people",
+    "Many people",
+    "More people",
+    "Few people"
+   ],
+   "written": "Mos[t] people",
+   "heard": "mos-people",
+   "ipa": "ˈmoʊs ˈpipl",
+   "why": "most 的 t 在 p 前面被吞掉：mos-people。More people 结尾是 r，没有 s 的嘶声；Many people 中间是 n。",
+   "zh": "大多数人更喜欢上午那场。",
+   "ja": "ほとんどの人は午前の部を好みます。"
+  },
+  {
+   "id": "snd-059",
+   "type": "elision",
+   "level": 650,
+   "text": "We kept the receipts.",
+   "focus": "kept the",
+   "options": [
+    "kept the",
+    "keep the",
+    "kept these",
+    "keep these"
+   ],
+   "written": "kep[t] the",
+   "heard": "kep-the",
+   "ipa": "ˈkɛp ðə",
+   "why": "kept 的 t 夹在 p 和 th 之间，几乎听不到。判断时态要靠元音：kept 是短的 e（kep），keep 是长的 ee。",
+   "zh": "我们保留了收据。",
+   "ja": "領収書は保管しておきました。"
+  },
+  {
+   "id": "snd-060",
+   "type": "elision",
+   "level": 550,
+   "text": "The handbook is on the shelf.",
+   "focus": "handbook",
+   "options": [
+    "handbook",
+    "notebook",
+    "textbook",
+    "guidebook"
+   ],
+   "written": "han[d]book",
+   "heard": "ham-book",
+   "ipa": "ˈhæmbʊk",
+   "why": "handbook 的 d 被吞掉，n 又被后面的 b 带成 m：ham-book。这是省音加同化。notebook 开头是 no，textbook 开头是 tex。",
+   "zh": "手册在书架上。",
+   "ja": "ハンドブックは棚にあります。"
+  },
+  {
+   "id": "snd-061",
+   "type": "linking",
+   "level": 500,
+   "text": "Please check it out before the meeting.",
+   "focus": "check it out",
+   "options": [
+    "check it out",
+    "check them out",
+    "check it again",
+    "check it now"
+   ],
+   "written": "chec[k i]t [o]ut",
+   "heard": "che-ki-[d]out",
+   "ipa": "ˈtʃɛkɪˈɾaʊt",
+   "why": "check 的 k 连到 it，it 的 t 夹在元音之间弹成轻 d，再连到 out：che-ki-dout，三个词像一个词。check them out 中间有 th（che-kem-out）。",
+   "zh": "请在会议前看一下。",
+   "ja": "会議の前に確認しておいてください。"
+  },
+  {
+   "id": "snd-062",
+   "type": "linking",
+   "level": 450,
+   "text": "Can you pick it up from the front desk?",
+   "focus": "pick it up",
+   "options": [
+    "pick it up",
+    "pick them up",
+    "pick one up",
+    "bring it up"
+   ],
+   "written": "pic[k i]t [u]p",
+   "heard": "pi-ki-[d]up",
+   "ipa": "ˈpɪkɪˈɾʌp",
+   "why": "pick it up 连成 pi-ki-dup：k 连到 it，t 弹成轻 d 再连到 up。pick them up 中间是 th 或 'em（pi-kem-up），pick one up 中间是 w。",
+   "zh": "你能去前台取一下吗？",
+   "ja": "受付で受け取っていただけますか。"
+  },
+  {
+   "id": "snd-063",
+   "type": "linking",
+   "level": 450,
+   "text": "Please fill it out and return it to me.",
+   "focus": "fill it out",
+   "options": [
+    "fill it out",
+    "fill them out",
+    "print it out",
+    "fill it in"
+   ],
+   "written": "fil[l i]t [o]ut",
+   "heard": "fi-li-[d]out",
+   "ipa": "ˈfɪlɪˈɾaʊt",
+   "why": "fill 的 l 连到 it，t 弹成轻 d 连到 out：fi-li-dout。fill it in 结尾是 in 的鼻音，print it out 开头是 pr。",
+   "zh": "请填好后交给我。",
+   "ja": "記入して私に返してください。"
+  },
+  {
+   "id": "snd-064",
+   "type": "linking",
+   "level": 450,
+   "text": "Turn it off when you leave the room.",
+   "focus": "Turn it off",
+   "options": [
+    "Turn it off",
+    "Turn it on",
+    "Turn them off",
+    "Turn it down"
+   ],
+   "written": "Tur[n i]t [o]ff",
+   "heard": "tur-ni-[d]off",
+   "ipa": "ˈtɜrnɪˈɾɔf",
+   "why": "turn 的 n 连到 it，t 弹成 d 再连到 off：tur-ni-doff。on 和 off 只差结尾：off 有 f 的摩擦，on 是鼻音 n。",
+   "zh": "离开房间时把它关掉。",
+   "ja": "部屋を出るときは消してください。"
+  },
+  {
+   "id": "snd-065",
+   "type": "linking",
+   "level": 400,
+   "text": "It takes about an hour to get there.",
+   "focus": "an hour",
+   "options": [
+    "an hour",
+    "half an hour",
+    "one hour",
+    "two hours"
+   ],
+   "written": "a[n] [h]our",
+   "heard": "a-[n]our",
+   "ipa": "əˈnaʊər",
+   "why": "hour 的 h 不发音，an 的 n 直接连到 our：a-nour。half an hour 是 ha-fa-nour，one hour 开头是 w。",
+   "zh": "到那里大约需要一个小时。",
+   "ja": "そこまで約1時間かかります。"
+  },
+  {
+   "id": "snd-066",
+   "type": "linking",
+   "level": 500,
+   "text": "Let's look at it again tomorrow.",
+   "focus": "look at it",
+   "options": [
+    "look at it",
+    "look into it",
+    "look at them",
+    "talk about it"
+   ],
+   "written": "loo[k a]t [i]t",
+   "heard": "loo-ka-[d]it",
+   "ipa": "ˈlʊkəɾɪt",
+   "why": "look 的 k 连到 at，at 的 t 弹成 d 再连到 it：loo-ka-dit。look into it 中间有 n（loo-kin-tu-it），look at them 结尾是 th。",
+   "zh": "我们明天再看看吧。",
+   "ja": "明日もう一度見てみましょう。"
+  },
+  {
+   "id": "snd-067",
+   "type": "linking",
+   "level": 400,
+   "text": "Is it ready yet?",
+   "focus": "Is it",
+   "options": [
+    "Is it",
+    "Isn't it",
+    "Was it",
+    "Is this"
+   ],
+   "written": "I[s i]t",
+   "heard": "i-[z]it",
+   "ipa": "ɪˈzɪt",
+   "why": "Is 的 s（发 z）连到 it：i-zit，像一个词。Isn't it 中间多一个 n（izn-it），Is this 是 iz-this。",
+   "zh": "准备好了吗？",
+   "ja": "もう準備はできましたか。"
+  },
+  {
+   "id": "snd-068",
+   "type": "linking",
+   "level": 500,
+   "text": "We'll set up a meeting next week.",
+   "focus": "set up a",
+   "options": [
+    "set up a",
+    "set up the",
+    "set a",
+    "schedule a"
+   ],
+   "written": "se[t u]p [a]",
+   "heard": "se-[d]u-pa",
+   "ipa": "ˈsɛɾʌpə",
+   "why": "set 的 t 在元音前弹成轻 d，up 的 p 再连到 a：se-du-pa。set up the 结尾是 the，set a 是 se-də，没有 p。",
+   "zh": "我们下周安排个会议。",
+   "ja": "来週、会議を設定しましょう。"
+  },
+  {
+   "id": "snd-069",
+   "type": "linking",
+   "level": 450,
+   "text": "Please hand in your report by Friday.",
+   "focus": "hand in",
+   "options": [
+    "hand in",
+    "send in",
+    "hand out",
+    "turn in"
+   ],
+   "written": "han[d i]n",
+   "heard": "han-[d]in",
+   "ipa": "hænˈdɪn",
+   "why": "hand 的 d 连到 in：han-din，像一个词。hand out 结尾是 out 的 aʊ（han-dout），send in 开头是 s。",
+   "zh": "请在周五前交报告。",
+   "ja": "金曜日までに報告書を提出してください。"
+  },
+  {
+   "id": "snd-070",
+   "type": "linking",
+   "level": 450,
+   "text": "I'll log in and check the numbers.",
+   "focus": "log in",
+   "options": [
+    "log in",
+    "log on",
+    "sign in",
+    "look in"
+   ],
+   "written": "lo[g i]n",
+   "heard": "lo-[g]in",
+   "ipa": "lɑˈgɪn",
+   "why": "log 的 g 连到 in：lo-gin。log on 结尾元音是 ɑ（lo-gon），sign in 是 sai-nin。",
+   "zh": "我登录后查一下数字。",
+   "ja": "ログインして数字を確認します。"
+  },
+  {
+   "id": "snd-071",
+   "type": "linking",
+   "level": 450,
+   "text": "Can I take a look at the menu?",
+   "focus": "take a look at",
+   "options": [
+    "take a look at",
+    "have a look at",
+    "look at",
+    "take a copy of"
+   ],
+   "written": "ta[ke a] loo[k a]t",
+   "heard": "tay-[k]a loo-[k]at",
+   "ipa": "ˈteɪkə ˈlʊkət",
+   "why": "take 的 k 连到 a，look 的 k 连到 at：tay-kə loo-kət。have a look at 开头是 ha-və。",
+   "zh": "我能看一下菜单吗？",
+   "ja": "メニューを見せていただけますか。"
+  },
+  {
+   "id": "snd-072",
+   "type": "linking",
+   "level": 450,
+   "text": "First of all, thank you for coming.",
+   "focus": "First of all",
+   "options": [
+    "First of all",
+    "Most of all",
+    "Above all",
+    "After all"
+   ],
+   "written": "Firs[t o]f [a]ll",
+   "heard": "firs-[t]ə-[v]all",
+   "ipa": "ˈfɜrstəˈvɔl",
+   "why": "first 的 t 连到 of，of 的 v 再连到 all：firs-tə-vall。Most of all 开头是 mos，After all 开头是 af。",
+   "zh": "首先，感谢大家前来。",
+   "ja": "まず、お越しいただきありがとうございます。"
+  },
+  {
+   "id": "snd-073",
+   "type": "linking",
+   "level": 550,
+   "text": "Our office is on the second floor.",
+   "focus": "office is",
+   "options": [
+    "office is",
+    "offices are",
+    "office was",
+    "office isn't"
+   ],
+   "written": "offic[e i]s",
+   "heard": "offi-[s]is",
+   "ipa": "ˈɔfɪsɪz",
+   "why": "office 的 s 连到 is：offi-sis，像一个词。offices are 是 offi-siz-er，多一个音节；office was 中间有 w。",
+   "zh": "我们办公室在二楼。",
+   "ja": "当社のオフィスは2階にあります。"
+  },
+  {
+   "id": "snd-074",
+   "type": "linking",
+   "level": 600,
+   "text": "Can you put it on my account?",
+   "focus": "put it on",
+   "options": [
+    "put it on",
+    "put them on",
+    "put it in",
+    "charge it to"
+   ],
+   "written": "pu[t i]t [o]n",
+   "heard": "pu-[d]i-[d]on",
+   "ipa": "ˈpʊɾɪˈɾɑn",
+   "why": "两个 t 都夹在元音之间，弹成轻 d：pu-di-don。put it in 结尾是 in（pu-di-din），听最后的元音。",
+   "zh": "能记在我的账上吗？",
+   "ja": "私のアカウントに付けていただけますか。"
+  },
+  {
+   "id": "snd-075",
+   "type": "linking",
+   "level": 550,
+   "text": "We ran out of paper again.",
+   "focus": "ran out of",
+   "options": [
+    "ran out of",
+    "run out of",
+    "are out of",
+    "ran short of"
+   ],
+   "written": "ra[n o]u[t o]f",
+   "heard": "ra-[n]ou-[d]ə",
+   "ipa": "ræˈnaʊɾə",
+   "why": "ran 的 n 连到 out，out 的 t 弹成 d 再连 of：ra-nou-də。run out of 的元音是 ʌ（ru-nou-də）。",
+   "zh": "我们又没纸了。",
+   "ja": "また用紙を切らしてしまいました。"
+  },
+  {
+   "id": "snd-076",
+   "type": "linking",
+   "level": 500,
+   "text": "Please keep it in a safe place.",
+   "focus": "keep it in",
+   "options": [
+    "keep it in",
+    "keep them in",
+    "put it in",
+    "keep it on"
+   ],
+   "written": "kee[p i]t [i]n",
+   "heard": "kee-[p]i-[d]in",
+   "ipa": "ˈkipɪˈɾɪn",
+   "why": "keep 的 p 连到 it，it 的 t 弹成 d 连到 in：kee-pi-din。keep it on 结尾是 on（kee-pi-don），put it in 开头是 pu。",
+   "zh": "请把它放在安全的地方。",
+   "ja": "安全な場所に保管してください。"
+  },
+  {
+   "id": "snd-077",
+   "type": "linking",
+   "level": 450,
+   "text": "We'll need an extra chair.",
+   "focus": "an extra",
+   "options": [
+    "an extra",
+    "another",
+    "one more",
+    "a spare"
+   ],
+   "written": "a[n e]xtra",
+   "heard": "a-[n]extra",
+   "ipa": "əˈnɛkstrə",
+   "why": "an 的 n 连到 extra：a-nextra，听起来像 next 的开头。another 中间是 th（a-nother）。",
+   "zh": "我们还需要一把椅子。",
+   "ja": "椅子がもう一脚必要です。"
+  },
+  {
+   "id": "snd-078",
+   "type": "linking",
+   "level": 450,
+   "text": "Where are all of the brochures?",
+   "focus": "all of",
+   "options": [
+    "all of",
+    "most of",
+    "some of",
+    "both of"
+   ],
+   "written": "al[l o]f",
+   "heard": "a-[l]əv",
+   "ipa": "ˈɔləv",
+   "why": "all 的 l 连到 of：a-ləv。most of 是 mos-təv，some of 是 su-məv，both of 是 bo-thəv。",
+   "zh": "宣传册都在哪儿？",
+   "ja": "パンフレットは全部どこにありますか。"
+  },
+  {
+   "id": "snd-079",
+   "type": "linking",
+   "level": 550,
+   "text": "I'm afraid I can't come in on Saturday.",
+   "focus": "come in on",
+   "options": [
+    "come in on",
+    "come back on",
+    "work on",
+    "come on"
+   ],
+   "written": "com[e i]n [o]n",
+   "heard": "cu-[m]i-[n]on",
+   "ipa": "ˈkʌmɪˈnɑn",
+   "why": "三个词首尾相连：come 的 m 连到 in，in 的 n 再连到 on：cu-mi-non。come back on 中间有 b 的爆破。",
+   "zh": "恐怕我周六来不了公司。",
+   "ja": "申し訳ありませんが、土曜日は出社できません。"
+  },
+  {
+   "id": "snd-080",
+   "type": "linking",
+   "level": 400,
+   "text": "Can I ask a question?",
+   "focus": "ask a",
+   "options": [
+    "ask a",
+    "ask one",
+    "ask you a",
+    "answer a"
+   ],
+   "written": "as[k a]",
+   "heard": "as-[k]ə",
+   "ipa": "ˈæskə",
+   "why": "ask 的 k 连到 a：as-kə，冠词 a 几乎被吞进前一个词。ask you a 中间会出现 you（as-kyu-wə）。",
+   "zh": "我能问个问题吗？",
+   "ja": "質問してもよろしいですか。"
+  },
+  {
+   "id": "snd-081",
+   "type": "flap",
+   "level": 450,
+   "text": "The meeting starts at two thirty.",
+   "focus": "two thirty",
+   "options": [
+    "two thirty",
+    "two thirteen",
+    "two forty",
+    "two fourteen"
+   ],
+   "written": "two thir[t]y",
+   "heard": "two thir-[d]y",
+   "ipa": "ˈtu ˈθɜrɾi",
+   "why": "thirty 的 t 夹在元音之间，弹成轻 d：THIR-dy，重音在前。thirteen 的 t 清楚有力，重音在后：thir-TEEN。",
+   "zh": "会议两点半开始。",
+   "ja": "会議は2時半に始まります。"
+  },
+  {
+   "id": "snd-082",
+   "type": "flap",
+   "level": 450,
+   "text": "The tickets cost forty dollars.",
+   "focus": "forty",
+   "options": [
+    "forty",
+    "fourteen",
+    "fifty",
+    "four"
+   ],
+   "written": "for[t]y",
+   "heard": "for-[d]y",
+   "ipa": "ˈfɔrɾi",
+   "why": "forty 的 t 弹成轻 d，重音在前：FOR-dy。fourteen 重音在后、t 清楚：four-TEEN。fifty 中间是 f。",
+   "zh": "票价四十美元。",
+   "ja": "チケットは40ドルです。"
+  },
+  {
+   "id": "snd-083",
+   "type": "flap",
+   "level": 450,
+   "text": "We have twenty boxes left.",
+   "focus": "twenty",
+   "options": [
+    "twenty",
+    "seventy",
+    "twelve",
+    "plenty of"
+   ],
+   "written": "twen[t]y",
+   "heard": "twe-[n]y",
+   "ipa": "ˈtwɛni",
+   "why": "nt 里的 t 常被吞掉：twenty 读成 twenny。seventy 也会变成 seveny，但多一个音节；twelve 结尾是 lv。",
+   "zh": "我们还剩二十个箱子。",
+   "ja": "箱はあと20個残っています。"
+  },
+  {
+   "id": "snd-084",
+   "type": "flap",
+   "level": 450,
+   "text": "The printer on the third floor is broken.",
+   "focus": "printer",
+   "options": [
+    "printer",
+    "scanner",
+    "projector",
+    "heater"
+   ],
+   "written": "prin[t]er",
+   "heard": "prin-[n]er",
+   "ipa": "ˈprɪnər",
+   "why": "printer 的 nt 里，t 被吞掉：prinner。scanner 开头是 sk，heater 中间是弹音 d（hee-der）。",
+   "zh": "三楼的打印机坏了。",
+   "ja": "3階のプリンターが故障しています。"
+  },
+  {
+   "id": "snd-085",
+   "type": "flap",
+   "level": 500,
+   "text": "She has an interview at the bank.",
+   "focus": "interview",
+   "options": [
+    "interview",
+    "appointment",
+    "internship",
+    "account"
+   ],
+   "written": "in[t]erview",
+   "heard": "in-[n]erview",
+   "ipa": "ˈɪnərvju",
+   "why": "interview 的 nt 里 t 常被吞掉：innerview。internship 也会变成 innernship，但结尾是 ship。",
+   "zh": "她在银行有个面试。",
+   "ja": "彼女は銀行で面接があります。"
+  },
+  {
+   "id": "snd-086",
+   "type": "flap",
+   "level": 500,
+   "text": "The international conference was a success.",
+   "focus": "international",
+   "options": [
+    "international",
+    "national",
+    "internal",
+    "annual"
+   ],
+   "written": "in[t]ernational",
+   "heard": "i[nn]er-national",
+   "ipa": "ˌɪnərˈnæʃənl",
+   "why": "international 的 nt 里 t 被吞掉：inner-national。national 没有前面的 inner，internal 结尾是 nəl。",
+   "zh": "国际会议很成功。",
+   "ja": "国際会議は成功を収めました。"
+  },
+  {
+   "id": "snd-087",
+   "type": "flap",
+   "level": 400,
+   "text": "Could you get it for me?",
+   "focus": "get it",
+   "options": [
+    "get it",
+    "get them",
+    "get one",
+    "bring it"
+   ],
+   "written": "ge[t] [i]t",
+   "heard": "ge-[d]it",
+   "ipa": "ˈgɛɾɪt",
+   "why": "get 的 t 夹在元音之间，弹成轻 d：ge-dit。get them 的 t 停住，后面是 th；get one 中间是 w。",
+   "zh": "能帮我拿一下吗？",
+   "ja": "取っていただけますか。"
+  },
+  {
+   "id": "snd-088",
+   "type": "flap",
+   "level": 400,
+   "text": "What about Thursday afternoon?",
+   "focus": "What about",
+   "options": [
+    "What about",
+    "How about",
+    "Why not",
+    "Or maybe"
+   ],
+   "written": "Wha[t a]bout",
+   "heard": "wha-[d]a-bout",
+   "ipa": "ˈwʌɾəˈbaʊt",
+   "why": "What 的 t 弹成轻 d 连到 about：wha-də-bout。How about 开头是 h，没有那个 d。",
+   "zh": "周四下午怎么样？",
+   "ja": "木曜日の午後はいかがですか。"
+  },
+  {
+   "id": "snd-089",
+   "type": "flap",
+   "level": 500,
+   "text": "I got a call from the bank.",
+   "focus": "got a",
+   "options": [
+    "got a",
+    "get a",
+    "got the",
+    "had a"
+   ],
+   "written": "go[t] a",
+   "heard": "go-[d]a",
+   "ipa": "ˈgɑɾə",
+   "why": "got 的 t 夹在元音间弹成轻 d：go-də。get a 的元音是 e（ge-də），要靠元音判断时态。got the 的 t 停住。",
+   "zh": "我接到了银行的电话。",
+   "ja": "銀行から電話がありました。"
+  },
+  {
+   "id": "snd-090",
+   "type": "flap",
+   "level": 400,
+   "text": "Wait a minute, I'll get my notes.",
+   "focus": "Wait a minute",
+   "options": [
+    "Wait a minute",
+    "Wait a moment",
+    "Wait a second",
+    "Just a minute"
+   ],
+   "written": "Wai[t] a minute",
+   "heard": "way-[d]a minit",
+   "ipa": "ˈweɪɾə ˈmɪnɪt",
+   "why": "Wait 的 t 弹成 d 连到 a：way-də。Just a minute 开头是 jus，Wait a second 后半有 s。",
+   "zh": "等一下，我去拿笔记。",
+   "ja": "少々お待ちください、メモを取ってきます。"
+  },
+  {
+   "id": "snd-091",
+   "type": "flap",
+   "level": 500,
+   "text": "The water heater needs to be replaced.",
+   "focus": "water heater",
+   "options": [
+    "water heater",
+    "water meter",
+    "water filter",
+    "air heater"
+   ],
+   "written": "wa[t]er hea[t]er",
+   "heard": "wa-[d]er hee-[d]er",
+   "ipa": "ˈwɔɾər ˈhiɾər",
+   "why": "water 和 heater 的 t 都夹在元音之间，弹成轻 d：wa-der hee-der。water filter 的 t 跟在 l 后面，不弹。",
+   "zh": "热水器需要更换。",
+   "ja": "給湯器を交換する必要があります。"
+  },
+  {
+   "id": "snd-092",
+   "type": "flap",
+   "level": 400,
+   "text": "It's a little hot in here.",
+   "focus": "a little",
+   "options": [
+    "a little",
+    "a bit",
+    "very",
+    "quite"
+   ],
+   "written": "a li[tt]le",
+   "heard": "a li-[d]le",
+   "ipa": "ə ˈlɪɾl",
+   "why": "little 的 tt 弹成轻 d：li-dle。a bit 结尾的 t 停住不弹。",
+   "zh": "这里有点热。",
+   "ja": "ここは少し暑いですね。"
+  },
+  {
+   "id": "snd-093",
+   "type": "flap",
+   "level": 450,
+   "text": "Is there a better time to call?",
+   "focus": "better",
+   "options": [
+    "better",
+    "later",
+    "good",
+    "bad"
+   ],
+   "written": "be[tt]er",
+   "heard": "be-[d]er",
+   "ipa": "ˈbɛɾər",
+   "why": "better 的 tt 弹成轻 d：bedder。later 也会弹成 lay-der，但元音是 ei。",
+   "zh": "有更方便打电话的时间吗？",
+   "ja": "お電話するのにもっと都合のよい時間はありますか。"
+  },
+  {
+   "id": "snd-094",
+   "type": "flap",
+   "level": 500,
+   "text": "Can we meet at eight?",
+   "focus": "at eight",
+   "options": [
+    "at eight",
+    "at nine",
+    "by eight",
+    "at ten"
+   ],
+   "written": "a[t] eight",
+   "heard": "a-[d]eight",
+   "ipa": "əˈɾeɪt",
+   "why": "at 的 t 后面接元音，弹成轻 d：ə-deight。by eight 开头是 bai，at nine 的 t 停住。",
+   "zh": "我们八点能碰头吗？",
+   "ja": "8時に会えますか。"
+  },
+  {
+   "id": "snd-095",
+   "type": "flap",
+   "level": 400,
+   "text": "We need a map of the city.",
+   "focus": "city",
+   "options": [
+    "city",
+    "country",
+    "area",
+    "building"
+   ],
+   "written": "ci[t]y",
+   "heard": "ci-[d]y",
+   "ipa": "ˈsɪɾi",
+   "why": "city 的 t 夹在元音之间弹成轻 d：si-dy。building 的 d 和 l 都很清楚，country 开头是 k。",
+   "zh": "我们需要一张城市地图。",
+   "ja": "市内地図が必要です。"
+  },
+  {
+   "id": "snd-096",
+   "type": "flap",
+   "level": 450,
+   "text": "Can you write it down?",
+   "focus": "write it down",
+   "options": [
+    "write it down",
+    "write them down",
+    "write it up",
+    "note it down"
+   ],
+   "written": "wri[t]e [i]t down",
+   "heard": "wri-[d]it down",
+   "ipa": "ˈraɪɾɪt ˈdaʊn",
+   "why": "write 的 t 弹成轻 d 连到 it：wri-dit，听起来和 ride it 很像。write them down 中间有 th。",
+   "zh": "你能把它写下来吗？",
+   "ja": "書き留めていただけますか。"
+  },
+  {
+   "id": "snd-097",
+   "type": "flap",
+   "level": 400,
+   "text": "Is the computer still not working?",
+   "focus": "computer",
+   "options": [
+    "computer",
+    "copier",
+    "heater",
+    "scanner"
+   ],
+   "written": "compu[t]er",
+   "heard": "compu-[d]er",
+   "ipa": "kəmˈpjuɾər",
+   "why": "computer 的 t 夹在元音之间弹成轻 d：com-pyu-der。copier 中间是 p，没有弹音。",
+   "zh": "电脑还是不能用吗？",
+   "ja": "コンピューターはまだ動かないんですか。"
+  },
+  {
+   "id": "snd-098",
+   "type": "flap",
+   "level": 450,
+   "text": "Put a sign on the door.",
+   "focus": "Put a",
+   "options": [
+    "Put a",
+    "Put the",
+    "Put up a",
+    "Post a"
+   ],
+   "written": "Pu[t] a",
+   "heard": "pu-[d]a",
+   "ipa": "ˈpʊɾə",
+   "why": "Put 的 t 接元音 a，弹成轻 d：pu-də。Put the 的 t 停住，后面是 th；Post a 有 s：pos-tə。",
+   "zh": "在门上贴个告示。",
+   "ja": "ドアに張り紙をしてください。"
+  },
+  {
+   "id": "snd-099",
+   "type": "flap",
+   "level": 450,
+   "text": "Did they hire a data analyst?",
+   "focus": "data",
+   "options": [
+    "data",
+    "sales",
+    "marketing",
+    "senior"
+   ],
+   "written": "da[t]a",
+   "heard": "day-[d]a",
+   "ipa": "ˈdeɪɾə",
+   "why": "data 的 t 夹在元音之间，弹成轻 d：day-da。sales、senior 开头是 s，没有弹音。",
+   "zh": "他们招了数据分析师吗？",
+   "ja": "データアナリストを採用しましたか。"
+  },
+  {
+   "id": "snd-100",
+   "type": "flap",
+   "level": 400,
+   "text": "I'm meeting a client at noon.",
+   "focus": "meeting a",
+   "options": [
+    "meeting a",
+    "meeting the",
+    "seeing a",
+    "calling a"
+   ],
+   "written": "mee[t]ing a",
+   "heard": "mee-[d]ing a",
+   "ipa": "ˈmiɾɪŋ ə",
+   "why": "meeting 的 t 夹在元音之间弹成轻 d：mee-ding。seeing 开头是 s，没有那个弹音；meeting the 结尾是 th。",
+   "zh": "我中午要见一位客户。",
+   "ja": "正午に顧客と会う予定です。"
+  }
+ ]
+}

@@ -6,7 +6,7 @@ import {fileURLToPath} from 'node:url';
 import {fresh, decode} from '../js/state.js';
 import {UNKNOWN} from '../js/answers.js';
 import {validParaphraseBank, migrateParaphrase, pickRound, beginParaphrase, answerParaphrase, nextParaphrase,
-  reconcileParaphrase, optionOrder, paraphraseStats, ROUND} from '../js/paraphrase.js';
+  reconcileParaphrase, optionOrder, paraphraseStats, setParaphraseListen, ROUND} from '../js/paraphrase.js';
 
 const data = JSON.parse(fs.readFileSync(new URL('../data/paraphrase.json', import.meta.url), 'utf8'));
 const byId = new Map(data.items.map(i => [i.id, i]));
@@ -85,6 +85,7 @@ test('saved progress is validated on import; absent means never opened', () => {
     x => { x.paraphrase.run.index = 99; },
     x => { x.paraphrase.run.index = x.paraphrase.run.ids.length; },
     x => { x.paraphrase.run.right = 50; },
+    x => { x.paraphrase.listen = 'yes'; },
   ];
   for (const mutate of broken) {
     const copy = structuredClone(s); mutate(copy);
@@ -108,4 +109,16 @@ test('a retired item leaves a saved round without breaking it', () => {
   migrateParaphrase(s);
   reconcileParaphrase(s, []);
   assert.equal(s.paraphrase.run, null);
+});
+
+test('先听原文 is remembered with the drill progress', () => {
+  const s = fresh();
+  delete s.paraphrase;
+  setParaphraseListen(s, true);
+  assert.deepEqual(s.paraphrase, {version: 1, items: {}, run: null, listen: true});
+  assert.equal(decode(JSON.stringify(s)).paraphrase.listen, true);
+  beginParaphrase(s, data.items);
+  setParaphraseListen(s, false);
+  assert.equal(s.paraphrase.listen, false);
+  assert.equal(s.paraphrase.run.ids.length, ROUND, 'turning it off keeps the round');
 });

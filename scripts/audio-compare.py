@@ -49,6 +49,14 @@ CONTRACTIONS = {
     "wouldn't":'would not', "couldn't":'could not', "mustn't":'must not',
     "needn't":'need not', "i'm":'i am', "you're":'you are', "we're":'we are',
     "they're":'they are', "let's":'let us',
+    # Spoken reductions an ASR may spell as heard. The 「音变」 drill records them
+    # on purpose; each maps to exactly the written words it reduces.
+    'gonna':'going to', 'wanna':'want to', 'gotta':'got to', 'hafta':'have to',
+    'hasta':'has to', 'kinda':'kind of', 'lotta':'lot of', 'outta':'out of',
+    'cuppa':'cup of', 'lemme':'let me', 'gimme':'give me', 'shoulda':'should have',
+    'coulda':'could have', 'woulda':'would have', 'didja':'did you', 'wouldja':'would you',
+    'couldja':'could you', 'dontcha':'do not you', 'gotcha':'got you', 'whatcha':'what you',
+    'whaddaya':'what do you',
 }
 ARTICLES = {'a','an','the'}
 LABEL_CONTEXT = r'desk|room|gate|exit|door|area|zone|option|answer|choice|plan|type|model|grade|class|section|row|column|line|rack|shelf|route|terminal|platform|part|point|item|sample|version|unit|hall|booth|building|entrance|block|counter|bay|aisle|seat|group|category|table|chart|box|board'

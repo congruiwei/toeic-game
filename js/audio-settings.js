@@ -2,11 +2,13 @@ import {loadAudioIndex} from './recorded-audio.js';
 import {downloadAudioPack,audioCacheUsage,deleteAudioCache} from './audio-downloads.js';
 
 const groups={
-  listening:{label:'全部听力音频',language:'en',banks:['part1','part2','listening','labels']},
+  // Drill banks join a group once they are published; until then the group is complete without them.
+  listening:{label:'全部听力音频',language:'en',banks:['part1','part2','listening','labels'],extra:['paraphrase','sounds']},
   vocab:{label:'单词音频',language:'en',banks:['vocab']},
   reading:{label:'阅读音频',language:'en',banks:['grammar','reading']},
   japanese:{label:'日语录音',language:'ja',banks:['part1','part2','listening','vocab','grammar','reading','methods','terms']},
 };
+const inGroup=(g,bank)=>g.banks.includes(bank)||Boolean(g.extra?.includes(bank));
 const size=bytes=>(bytes/1048576).toFixed(1)+' MB';
 let task=null,status='播放过的音频会自动保存在本机。',index=null,usageController=null;
 export function audioSettingsView(){
@@ -30,7 +32,7 @@ function redraw(){
     host.querySelector('[data-audio-fallbacks]').textContent=`日语系统语音：${count} 句。${count?'这些句子使用设备日语声音，不包含在录音下载中；请先在设置中试听设备日语语音。':'当前已发布清单没有指定系统后备句子。'}`;
   }
   if(index)for(const [id,g]of Object.entries(groups)){
-    const bytes=index.packs.filter(p=>p.language===g.language&&g.banks.includes(p.bank)).reduce((sum,p)=>sum+p.audioBytes,0);
+    const bytes=index.packs.filter(p=>p.language===g.language&&inGroup(g,p.bank)).reduce((sum,p)=>sum+p.audioBytes,0);
     host.querySelector(`[data-audio-size="${id}"]`).textContent='约 '+size(bytes);
   }
   const bar=host.querySelector('progress');bar.hidden=!task;bar.max=task?.total||1;bar.value=task?.done||0;
@@ -66,8 +68,8 @@ export async function audioSettingsAction(action,element,notify){
   status='正在检查音频清单…';redraw();
   try{
     index=await loadAudioIndex();
-    const packs=index.packs.filter(p=>p.language===group.language&&group.banks.includes(p.bank));
-    if(packs.length!==group.banks.length||packs.some(p=>!p.complete&&!p.requiredComplete&&!p.requiredPlaybackComplete))throw Error('本组音频尚未完整发布，请稍后重试。');
+    const packs=index.packs.filter(p=>p.language===group.language&&inGroup(group,p.bank));
+    if(!group.banks.every(bank=>packs.some(p=>p.bank===bank))||packs.some(p=>!p.complete&&!p.requiredComplete&&!p.requiredPlaybackComplete))throw Error('本组音频尚未完整发布，请稍后重试。');
     let completed=0;current.total=packs.length*100;
     for(const pack of packs){
       current.controller.signal.throwIfAborted();

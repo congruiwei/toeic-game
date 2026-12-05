@@ -1,6 +1,7 @@
 import {migrateExpressions} from './expressions.js';
 import {migratePersonalVocab} from './personal-vocab.js';
 import {migrateParaphrase} from './paraphrase.js';
+import {migrateSounds} from './sounds.js';
 import {reviewConfusableWord} from './confusable-memory.js';
 import {migratePrediction} from './prediction-migration.js';
 import {validDiagnosis,restoreDiagnosisRanges,reconcileDiagnosis,diagnosedDifficulty,diagnosisPractice} from './diagnosis.js';
@@ -162,6 +163,7 @@ export function decode(raw, catalog) {
   }
   migratePersonalVocab(x);
   migrateParaphrase(x);
+  migrateSounds(x);
   if (catalog) reconcileBank(x, catalog);
   migrateReview(x);
   migrateExpressions(x);

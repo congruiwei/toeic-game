@@ -60,7 +60,30 @@ module.exports=async({page,act,nav,state,store})=>{
   assert.equal(s.paraphrase.run.right,1);assert.equal(s.xp,before+6+2+8*2);
   assert(await page.locator('#mobile-nav').isVisible(),'the summary is not a focus screen');
 
-  // A finished round gives way to the intro next time; a fresh round avoids the right answer.
+  // 先听原文: the original waits behind its recording until the answer, and the choice is kept.
+  await act('para-listen');
+  assert.equal(await page.locator('[data-act=para-listen]').getAttribute('aria-checked'),'true');
+  assert.equal((await state()).paraphrase.listen,true);
+  await act('para-start');
+  item=await current();
+  assert.equal(await page.locator('.pp-original [lang=en]').count(),0,'text hidden while listening');
+  await act('para-speak');
+  await page.waitForFunction(text=>window.played.at(-1)===text,item.original);
+  await act('para-peek');
+  assert.equal(await page.locator('.pp-original [lang=en]').innerText(),item.original);
+  await page.locator('.lesson-option').filter({hasText:item.answer}).click();
+  assert.equal(await page.locator('.pp-original mark').count(),1,'answered: the text returns with its mark');
+  await act('para-next');
+  assert.equal(await page.locator('.pp-original [lang=en]').count(),0,'the next question hides its text again');
+  await act('para-leave');
+  await page.locator('[data-act=para-open]').click();
+  await page.locator('.pp-original.is-hidden').waitFor();
+  await act('para-leave');
+  // Turning it off again restores the written original.
+  const back=await state();back.paraphrase.run=null;await store(back);
+  await nav('learn');await page.locator('[data-act=para-open]').click();
+  await act('para-listen');
+  assert.equal((await state()).paraphrase.listen,false);
   await act('para-start');
   s=await state();
   assert.equal(s.paraphrase.run.index,0);

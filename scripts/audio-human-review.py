@@ -1,7 +1,7 @@
 """Human listening judgments stay independent of the immutable actual ASR."""
 import re
 DIGEST=re.compile(r'[a-f0-9]{64}\Z')
-TOKEN=re.compile(r'(en|ja):(vocab|part1|part2|listening|reading|grammar|methods|terms|labels):.+\Z')
+TOKEN=re.compile(r'(en|ja):(vocab|part1|part2|listening|reading|grammar|methods|terms|labels|paraphrase|sounds):.+\Z')
 def text(v):return isinstance(v,str) and bool(v.strip())
 def validate_human_review(doc):
     if doc is None:return []

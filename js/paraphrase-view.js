@@ -3,12 +3,13 @@
 import {icon} from './icons.js';
 import {UNKNOWN} from './answers.js';
 import {speak} from './audio.js';
-import {validParaphraseBank,optionOrder,paraphraseStats,beginParaphrase,reconcileParaphrase,answerParaphrase,nextParaphrase,ROUND} from './paraphrase.js';
+import {loadAudioIndex,hasAudioPack} from './recorded-audio.js';
+import {validParaphraseBank,optionOrder,paraphraseStats,beginParaphrase,reconcileParaphrase,answerParaphrase,nextParaphrase,setParaphraseListen,ROUND} from './paraphrase.js';
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'})[c]);
 const letter = i => String.fromCharCode(65 + i);
 const where = {L: 'Part 3·4 常见', R: 'Part 7 常见'};
-let bank = null, byId = new Map(), types = new Map();
+let bank = null, byId = new Map(), types = new Map(), peeked = null;
 
 export async function loadParaphraseBank() {
   if (bank) return bank;
@@ -17,6 +18,8 @@ export async function loadParaphraseBank() {
   const data = await response.json();
   if (!validParaphraseBank(data)) throw Error('换个说法题库格式有误');
   bank = data; byId = new Map(data.items.map(i => [i.id, i])); types = new Map(data.types.map(t => [t.id, t]));
+  // Recorded originals are used once the manifest lists them; until then, device speech.
+  loadAudioIndex().catch(() => {});
   return bank;
 }
 
@@ -53,6 +56,7 @@ function intro(s) {
   return `<section class="lesson-shell pp-intro">
     <div class="page-title"><h1>换个说法</h1><p class="muted">托业的正确答案很少照抄原文，而是换个说法。原文里的词原样出现在选项里，反而常常是陷阱。</p></div>
     <button type="button" class="lesson-primary" data-act="para-start">开始一轮（${Math.min(ROUND, bank.items.length)} 题，约 2 分钟）</button>
+    ${listenSwitch(s)}
     <p class="muted pp-progress">已练 ${stats.practiced} / ${stats.total} 句 · 上次答对 ${stats.mastered} 句</p>
     <h2 class="pp-subhead">一个例子</h2>
     <div class="lesson-panel pp-map pp-demo">
@@ -76,6 +80,7 @@ function summary(s) {
       return `<li class="${ok ? 'is-right' : 'is-miss'}"><span class="pp-recap-mark">${icon(ok ? 'check' : 'close', 16)}</span><span><span lang="en">${esc(item.from)}</span> → <span lang="en">${esc(item.to)}</span><small>${esc(types.get(item.type).zh)}</small></span></li>`;
     }).join('')}</ul></section>
     <button type="button" class="lesson-primary" data-act="para-start">再来一轮</button>
+    ${listenSwitch(s)}
     <button type="button" class="secondary pp-back" data-act="nav" data-page="learn">回到练习</button>
   </section>`;
 }
@@ -96,15 +101,31 @@ function feedback(s, item, choice) {
   </section>`;
 }
 
+const listening = s => s.paraphrase?.listen === true;
+const listenSwitch = s => `<button type="button" class="pp-mode" data-act="para-listen" role="switch" aria-checked="${listening(s)}">
+      <span class="pp-mode-text"><b>先听原文</b><small>原文先藏起来，只放录音；答完再显示文字</small></span><span class="pp-switch" aria-hidden="true"></span>
+    </button>`;
+
+function original(s, item, answered) {
+  const speakButton = `<button type="button" class="pp-speak" data-act="para-speak" aria-label="朗读原文">${icon('sound', 18)}</button>`;
+  if (answered || !listening(s) || peeked === item.id)
+    return `<div class="lesson-panel pp-original">
+      <div class="pp-original-head"><span class="pp-tag">原文</span>${speakButton}</div>
+      <p lang="en">${answered ? highlight(item.original, item.from) : esc(item.original)}</p>
+    </div>`;
+  return `<div class="lesson-panel pp-original is-hidden">
+      <div class="pp-original-head"><span class="pp-tag">原文</span><span class="muted">先听，答完再看文字</span></div>
+      <button type="button" class="pp-listen-play" data-act="para-speak">${icon('play', 18)} 播放原文</button>
+      <button type="button" class="pp-peek" data-act="para-peek">听不清？看文字</button>
+    </div>`;
+}
+
 function question(s) {
   const r = s.paraphrase.run, item = byId.get(r.ids[r.index]), choice = r.selected, answered = choice !== null;
   const options = optionOrder(item);
   return `<section class="lesson-shell pp-session">${header(r)}
     <div class="lesson-meta lesson-section-meta"><span>${icon('swap', 17)} 找出意思相同的选项</span><span>${where[item.where]} · ${item.level} 级</span></div>
-    <div class="lesson-panel pp-original">
-      <div class="pp-original-head"><span class="pp-tag">原文</span><button type="button" class="pp-speak" data-act="para-speak" aria-label="朗读原文">${icon('sound', 18)}</button></div>
-      <p lang="en">${answered ? highlight(item.original, item.from) : esc(item.original)}</p>
-    </div>
+    ${original(s, item, answered)}
     <div class="lesson-panel lesson-question"><h2 lang="en">${esc(item.prompt)}</h2></div>
     <div class="lesson-choices" role="group" aria-label="答案选项">${options.map((option, i) => {
       const correct = answered && option === item.answer, wrong = answered && option === choice && !correct, trap = answered && option === item.trap;
@@ -134,9 +155,19 @@ export function paraphraseAction(a, el, {state, save, render, go, toast}) {
     return true;
   }
   if (a === 'para-leave') { go('learn'); return true; }
+  if (a === 'para-listen') {
+    setParaphraseListen(s, !listening(s));
+    if (save()) render();
+    return true;
+  }
   const r = s.paraphrase?.run, item = r && byId.get(r.ids[r.index]);
   if (!item) return false;
-  if (a === 'para-speak') { speak([{speaker: 'A', text: item.original}], s.settings, toast, {seed: item.id}); return true; }
+  if (a === 'para-speak') {
+    const recorded = hasAudioPack('paraphrase');
+    speak([{speaker: 'A', text: item.original, ...(recorded ? {key: item.id + '/original/0'} : {})}], s.settings, toast, {seed: item.id, ...(recorded ? {bank: 'paraphrase'} : {})});
+    return true;
+  }
+  if (a === 'para-peek') { peeked = item.id; render(); return true; }
   if (a === 'para-answer' || a === 'para-unknown') {
     const choice = a === 'para-unknown' ? UNKNOWN : optionOrder(item)[Number(el.dataset.i)];
     if (!choice || !answerParaphrase(s, item, choice)) return true;

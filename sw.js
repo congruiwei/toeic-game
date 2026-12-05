@@ -1,5 +1,5 @@
 // Bump for changes to the application shell or a breaking data format change.
-const CACHE = 'toeic-island-shell-58';
+const CACHE = 'toeic-island-shell-59';
 const files = [
   './',
   './index.html',
@@ -28,6 +28,7 @@ const files = [
   './js/library.js','./js/vocab-humor.js','./js/vocab-art.js','./js/confusables.js','./js/confusable-memory.js',
   './js/practice.js',
   './js/paraphrase.js','./js/paraphrase-view.js','./data/paraphrase.json',
+  './js/sounds.js','./js/sounds-view.js','./data/sounds.json',
   './data/vocab.json','./data/confusable-candidates.json',
   './data/part1.json',
   './data/part2.json',

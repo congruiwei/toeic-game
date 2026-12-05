@@ -1,6 +1,6 @@
 // Human listening decisions are separate from actual ASR and bound to a media SHA.
 const digest=/^[a-f0-9]{64}$/;
-const token=/^(en|ja):(vocab|part1|part2|listening|reading|grammar|methods|terms|labels):.+$/;
+const token=/^(en|ja):(vocab|part1|part2|listening|reading|grammar|methods|terms|labels|paraphrase|sounds):.+$/;
 const text=x=>typeof x==='string'&&x.trim().length>0;
 export function validateHumanReview(doc){
  if(doc==null)return [];
