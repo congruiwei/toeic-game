@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';
+import {fileURLToPath} from 'node:url';
 import {fresh, decode} from '../js/state.js';
 import {UNKNOWN} from '../js/answers.js';
 import {validParaphraseBank, migrateParaphrase, pickRound, beginParaphrase, answerParaphrase, nextParaphrase,
@@ -13,7 +14,7 @@ const byId = new Map(data.items.map(i => [i.id, i]));
 test('the authored bank passes its structural and content checks', () => {
   assert(validParaphraseBank(data));
   assert(data.items.length >= 100);
-  execFileSync(process.execPath, [new URL('../scripts/validate-paraphrase.mjs', import.meta.url).pathname], {stdio: 'pipe'});
+  execFileSync(process.execPath, [fileURLToPath(new URL('../scripts/validate-paraphrase.mjs', import.meta.url))], {stdio: 'pipe'});
   for (const type of data.types) assert(data.items.filter(i => i.type === type.id).length >= 10, type.id + ' has enough items');
   // Shuffling keeps letters stable and does not park the answer in one place.
   const slots = [0, 0, 0, 0];
