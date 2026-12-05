@@ -7966,26 +7966,26 @@
     },
     "snd-039/careful": {
       "key": "snd-039/careful",
-      "src": "./audio/generated/en/am_puck/b42dd6ca411d616cae982fdffb511245.m4a",
-      "sha256": "a6c2e8b6c98e1a0f6246d95f8fd4854adb0d1e40c3e002e8b104a48a0a90c31d",
+      "src": "./audio/generated/en/am_puck/89b06da7f3f22c2e3eb189849fb3ace0.m4a",
+      "sha256": "73937019a32202d029f1ddea0a27374147b4b5f937a55c2c378a13429c418dbd",
       "voiceId": "am_puck",
-      "fingerprint": "e0fd7160a6cf025ff07379e5dc66ebafcc9196265c4e80f223cdb649e412b126",
-      "expected": "Please leave your coat at the reception desk.",
-      "spoken": "Please leave your coat at the reception desk.",
-      "recognized": "Please leave your code at the reception desk.",
+      "fingerprint": "e27d31b1139a21b33f49e8b85569b1918fa1f70a84df05a7a1d9cd422f7daddc",
+      "expected": "Please leave your umbrella at the reception desk.",
+      "spoken": "Please leave your umbrella at the reception desk.",
+      "recognized": "Please leave your umbrella at the reception desk.",
       "segments": [
         {
           "start": 0.0,
-          "end": 2.06,
-          "text": " Please leave your code at the reception desk.",
-          "avgLogprob": -0.2698392445842425,
-          "noSpeechProb": 5.105558987736347e-13
+          "end": 2.56,
+          "text": " Please leave your umbrella at the reception desk.",
+          "avgLogprob": -0.318427416185538,
+          "noSpeechProb": 0.0024873833172023296
         }
       ],
       "recognitionMethod": "individual-beam5",
       "recognitionGeneration": {
-        "model": "whisper-large-v3-turbo",
-        "modelSha256": "e76620f83d5f5b69efd3d87e3dc180c1bd21df9fbebacfd4335e5e1efcc018da",
+        "model": "whisper-small",
+        "modelSha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
         "device": "cpu",
         "computeType": "int8",
         "packages": {
@@ -8000,31 +8000,25 @@
       },
       "singleFileVerification": true,
       "recognitionAttempts": 1,
-      "status": "review",
+      "status": "matched",
       "metric": "WER",
-      "errorRate": 0.125,
+      "errorRate": 0.0,
       "phonemeErrorRate": null,
-      "differences": [
-        {
-          "operation": "replace",
-          "expected": "coat",
-          "recognized": "code"
-        }
-      ],
+      "differences": [],
       "comparison": {
-        "equivalent": false,
+        "equivalent": true,
         "ruleVersion": "strict-audio-equivalence-1",
         "language": "en",
-        "expectedSpoken": "Please leave your coat at the reception desk.",
-        "recognized": "Please leave your code at the reception desk.",
+        "expectedSpoken": "Please leave your umbrella at the reception desk.",
+        "recognized": "Please leave your umbrella at the reception desk.",
         "reasons": [
-          "non-equivalent-segments-remain"
+          "exact-normalized-text"
         ],
         "normalizedExpected": [
           "please",
           "leave",
           "your",
-          "coat",
+          "umbrella",
           "at",
           "the",
           "reception",
@@ -8034,14 +8028,14 @@
           "please",
           "leave",
           "your",
-          "code",
+          "umbrella",
           "at",
           "the",
           "reception",
           "desk"
         ],
-        "proofExpected": null,
-        "proofRecognized": null,
+        "proofExpected": "t:please | t:leave | t:your | t:umbrella | t:at | t:the | t:reception | t:desk",
+        "proofRecognized": "t:please | t:leave | t:your | t:umbrella | t:at | t:the | t:reception | t:desk",
         "provenance": {
           "comparison": "exact transforms only; no edit-distance acceptance",
           "cmudict": "1.1.3",
@@ -8053,33 +8047,33 @@
           "articlePolicyEnabled": true,
           "ruleFileSha256": "e4072406f76cff4a9c3bd604a05a85a792a703e36e9b2f9e275a1889aa413905",
           "normalizerFileSha256": "14cf1ff96a1aa15ce3bdf874cf18d8f50ba2d6fc946b12e66073f2ac82f2e3da",
-          "sourceTextSha256": "ad285a8b89a6582430b3e0d0edcfc3f5acca5e82de7473e8fd8f766a94cbe4f9"
+          "sourceTextSha256": "f2a4be210b971b8ee20f624ae6c4aa106b958b34eacc192f7baa3b8b95e60814"
         },
-        "audioSha256": "a6c2e8b6c98e1a0f6246d95f8fd4854adb0d1e40c3e002e8b104a48a0a90c31d"
+        "audioSha256": "73937019a32202d029f1ddea0a27374147b4b5f937a55c2c378a13429c418dbd"
       }
     },
     "snd-039/natural": {
       "key": "snd-039/natural",
-      "src": "./audio/generated/en/am_puck/2b0c6b803d396d965e632283aff16f7a.m4a",
-      "sha256": "6e440eb3b12bff7ba4daded4b7f69e5a3035a4a794b48f64a6b97a17879c5f55",
+      "src": "./audio/generated/en/am_puck/aebb98606e65d407116022dd3ed21e06.m4a",
+      "sha256": "c246784baaeebc770535be67fcb75a75aae30b9a2ab1e756c476e1778dad497c",
       "voiceId": "am_puck",
-      "fingerprint": "58a5985ebb59c2553b9bd187574c9939e41af3ccb365b905f7d9ddc6c8306434",
-      "expected": "Please leave your coat at the reception desk.",
-      "spoken": "Please leave your coat at the reception desk.",
-      "recognized": "Please leave your code at the reception desk.",
+      "fingerprint": "8a3ece667d516519d5b1fd43b2a63cd09ad6642382f35dd0f127d8f78ed52619",
+      "expected": "Please leave your umbrella at the reception desk.",
+      "spoken": "Please leave your umbrella at the reception desk.",
+      "recognized": "Please leave your umbrella at the reception desk.",
       "segments": [
         {
           "start": 0.0,
-          "end": 1.8800000000000001,
-          "text": " Please leave your code at the reception desk.",
-          "avgLogprob": -0.2071861003835996,
-          "noSpeechProb": 8.247366548377877e-13
+          "end": 2.4,
+          "text": " Please leave your umbrella at the reception desk.",
+          "avgLogprob": -0.31216119478146237,
+          "noSpeechProb": 0.0025102724321186543
         }
       ],
       "recognitionMethod": "individual-beam5",
       "recognitionGeneration": {
-        "model": "whisper-large-v3-turbo",
-        "modelSha256": "e76620f83d5f5b69efd3d87e3dc180c1bd21df9fbebacfd4335e5e1efcc018da",
+        "model": "whisper-small",
+        "modelSha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
         "device": "cpu",
         "computeType": "int8",
         "packages": {
@@ -8094,31 +8088,25 @@
       },
       "singleFileVerification": true,
       "recognitionAttempts": 1,
-      "status": "review",
+      "status": "matched",
       "metric": "WER",
-      "errorRate": 0.125,
+      "errorRate": 0.0,
       "phonemeErrorRate": null,
-      "differences": [
-        {
-          "operation": "replace",
-          "expected": "coat",
-          "recognized": "code"
-        }
-      ],
+      "differences": [],
       "comparison": {
-        "equivalent": false,
+        "equivalent": true,
         "ruleVersion": "strict-audio-equivalence-1",
         "language": "en",
-        "expectedSpoken": "Please leave your coat at the reception desk.",
-        "recognized": "Please leave your code at the reception desk.",
+        "expectedSpoken": "Please leave your umbrella at the reception desk.",
+        "recognized": "Please leave your umbrella at the reception desk.",
         "reasons": [
-          "non-equivalent-segments-remain"
+          "exact-normalized-text"
         ],
         "normalizedExpected": [
           "please",
           "leave",
           "your",
-          "coat",
+          "umbrella",
           "at",
           "the",
           "reception",
@@ -8128,14 +8116,14 @@
           "please",
           "leave",
           "your",
-          "code",
+          "umbrella",
           "at",
           "the",
           "reception",
           "desk"
         ],
-        "proofExpected": null,
-        "proofRecognized": null,
+        "proofExpected": "t:please | t:leave | t:your | t:umbrella | t:at | t:the | t:reception | t:desk",
+        "proofRecognized": "t:please | t:leave | t:your | t:umbrella | t:at | t:the | t:reception | t:desk",
         "provenance": {
           "comparison": "exact transforms only; no edit-distance acceptance",
           "cmudict": "1.1.3",
@@ -8147,9 +8135,9 @@
           "articlePolicyEnabled": true,
           "ruleFileSha256": "e4072406f76cff4a9c3bd604a05a85a792a703e36e9b2f9e275a1889aa413905",
           "normalizerFileSha256": "14cf1ff96a1aa15ce3bdf874cf18d8f50ba2d6fc946b12e66073f2ac82f2e3da",
-          "sourceTextSha256": "ad285a8b89a6582430b3e0d0edcfc3f5acca5e82de7473e8fd8f766a94cbe4f9"
+          "sourceTextSha256": "f2a4be210b971b8ee20f624ae6c4aa106b958b34eacc192f7baa3b8b95e60814"
         },
-        "audioSha256": "6e440eb3b12bff7ba4daded4b7f69e5a3035a4a794b48f64a6b97a17879c5f55"
+        "audioSha256": "c246784baaeebc770535be67fcb75a75aae30b9a2ab1e756c476e1778dad497c"
       }
     },
     "snd-040/careful": {
@@ -9700,26 +9688,26 @@
     },
     "snd-047/natural": {
       "key": "snd-047/natural",
-      "src": "./audio/generated/en/af_heart/d543653d7657bccba446c5fa3cff36da.m4a",
-      "sha256": "bbf93a32c2a75a356c629c61991003d96aa9ead04d073c27005e3ac7e24e84b7",
+      "src": "./audio/generated/en/af_heart/2100b74012c6d003fc14dcbe6353e359.m4a",
+      "sha256": "befbd8437f0e2fe46f6c193533ec33611bd3e4e702bde8a946be5ee65015b4bf",
       "voiceId": "af_heart",
-      "fingerprint": "56c53b2ee1e85dd1644ca1ec7261d8586bbb482ce471634f6a1ee1cb3007e6ed",
+      "fingerprint": "7795dd0158894723a572bba2f58f7ccc10fd454a5b10fc708bafc65980fa166a",
       "expected": "I can't make it to the dinner tonight.",
       "spoken": "I can't make it to the dinner tonight.",
-      "recognized": "I can make it to the dinner tonight.",
+      "recognized": "I can't make it to the dinner tonight.",
       "segments": [
         {
           "start": 0.0,
-          "end": 1.58,
-          "text": " I can make it to the dinner tonight.",
-          "avgLogprob": -0.10590056640406449,
-          "noSpeechProb": 9.341789494743402e-13
+          "end": 2.0,
+          "text": " I can't make it to the dinner tonight.",
+          "avgLogprob": -0.22827491393456092,
+          "noSpeechProb": 0.006718892604112625
         }
       ],
       "recognitionMethod": "individual-beam5",
       "recognitionGeneration": {
-        "model": "whisper-large-v3-turbo",
-        "modelSha256": "e76620f83d5f5b69efd3d87e3dc180c1bd21df9fbebacfd4335e5e1efcc018da",
+        "model": "whisper-small",
+        "modelSha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
         "device": "cpu",
         "computeType": "int8",
         "packages": {
@@ -9734,31 +9722,23 @@
       },
       "singleFileVerification": true,
       "recognitionAttempts": 1,
-      "status": "review",
+      "status": "matched",
       "metric": "WER",
-      "errorRate": 0.125,
+      "errorRate": 0.0,
       "phonemeErrorRate": null,
-      "differences": [
-        {
-          "operation": "replace",
-          "expected": "cannot",
-          "recognized": "can"
-        }
-      ],
+      "differences": [],
       "comparison": {
-        "equivalent": false,
+        "equivalent": true,
         "ruleVersion": "strict-audio-equivalence-1",
         "language": "en",
         "expectedSpoken": "I can't make it to the dinner tonight.",
-        "recognized": "I can make it to the dinner tonight.",
+        "recognized": "I can't make it to the dinner tonight.",
         "reasons": [
-          "contraction:can't",
-          "non-equivalent-segments-remain"
+          "exact-normalized-text"
         ],
         "normalizedExpected": [
           "i",
-          "can",
-          "not",
+          "can't",
           "make",
           "it",
           "to",
@@ -9768,7 +9748,7 @@
         ],
         "normalizedRecognized": [
           "i",
-          "can",
+          "can't",
           "make",
           "it",
           "to",
@@ -9776,8 +9756,8 @@
           "dinner",
           "tonight"
         ],
-        "proofExpected": null,
-        "proofRecognized": null,
+        "proofExpected": "t:i | t:can't | t:make | t:it | t:to | t:the | t:dinner | t:tonight",
+        "proofRecognized": "t:i | t:can't | t:make | t:it | t:to | t:the | t:dinner | t:tonight",
         "provenance": {
           "comparison": "exact transforms only; no edit-distance acceptance",
           "cmudict": "1.1.3",
@@ -9791,7 +9771,7 @@
           "normalizerFileSha256": "14cf1ff96a1aa15ce3bdf874cf18d8f50ba2d6fc946b12e66073f2ac82f2e3da",
           "sourceTextSha256": "f117bf355f135390b4967b102f401f70cdd03bc793cb9e98ce3a19b7c2c3329e"
         },
-        "audioSha256": "bbf93a32c2a75a356c629c61991003d96aa9ead04d073c27005e3ac7e24e84b7"
+        "audioSha256": "befbd8437f0e2fe46f6c193533ec33611bd3e4e702bde8a946be5ee65015b4bf"
       }
     },
     "snd-048/careful": {
@@ -15727,26 +15707,55 @@
     },
     "snd-075/natural": {
       "key": "snd-075/natural",
-      "src": "./audio/generated/en/am_puck/633f036a75d5e0b89d5fbfb2fdbb39ef.m4a",
-      "sha256": "3ab1f8e7860917b72b7744b37f739553618bdebafc21904320973a03d4b45060",
+      "src": "./audio/generated/en/am_puck/ed9d48e1c3f560b084ad5516f864520e.m4a",
+      "sha256": "994de9a2f9828b786eb71f2fb619c8030e169aadd2b0483b7263346ea0377c4d",
       "voiceId": "am_puck",
-      "fingerprint": "0a1dd6834bae0c1fbc16bce4f7876e844117344694af1a2c74067a41f913df06",
+      "fingerprint": "5c2619f26498a07c14c56abde87f658da29e137c3e0f0c58f483a350c00d42c5",
       "expected": "We ran out of paper again.",
       "spoken": "We ran out of paper again.",
-      "recognized": "We run out a paper again.",
+      "recognized": "We ran out of paper again.",
       "segments": [
         {
-          "start": 0.0,
-          "end": 1.16,
-          "text": " We run out a paper again.",
-          "avgLogprob": -0.46626400351524355,
-          "noSpeechProb": 4.1125601730508665e-13
+          "start": -0.10806249999999906,
+          "end": 0.15193750000000072,
+          "text": " We",
+          "probability": 0.9759293794631958
+        },
+        {
+          "start": 0.15193750000000072,
+          "end": 0.33193750000000044,
+          "text": " ran",
+          "probability": 0.9375980496406555
+        },
+        {
+          "start": 0.33193750000000044,
+          "end": 0.4919375000000006,
+          "text": " out",
+          "probability": 0.997757613658905
+        },
+        {
+          "start": 0.4919375000000006,
+          "end": 0.5719375000000007,
+          "text": " of",
+          "probability": 0.9881155490875244
+        },
+        {
+          "start": 0.5719375000000007,
+          "end": 0.7919375000000013,
+          "text": " paper",
+          "probability": 0.9981910586357117
+        },
+        {
+          "start": 0.7919375000000013,
+          "end": 1.1119375000000016,
+          "text": " again.",
+          "probability": 0.996717631816864
         }
       ],
-      "recognitionMethod": "individual-beam5",
+      "recognitionMethod": "batch-beam1",
       "recognitionGeneration": {
-        "model": "whisper-large-v3-turbo",
-        "modelSha256": "e76620f83d5f5b69efd3d87e3dc180c1bd21df9fbebacfd4335e5e1efcc018da",
+        "model": "whisper-small",
+        "modelSha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
         "device": "cpu",
         "computeType": "int8",
         "packages": {
@@ -15754,37 +15763,42 @@
           "ctranslate2": "4.9.0",
           "av": "16.0.1"
         },
-        "beamSize": 5,
+        "beamSize": 1,
         "conditionOnPreviousText": false,
         "prompt": null,
-        "vadFilter": false
+        "vadFilter": false,
+        "wordTimestamps": true,
+        "batchSeconds": 24,
+        "leadingPadSeconds": 0.4,
+        "gapSeconds": 0.6,
+        "boundaryToleranceSeconds": 0.12,
+        "assignment": "word-midpoint-in-actual-file-offset; strict-exact-v1"
       },
-      "singleFileVerification": true,
+      "singleFileVerification": false,
       "recognitionAttempts": 1,
-      "status": "review",
+      "screening": {
+        "batchId": "3d41518cee7106f0e2b0bff20075f48166dbe264ceb2863baffeb7220f323818",
+        "evidence": "./data/audio/audit-batches/3d41518cee7106f0e2b0bff20075f48166dbe264ceb2863baffeb7220f323818.json",
+        "offset": 9.368062499999999,
+        "end": 10.8614375,
+        "boundaryStable": true,
+        "boundaryReasons": [],
+        "recognized": "We ran out of paper again.",
+        "normalizedExact": true
+      },
+      "status": "matched",
       "metric": "WER",
-      "errorRate": 0.3333,
+      "errorRate": 0.0,
       "phonemeErrorRate": null,
-      "differences": [
-        {
-          "operation": "replace",
-          "expected": "ran",
-          "recognized": "run"
-        },
-        {
-          "operation": "replace",
-          "expected": "of",
-          "recognized": "a"
-        }
-      ],
+      "differences": [],
       "comparison": {
-        "equivalent": false,
+        "equivalent": true,
         "ruleVersion": "strict-audio-equivalence-1",
         "language": "en",
         "expectedSpoken": "We ran out of paper again.",
-        "recognized": "We run out a paper again.",
+        "recognized": "We ran out of paper again.",
         "reasons": [
-          "non-equivalent-segments-remain"
+          "exact-normalized-text"
         ],
         "normalizedExpected": [
           "we",
@@ -15796,14 +15810,14 @@
         ],
         "normalizedRecognized": [
           "we",
-          "run",
+          "ran",
           "out",
-          "a",
+          "of",
           "paper",
           "again"
         ],
-        "proofExpected": null,
-        "proofRecognized": null,
+        "proofExpected": "t:we | t:ran | t:out | t:of | t:paper | t:again",
+        "proofRecognized": "t:we | t:ran | t:out | t:of | t:paper | t:again",
         "provenance": {
           "comparison": "exact transforms only; no edit-distance acceptance",
           "cmudict": "1.1.3",
@@ -15817,7 +15831,7 @@
           "normalizerFileSha256": "14cf1ff96a1aa15ce3bdf874cf18d8f50ba2d6fc946b12e66073f2ac82f2e3da",
           "sourceTextSha256": "3c04edd83d782bcdc0e3ce183c4976cf8892b72de7e30911b6ce5d3c0dfba247"
         },
-        "audioSha256": "3ab1f8e7860917b72b7744b37f739553618bdebafc21904320973a03d4b45060"
+        "audioSha256": "994de9a2f9828b786eb71f2fb619c8030e169aadd2b0483b7263346ea0377c4d"
       }
     },
     "snd-076/careful": {
@@ -20865,8 +20879,8 @@
   },
   "generation": {
     "individual": {
-      "model": "whisper-large-v3-turbo",
-      "modelSha256": "e76620f83d5f5b69efd3d87e3dc180c1bd21df9fbebacfd4335e5e1efcc018da",
+      "model": "whisper-small",
+      "modelSha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
       "device": "cpu",
       "computeType": "int8",
       "packages": {
@@ -20879,8 +20893,28 @@
       "prompt": null,
       "vadFilter": false
     },
-    "screening": null,
+    "screening": {
+      "model": "whisper-small",
+      "modelSha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+      "device": "cpu",
+      "computeType": "int8",
+      "packages": {
+        "faster-whisper": "1.2.1",
+        "ctranslate2": "4.9.0",
+        "av": "16.0.1"
+      },
+      "beamSize": 1,
+      "conditionOnPreviousText": false,
+      "prompt": null,
+      "vadFilter": false,
+      "wordTimestamps": true,
+      "batchSeconds": 24,
+      "leadingPadSeconds": 0.4,
+      "gapSeconds": 0.6,
+      "boundaryToleranceSeconds": 0.12,
+      "assignment": "word-midpoint-in-actual-file-offset; strict-exact-v1"
+    },
     "policy": "Stable boundary and normalized exact only; every other file gets individual beam-5 inference"
   },
-  "sourceSha256": "b7f57fb7314a27d8b3fe1a5c43577376c8000a1c174a89aa4e31933733633e07"
+  "sourceSha256": "4cfc3a84c0a01f335081227fdf1b33f70eeda7e9201c8bb81410d55e6e0924d0"
 }

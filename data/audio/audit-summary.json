@@ -2,8 +2,8 @@
   "version": 1,
   "generation": {
     "individual": {
-      "model": "whisper-large-v3-turbo",
-      "modelSha256": "e76620f83d5f5b69efd3d87e3dc180c1bd21df9fbebacfd4335e5e1efcc018da",
+      "model": "whisper-small",
+      "modelSha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
       "device": "cpu",
       "computeType": "int8",
       "packages": {
@@ -16,23 +16,43 @@
       "prompt": null,
       "vadFilter": false
     },
-    "screening": null,
+    "screening": {
+      "model": "whisper-small",
+      "modelSha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+      "device": "cpu",
+      "computeType": "int8",
+      "packages": {
+        "faster-whisper": "1.2.1",
+        "ctranslate2": "4.9.0",
+        "av": "16.0.1"
+      },
+      "beamSize": 1,
+      "conditionOnPreviousText": false,
+      "prompt": null,
+      "vadFilter": false,
+      "wordTimestamps": true,
+      "batchSeconds": 24,
+      "leadingPadSeconds": 0.4,
+      "gapSeconds": 0.6,
+      "boundaryToleranceSeconds": 0.12,
+      "assignment": "word-midpoint-in-actual-file-offset; strict-exact-v1"
+    },
     "policy": "Stable boundary and normalized exact only; every other file gets individual beam-5 inference"
   },
-  "transcribedFilesThisRun": 12,
-  "records": 301,
-  "matched": 293,
-  "review": 8,
-  "contextAccepted": 0,
-  "lexicalAccepted": 0,
-  "crossModelAccepted": 0,
+  "transcribedFilesThisRun": 0,
+  "records": 18557,
+  "matched": 18058,
+  "review": 471,
+  "contextAccepted": 4,
+  "lexicalAccepted": 13,
+  "crossModelAccepted": 11,
   "errors": 0,
-  "audioSecondsThisRun": 30.51,
-  "inferenceSecondsThisRun": 89.25,
-  "wallSeconds": 93.72,
+  "audioSecondsThisRun": 0,
+  "inferenceSecondsThisRun": 0,
+  "wallSeconds": 15.03,
   "batchCallsThisRun": 0,
   "batchFilesThisRun": 0,
-  "singleCallsThisRun": 12,
+  "singleCallsThisRun": 0,
   "fallbackFilesThisRun": 0,
-  "retainedSystemFallbackRecords": 0
+  "retainedSystemFallbackRecords": 501
 }

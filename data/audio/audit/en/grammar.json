@@ -30530,8 +30530,28 @@
       "prompt": null,
       "vadFilter": false
     },
-    "screening": null,
+    "screening": {
+      "model": "whisper-small",
+      "modelSha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+      "device": "cpu",
+      "computeType": "int8",
+      "packages": {
+        "faster-whisper": "1.2.1",
+        "ctranslate2": "4.9.0",
+        "av": "16.0.1"
+      },
+      "beamSize": 1,
+      "conditionOnPreviousText": false,
+      "prompt": null,
+      "vadFilter": false,
+      "wordTimestamps": true,
+      "batchSeconds": 24,
+      "leadingPadSeconds": 0.4,
+      "gapSeconds": 0.6,
+      "boundaryToleranceSeconds": 0.12,
+      "assignment": "word-midpoint-in-actual-file-offset; strict-exact-v1"
+    },
     "policy": "Stable boundary and normalized exact only; every other file gets individual beam-5 inference"
   },
-  "sourceSha256": "b7f57fb7314a27d8b3fe1a5c43577376c8000a1c174a89aa4e31933733633e07"
+  "sourceSha256": "4cfc3a84c0a01f335081227fdf1b33f70eeda7e9201c8bb81410d55e6e0924d0"
 }
