@@ -466117,20 +466117,20 @@
     },
     "cg-installation-installment/difference/0": {
       "key": "cg-installation-installment/difference/0",
-      "src": "./audio/generated/en/am_puck/36ecc7d4a7faec52444f40f31c420011.m4a",
-      "sha256": "1a2fe9a65dd49cffc8bf83762aa218c30365ed4e4188d5998cd431e4bade664a",
+      "src": "./audio/generated/en/am_puck/5b20b54365eba5a32451e6766fd79291.m4a",
+      "sha256": "c0490a77b660212374cf3edbf9c55e010d7380aed23c2e9ae477a7b362d46aa9",
       "voiceId": "am_puck",
-      "fingerprint": "dd04474c49e73dec140d28cbc06f80006b515f7a72c916453fd4ee74f31e1bb4",
+      "fingerprint": "2f4e46e7aba71f21eb1ac69b8a28cb86df1b1a791ac86ed36e3b973a38a8c24d",
       "expected": "An installation is the work of putting equipment in place; an installment is one payment in a series.",
       "spoken": "An installation is the work of putting equipment in place; an installment is one payment in a series.",
-      "recognized": "In a gallery an installation can be a work of art, an installment is one payment in a series.",
+      "recognized": "An installation is the work of putting equipment in place, an installment is one payment in a series.",
       "segments": [
         {
           "start": 0.0,
-          "end": 5.76,
-          "text": " In a gallery an installation can be a work of art, an installment is one payment in a series.",
-          "avgLogprob": -0.20959840218226114,
-          "noSpeechProb": 4.749884296648132e-13
+          "end": 5.7,
+          "text": " An installation is the work of putting equipment in place, an installment is one payment in a series.",
+          "avgLogprob": -0.16981485874756522,
+          "noSpeechProb": 5.687786938483874e-13
         }
       ],
       "recognitionMethod": "individual-beam5",
@@ -466151,35 +466151,19 @@
       },
       "singleFileVerification": true,
       "recognitionAttempts": 1,
-      "status": "review",
+      "status": "matched",
       "metric": "WER",
-      "errorRate": 0.5556,
+      "errorRate": 0.0,
       "phonemeErrorRate": null,
-      "differences": [
-        {
-          "operation": "insert",
-          "expected": "",
-          "recognized": "in a gallery"
-        },
-        {
-          "operation": "replace",
-          "expected": "is the",
-          "recognized": "can be a"
-        },
-        {
-          "operation": "replace",
-          "expected": "putting equipment in place",
-          "recognized": "art"
-        }
-      ],
+      "differences": [],
       "comparison": {
-        "equivalent": false,
+        "equivalent": true,
         "ruleVersion": "strict-audio-equivalence-1",
         "language": "en",
         "expectedSpoken": "An installation is the work of putting equipment in place; an installment is one payment in a series.",
-        "recognized": "In a gallery an installation can be a work of art, an installment is one payment in a series.",
+        "recognized": "An installation is the work of putting equipment in place, an installment is one payment in a series.",
         "reasons": [
-          "non-equivalent-segments-remain"
+          "exact-normalized-text"
         ],
         "normalizedExpected": [
           "an",
@@ -466202,17 +466186,16 @@
           "series"
         ],
         "normalizedRecognized": [
-          "in",
-          "a",
-          "gallery",
           "an",
           "installation",
-          "can",
-          "be",
-          "a",
+          "is",
+          "the",
           "work",
           "of",
-          "art",
+          "putting",
+          "equipment",
+          "in",
+          "place",
           "an",
           "installment",
           "is",
@@ -466222,8 +466205,8 @@
           "a",
           "series"
         ],
-        "proofExpected": null,
-        "proofRecognized": null,
+        "proofExpected": "t:an | t:installation | t:is | t:the | t:work | t:of | t:putting | t:equipment | t:in | t:place | t:an | t:installment | t:is | t:one | t:payment | t:in | t:a | t:series",
+        "proofRecognized": "t:an | t:installation | t:is | t:the | t:work | t:of | t:putting | t:equipment | t:in | t:place | t:an | t:installment | t:is | t:one | t:payment | t:in | t:a | t:series",
         "provenance": {
           "comparison": "exact transforms only; no edit-distance acceptance",
           "cmudict": "1.1.3",
@@ -466237,31 +466220,31 @@
           "normalizerFileSha256": "a4f41af4c929bf6ed8b66279960044f9bc419f743eb92194175cbbde7b69470a",
           "sourceTextSha256": "d76ae88dad5e08089fde39426b663e9162892abc2ef7eb042fbf95b0220557ea"
         },
-        "audioSha256": "1a2fe9a65dd49cffc8bf83762aa218c30365ed4e4188d5998cd431e4bade664a"
+        "audioSha256": "c0490a77b660212374cf3edbf9c55e010d7380aed23c2e9ae477a7b362d46aa9"
       }
     },
     "cf-installation/sentence/0": {
       "key": "cf-installation/sentence/0",
-      "src": "./audio/generated/en/af_bella/ab0650bbd62f9cec335b4b31ad5addfe.m4a",
-      "sha256": "1ad89b53f16fa6c9f82b6960b011eb5131787373a0033d7995f83603c366370f",
+      "src": "./audio/generated/en/af_bella/b91e2e74a7e5f00ab3f93ee2e359e9d0.m4a",
+      "sha256": "c89980e21d1f9a7101fe399f4e58d1a648b5e5ed563251f094cbd9161d2eec97",
       "voiceId": "af_bella",
-      "fingerprint": "e8c4b88b58e4d4de411177941d319046d09b42ad7ee8ea2b46ee7b908ae9a80e",
+      "fingerprint": "7053e8f6c62195cca805b13fc3b76558a413e91728c571f8dae5da34065c8e5f",
       "expected": "The installation of the new security cameras will finish before the office opens on Monday.",
       "spoken": "The installation of the new security cameras will finish before the office opens on Monday.",
-      "recognized": "Visitors can walk through the artist's glass installation, which fills an entire gallery.",
+      "recognized": "The installation of the new security cameras will finish before the office opens on Monday.",
       "segments": [
         {
           "start": 0.0,
-          "end": 5.0,
-          "text": " Visitors can walk through the artist's glass installation, which fills an entire gallery.",
-          "avgLogprob": -0.14934728443622589,
-          "noSpeechProb": 2.2707710278097037e-12
+          "end": 5.6000000000000005,
+          "text": " The installation of the new security cameras will finish before the office opens on Monday.",
+          "avgLogprob": -0.15274055223715932,
+          "noSpeechProb": 0.014410935342311859
         }
       ],
       "recognitionMethod": "individual-beam5",
       "recognitionGeneration": {
-        "model": "whisper-large-v3-turbo",
-        "modelSha256": "e76620f83d5f5b69efd3d87e3dc180c1bd21df9fbebacfd4335e5e1efcc018da",
+        "model": "whisper-small",
+        "modelSha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
         "device": "cpu",
         "computeType": "int8",
         "packages": {
@@ -466276,35 +466259,19 @@
       },
       "singleFileVerification": true,
       "recognitionAttempts": 1,
-      "status": "review",
+      "status": "matched",
       "metric": "WER",
-      "errorRate": 1.0,
+      "errorRate": 0.0,
       "phonemeErrorRate": null,
-      "differences": [
-        {
-          "operation": "insert",
-          "expected": "",
-          "recognized": "visitors can walk through"
-        },
-        {
-          "operation": "insert",
-          "expected": "",
-          "recognized": "artist s glass"
-        },
-        {
-          "operation": "replace",
-          "expected": "of the new security cameras will finish before the office opens on monday",
-          "recognized": "which fills an entire gallery"
-        }
-      ],
+      "differences": [],
       "comparison": {
-        "equivalent": false,
+        "equivalent": true,
         "ruleVersion": "strict-audio-equivalence-1",
         "language": "en",
         "expectedSpoken": "The installation of the new security cameras will finish before the office opens on Monday.",
-        "recognized": "Visitors can walk through the artist's glass installation, which fills an entire gallery.",
+        "recognized": "The installation of the new security cameras will finish before the office opens on Monday.",
         "reasons": [
-          "non-equivalent-segments-remain"
+          "exact-normalized-text"
         ],
         "normalizedExpected": [
           "the",
@@ -466324,22 +466291,24 @@
           "monday"
         ],
         "normalizedRecognized": [
-          "visitors",
-          "can",
-          "walk",
-          "through",
           "the",
-          "artist's",
-          "glass",
           "installation",
-          "which",
-          "fills",
-          "an",
-          "entire",
-          "gallery"
+          "of",
+          "the",
+          "new",
+          "security",
+          "cameras",
+          "will",
+          "finish",
+          "before",
+          "the",
+          "office",
+          "opens",
+          "on",
+          "monday"
         ],
-        "proofExpected": null,
-        "proofRecognized": null,
+        "proofExpected": "t:the | t:installation | t:of | t:the | t:new | t:security | t:cameras | t:will | t:finish | t:before | t:the | t:office | t:opens | t:on | t:monday",
+        "proofRecognized": "t:the | t:installation | t:of | t:the | t:new | t:security | t:cameras | t:will | t:finish | t:before | t:the | t:office | t:opens | t:on | t:monday",
         "provenance": {
           "comparison": "exact transforms only; no edit-distance acceptance",
           "cmudict": "1.1.3",
@@ -466353,7 +466322,7 @@
           "normalizerFileSha256": "a4f41af4c929bf6ed8b66279960044f9bc419f743eb92194175cbbde7b69470a",
           "sourceTextSha256": "4b73284c6d61ef9052ae61d7c640d11213406fe5fd40448177856328afb0ce95"
         },
-        "audioSha256": "1ad89b53f16fa6c9f82b6960b011eb5131787373a0033d7995f83603c366370f"
+        "audioSha256": "c89980e21d1f9a7101fe399f4e58d1a648b5e5ed563251f094cbd9161d2eec97"
       }
     },
     "v-despite/humor/0": {
