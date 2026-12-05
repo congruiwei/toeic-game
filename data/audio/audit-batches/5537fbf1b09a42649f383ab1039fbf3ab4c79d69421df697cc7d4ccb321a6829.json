@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "id": "5537fbf1b09a42649f383ab1039fbf3ab4c79d69421df697cc7d4ccb321a6829",
+  "language": "en",
+  "generation": {
+    "model": "whisper-small",
+    "modelSha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+    "device": "cpu",
+    "computeType": "int8",
+    "packages": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1"
+    },
+    "beamSize": 1,
+    "conditionOnPreviousText": false,
+    "prompt": null,
+    "vadFilter": false,
+    "wordTimestamps": true,
+    "batchSeconds": 24,
+    "leadingPadSeconds": 0.4,
+    "gapSeconds": 0.6,
+    "boundaryToleranceSeconds": 0.12,
+    "assignment": "word-midpoint-in-actual-file-offset; strict-exact-v1"
+  },
+  "duration": 6.2134374999999995,
+  "elapsedSeconds": 2.508,
+  "inputs": [
+    {
+      "offset": 0.4,
+      "end": 1.3386875,
+      "sha256": "342ff359a217c7e95ba2d4284923db45cac55cd74e5dd792d234f5dc674dd716",
+      "src": "./audio/generated/en/af_bella/15f068764bc34e2daaf1a457c2863252.m4a"
+    },
+    {
+      "offset": 1.9386875,
+      "end": 2.6640625,
+      "sha256": "f991012f9202db826cfac5f8f24c8d572636618b79a8769ce1b50efd1e5596f2",
+      "src": "./audio/generated/en/af_bella/c865917607afbd0a6b53f3283d17e2d8.m4a"
+    },
+    {
+      "offset": 3.2640625,
+      "end": 4.1174375,
+      "sha256": "d883b9777f7c59685e43609e5c5af1224ed3a4987981a103bde787e0e32420cb",
+      "src": "./audio/generated/en/af_bella/2e8c8f97aa356d94ca7464d3b7bb3abf.m4a"
+    },
+    {
+      "offset": 4.7174375,
+      "end": 5.6134375,
+      "sha256": "e5c760b9ed9eb366d2288893e05f306f824733e8801d7308e2f4139c26f1520f",
+      "src": "./audio/generated/en/af_heart/de20b2194f0ce7b7f0ff8f9476483a20.m4a"
+    }
+  ],
+  "words": [
+    {
+      "word": " Recognize.",
+      "start": 0.0,
+      "end": 1.22,
+      "probability": 0.8429638147354126
+    },
+    {
+      "word": " Assign.",
+      "start": 1.72,
+      "end": 2.48,
+      "probability": 0.9868651032447815
+    },
+    {
+      "word": " Sponsor.",
+      "start": 3.28,
+      "end": 3.96,
+      "probability": 0.9869825839996338
+    },
+    {
+      "word": " Redundant.",
+      "start": 4.82,
+      "end": 5.38,
+      "probability": 0.9726958076159159
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.38,
+      "text": " Recognize. Assign. Sponsor. Redundant.",
+      "avgLogprob": -0.3167746768278234,
+      "noSpeechProb": 0.074854776263237
+    }
+  ]
+}

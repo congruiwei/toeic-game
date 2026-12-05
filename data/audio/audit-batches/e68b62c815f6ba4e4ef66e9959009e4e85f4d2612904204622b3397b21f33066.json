@@ -1,0 +1,565 @@
+{
+  "version": 1,
+  "id": "e68b62c815f6ba4e4ef66e9959009e4e85f4d2612904204622b3397b21f33066",
+  "language": "ja",
+  "generation": {
+    "model": "whisper-small",
+    "modelSha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+    "device": "cpu",
+    "computeType": "int8",
+    "packages": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1"
+    },
+    "beamSize": 1,
+    "conditionOnPreviousText": false,
+    "prompt": null,
+    "vadFilter": false,
+    "wordTimestamps": true,
+    "batchSeconds": 24,
+    "leadingPadSeconds": 0.4,
+    "gapSeconds": 0.6,
+    "boundaryToleranceSeconds": 0.12,
+    "assignment": "word-midpoint-in-actual-file-offset; strict-exact-v1"
+  },
+  "duration": 22.565437499999998,
+  "elapsedSeconds": 3.706,
+  "inputs": [
+    {
+      "offset": 0.4,
+      "end": 1.8933749999999998,
+      "sha256": "82c3db94862346ffd6d097c1702d50b1c3347fd87e63a91bbc4d514436421f75",
+      "src": "./audio/generated/ja/jf_alpha/9a25a2cfd217210883cbd8212fe1c7c5.m4a"
+    },
+    {
+      "offset": 2.493375,
+      "end": 3.901375,
+      "sha256": "18b928d5b8e52edff77ef3c8e99c115653e769f0bf0996e48516add6614ba35d",
+      "src": "./audio/generated/ja/jf_alpha/d10491bf00c4d53b61258cc07107546f.m4a"
+    },
+    {
+      "offset": 4.5013749999999995,
+      "end": 5.5253749999999995,
+      "sha256": "1762e6a32ddf61bc20ba97455ed440e814b06fab5d03d50b6f06aa6e1d3b15b9",
+      "src": "./audio/generated/ja/jf_alpha/cdf700adfefa1bff3b02c8d09126c2bf.m4a"
+    },
+    {
+      "offset": 6.125374999999999,
+      "end": 10.264062499999998,
+      "sha256": "b4c03973d881d208def4baef254f729a8fdc9440dc8bedd15cd34983271d1953",
+      "src": "./audio/generated/ja/jf_alpha/e5eaa4f5f0eca5d71a91026949936bb6.m4a"
+    },
+    {
+      "offset": 10.864062499999998,
+      "end": 12.272062499999997,
+      "sha256": "e61122f19c9243c25867194e788e6b3aec668cdf6c7eb7162b753872bed6a7c6",
+      "src": "./audio/generated/ja/jf_alpha/f431d68f09612a2b88c2f6629526aa8c.m4a"
+    },
+    {
+      "offset": 12.872062499999997,
+      "end": 14.024062499999996,
+      "sha256": "0dacc27cdbd2ebdbdfd8430e9820ba0679e03ccd393ca65c55b65f9abeb04f89",
+      "src": "./audio/generated/ja/jf_alpha/9bd7479c529176c2dcb1afebbfcefa78.m4a"
+    },
+    {
+      "offset": 14.624062499999996,
+      "end": 16.032062499999995,
+      "sha256": "181329f7c8edf968e7eb645fab96d7f14a2d306f98c91097d5fdef05dd867f17",
+      "src": "./audio/generated/ja/jf_alpha/2614880f00d65db69177a1f5fa814f87.m4a"
+    },
+    {
+      "offset": 16.632062499999996,
+      "end": 21.965437499999997,
+      "sha256": "97c42bf101745b1d4fdc54c28df9c9346479f809d3bd807f48a14acc8b2756b7",
+      "src": "./audio/generated/ja/jf_alpha/8a62bf15969f4d18ab39562652659a3a.m4a"
+    }
+  ],
+  "words": [
+    {
+      "word": "社",
+      "start": 0.0,
+      "end": 0.68,
+      "probability": 0.6983291506767273
+    },
+    {
+      "word": "員",
+      "start": 0.68,
+      "end": 0.84,
+      "probability": 0.9987564086914062
+    },
+    {
+      "word": "を",
+      "start": 0.84,
+      "end": 0.96,
+      "probability": 0.9655134677886963
+    },
+    {
+      "word": "監",
+      "start": 0.96,
+      "end": 1.14,
+      "probability": 0.9707097411155701
+    },
+    {
+      "word": "督",
+      "start": 1.14,
+      "end": 1.32,
+      "probability": 0.9965323209762573
+    },
+    {
+      "word": "する。",
+      "start": 1.32,
+      "end": 1.66,
+      "probability": 0.9765648245811462
+    },
+    {
+      "word": "仕",
+      "start": 2.5,
+      "end": 2.76,
+      "probability": 0.9103324711322784
+    },
+    {
+      "word": "事",
+      "start": 2.76,
+      "end": 3.02,
+      "probability": 0.999599039554596
+    },
+    {
+      "word": "を",
+      "start": 3.02,
+      "end": 3.22,
+      "probability": 0.9977313876152039
+    },
+    {
+      "word": "見",
+      "start": 3.22,
+      "end": 3.3,
+      "probability": 0.9727254509925842
+    },
+    {
+      "word": "守",
+      "start": 3.3,
+      "end": 3.5,
+      "probability": 0.9859483242034912
+    },
+    {
+      "word": "る。",
+      "start": 3.5,
+      "end": 4.0,
+      "probability": 0.999039351940155
+    },
+    {
+      "word": "上",
+      "start": 4.58,
+      "end": 4.7,
+      "probability": 0.3992144465446472
+    },
+    {
+      "word": "回",
+      "start": 4.7,
+      "end": 5.0,
+      "probability": 0.97869473695755
+    },
+    {
+      "word": "る。",
+      "start": 5.0,
+      "end": 5.24,
+      "probability": 0.9973395466804504
+    },
+    {
+      "word": "今",
+      "start": 6.18,
+      "end": 6.36,
+      "probability": 0.3108760714530945
+    },
+    {
+      "word": "週",
+      "start": 6.36,
+      "end": 6.58,
+      "probability": 0.35286086797714233
+    },
+    {
+      "word": "半",
+      "start": 6.58,
+      "end": 6.8,
+      "probability": 0.8577297329902649
+    },
+    {
+      "word": "期",
+      "start": 6.8,
+      "end": 6.96,
+      "probability": 0.9367144703865051
+    },
+    {
+      "word": "の",
+      "start": 6.96,
+      "end": 7.1,
+      "probability": 0.9963386058807373
+    },
+    {
+      "word": "売",
+      "start": 7.1,
+      "end": 7.28,
+      "probability": 0.9953630566596985
+    },
+    {
+      "word": "上",
+      "start": 7.28,
+      "end": 7.52,
+      "probability": 0.5405578017234802
+    },
+    {
+      "word": "は",
+      "start": 7.52,
+      "end": 7.76,
+      "probability": 0.9773024320602417
+    },
+    {
+      "word": "昨",
+      "start": 7.76,
+      "end": 7.96,
+      "probability": 0.9662107825279236
+    },
+    {
+      "word": "年",
+      "start": 7.96,
+      "end": 8.24,
+      "probability": 0.9911618232727051
+    },
+    {
+      "word": "の",
+      "start": 8.24,
+      "end": 8.44,
+      "probability": 0.9986149072647095
+    },
+    {
+      "word": "記",
+      "start": 8.44,
+      "end": 8.6,
+      "probability": 0.9883283972740173
+    },
+    {
+      "word": "録",
+      "start": 8.6,
+      "end": 8.78,
+      "probability": 0.9931358098983765
+    },
+    {
+      "word": "を",
+      "start": 8.78,
+      "end": 8.96,
+      "probability": 0.9979348182678223
+    },
+    {
+      "word": "上",
+      "start": 8.96,
+      "end": 9.16,
+      "probability": 0.9964086413383484
+    },
+    {
+      "word": "回",
+      "start": 9.16,
+      "end": 9.36,
+      "probability": 0.9967572093009949
+    },
+    {
+      "word": "る",
+      "start": 9.36,
+      "end": 9.52,
+      "probability": 0.9976258873939514
+    },
+    {
+      "word": "見",
+      "start": 9.52,
+      "end": 9.62,
+      "probability": 0.8692631721496582
+    },
+    {
+      "word": "込",
+      "start": 9.62,
+      "end": 9.74,
+      "probability": 0.9958534240722656
+    },
+    {
+      "word": "み",
+      "start": 9.74,
+      "end": 9.88,
+      "probability": 0.9967665672302246
+    },
+    {
+      "word": "です。",
+      "start": 9.88,
+      "end": 10.1,
+      "probability": 0.989595353603363
+    },
+    {
+      "word": "期",
+      "start": 10.9,
+      "end": 11.06,
+      "probability": 0.6714850664138794
+    },
+    {
+      "word": "待",
+      "start": 11.06,
+      "end": 11.24,
+      "probability": 0.9987021684646606
+    },
+    {
+      "word": "を",
+      "start": 11.24,
+      "end": 11.46,
+      "probability": 0.9992751479148865
+    },
+    {
+      "word": "上",
+      "start": 11.46,
+      "end": 11.62,
+      "probability": 0.9971833825111389
+    },
+    {
+      "word": "回",
+      "start": 11.62,
+      "end": 11.86,
+      "probability": 0.9973107576370239
+    },
+    {
+      "word": "る。",
+      "start": 11.86,
+      "end": 12.12,
+      "probability": 0.999396800994873
+    },
+    {
+      "word": "よ",
+      "start": 12.94,
+      "end": 13.1,
+      "probability": 0.9102470278739929
+    },
+    {
+      "word": "り",
+      "start": 13.1,
+      "end": 13.26,
+      "probability": 0.9991133809089661
+    },
+    {
+      "word": "大",
+      "start": 13.26,
+      "end": 13.46,
+      "probability": 0.980170488357544
+    },
+    {
+      "word": "き",
+      "start": 13.46,
+      "end": 13.66,
+      "probability": 0.9963676929473877
+    },
+    {
+      "word": "い。",
+      "start": 13.66,
+      "end": 13.92,
+      "probability": 0.9814116358757019
+    },
+    {
+      "word": "一",
+      "start": 14.72,
+      "end": 14.9,
+      "probability": 0.6440165638923645
+    },
+    {
+      "word": "時",
+      "start": 14.9,
+      "end": 15.12,
+      "probability": 0.9957913160324097
+    },
+    {
+      "word": "停",
+      "start": 15.12,
+      "end": 15.32,
+      "probability": 0.9855799674987793
+    },
+    {
+      "word": "止",
+      "start": 15.32,
+      "end": 15.5,
+      "probability": 0.9838286638259888
+    },
+    {
+      "word": "する。",
+      "start": 15.5,
+      "end": 15.8,
+      "probability": 0.9980064034461975
+    },
+    {
+      "word": "嵐",
+      "start": 16.72,
+      "end": 16.96,
+      "probability": 0.8410652279853821
+    },
+    {
+      "word": "の",
+      "start": 16.96,
+      "end": 17.2,
+      "probability": 0.9841843843460083
+    },
+    {
+      "word": "ため、",
+      "start": 17.2,
+      "end": 17.46,
+      "probability": 0.9366447329521179
+    },
+    {
+      "word": "航",
+      "start": 17.76,
+      "end": 17.88,
+      "probability": 0.9764674305915833
+    },
+    {
+      "word": "空",
+      "start": 17.88,
+      "end": 18.12,
+      "probability": 0.9999005794525146
+    },
+    {
+      "word": "会",
+      "start": 18.12,
+      "end": 18.36,
+      "probability": 0.9938527345657349
+    },
+    {
+      "word": "社",
+      "start": 18.36,
+      "end": 18.56,
+      "probability": 0.9987680315971375
+    },
+    {
+      "word": "は",
+      "start": 18.56,
+      "end": 18.7,
+      "probability": 0.9976803064346313
+    },
+    {
+      "word": "島",
+      "start": 18.7,
+      "end": 18.94,
+      "probability": 0.8856928944587708
+    },
+    {
+      "word": "へ",
+      "start": 18.94,
+      "end": 19.1,
+      "probability": 0.9985542893409729
+    },
+    {
+      "word": "の",
+      "start": 19.1,
+      "end": 19.22,
+      "probability": 0.9995111227035522
+    },
+    {
+      "word": "便",
+      "start": 19.22,
+      "end": 19.42,
+      "probability": 0.501687228679657
+    },
+    {
+      "word": "を",
+      "start": 19.42,
+      "end": 19.64,
+      "probability": 0.995048463344574
+    },
+    {
+      "word": "一",
+      "start": 19.64,
+      "end": 19.8,
+      "probability": 0.982455849647522
+    },
+    {
+      "word": "時",
+      "start": 19.8,
+      "end": 19.96,
+      "probability": 0.9953102469444275
+    },
+    {
+      "word": "停",
+      "start": 19.96,
+      "end": 20.12,
+      "probability": 0.9984261989593506
+    },
+    {
+      "word": "止",
+      "start": 20.12,
+      "end": 20.28,
+      "probability": 0.99729984998703
+    },
+    {
+      "word": "し",
+      "start": 20.28,
+      "end": 20.42,
+      "probability": 0.9984614849090576
+    },
+    {
+      "word": "な",
+      "start": 20.42,
+      "end": 20.52,
+      "probability": 0.9956066012382507
+    },
+    {
+      "word": "けれ",
+      "start": 20.52,
+      "end": 20.66,
+      "probability": 0.9991638660430908
+    },
+    {
+      "word": "ば",
+      "start": 20.66,
+      "end": 20.84,
+      "probability": 0.99620121717453
+    },
+    {
+      "word": "な",
+      "start": 20.84,
+      "end": 21.0,
+      "probability": 0.9870409965515137
+    },
+    {
+      "word": "り",
+      "start": 21.0,
+      "end": 21.1,
+      "probability": 0.998375415802002
+    },
+    {
+      "word": "ません",
+      "start": 21.1,
+      "end": 21.36,
+      "probability": 0.9893050193786621
+    },
+    {
+      "word": "でした。",
+      "start": 21.36,
+      "end": 21.68,
+      "probability": 0.9991236329078674
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.24,
+      "text": "社員を監督する。仕事を見守る。上回る。",
+      "avgLogprob": -0.1633679955312521,
+      "noSpeechProb": 0.07469049096107483
+    },
+    {
+      "start": 6.18,
+      "end": 15.8,
+      "text": "今週半期の売上は昨年の記録を上回る見込みです。期待を上回る。より大きい。一時停止する。",
+      "avgLogprob": -0.1633679955312521,
+      "noSpeechProb": 0.07469049096107483
+    },
+    {
+      "start": 16.72,
+      "end": 21.68,
+      "text": "嵐のため、航空会社は島への便を一時停止しなければなりませんでした。",
+      "avgLogprob": -0.1633679955312521,
+      "noSpeechProb": 0.07469049096107483
+    }
+  ]
+}

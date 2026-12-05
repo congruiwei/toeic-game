@@ -1,0 +1,582 @@
+{
+  "version": 1,
+  "id": "37b0ea0865726f8378334743d813e02e708c4e0d98c3c92216b946356e4c4863",
+  "language": "ja",
+  "generation": {
+    "model": "whisper-small",
+    "modelSha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+    "device": "cpu",
+    "computeType": "int8",
+    "packages": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1"
+    },
+    "beamSize": 1,
+    "conditionOnPreviousText": false,
+    "prompt": null,
+    "vadFilter": false,
+    "wordTimestamps": true,
+    "batchSeconds": 24,
+    "leadingPadSeconds": 0.4,
+    "gapSeconds": 0.6,
+    "boundaryToleranceSeconds": 0.12,
+    "assignment": "word-midpoint-in-actual-file-offset; strict-exact-v1"
+  },
+  "duration": 21.712250000000004,
+  "elapsedSeconds": 3.752,
+  "inputs": [
+    {
+      "offset": 0.4,
+      "end": 3.941375,
+      "sha256": "653dac2e97e91de1074b5f98d32e66894e90de4bd17102679d6d4c5df067cd03",
+      "src": "./audio/generated/ja/jf_alpha/18f37a50bdd182dc48a06fedffb4d4f1.m4a"
+    },
+    {
+      "offset": 4.5413749999999995,
+      "end": 6.290749999999999,
+      "sha256": "aeb538d171c34557bb2276c2e44b8cb160a101ca8db29e39349b4b5ec181a069",
+      "src": "./audio/generated/ja/jf_alpha/6b6cb5fd46adf395c20d68f483fd2d28.m4a"
+    },
+    {
+      "offset": 6.890749999999999,
+      "end": 8.256124999999999,
+      "sha256": "bfd54962b59067ad783a24f56500d868c41b4664c1fb6d1e00f0425a06610564",
+      "src": "./audio/generated/ja/jf_alpha/498c56bed1ba6b0a33dd693a39692db3.m4a"
+    },
+    {
+      "offset": 8.856124999999999,
+      "end": 9.965499999999999,
+      "sha256": "82c697df234cffdd973780bf0e7f8581e82489872add708b9084284c9b3d73bd",
+      "src": "./audio/generated/ja/jf_alpha/45e854ed4eef0e1f21b457dc88cbc44e.m4a"
+    },
+    {
+      "offset": 10.565499999999998,
+      "end": 15.088187499999998,
+      "sha256": "de61e4a32b63d3748ad143a20684e56fc4de64311934ff1c8c733bfdd42741e4",
+      "src": "./audio/generated/ja/jf_alpha/b35f8261a8690ba0aabf6d7d2e752b79.m4a"
+    },
+    {
+      "offset": 15.688187499999998,
+      "end": 17.138875,
+      "sha256": "b5238c39ab64d5284a495fd628ef67288353e4a3e525e78eeb4bee65c1d2c440",
+      "src": "./audio/generated/ja/jf_alpha/286d6633c04b17d84cd98d8105b78a8d.m4a"
+    },
+    {
+      "offset": 17.738875,
+      "end": 18.59225,
+      "sha256": "9ea771d7a5aca1c81ca9cbdd61f9b5ac3c5b5a4256c21516a8bb209713af7893",
+      "src": "./audio/generated/ja/jf_alpha/848de36c69204b459c5e42939f4d93da.m4a"
+    },
+    {
+      "offset": 19.19225,
+      "end": 21.112250000000003,
+      "sha256": "dd80d5a6b2e2d95fb87e5ae16cbbce688cb0a03c8e7b4da59d7715ffc8d93393",
+      "src": "./audio/generated/ja/jf_alpha/b13a4220ea5cf28f22d38cf84475498a.m4a"
+    }
+  ],
+  "words": [
+    {
+      "word": "ロ",
+      "start": 0.0,
+      "end": 0.6,
+      "probability": 0.6480289101600647
+    },
+    {
+      "word": "シ",
+      "start": 0.6,
+      "end": 0.74,
+      "probability": 0.8764476180076599
+    },
+    {
+      "word": "さん",
+      "start": 0.74,
+      "end": 1.04,
+      "probability": 0.8251762986183167
+    },
+    {
+      "word": "が",
+      "start": 1.04,
+      "end": 1.22,
+      "probability": 0.9906128644943237
+    },
+    {
+      "word": "新",
+      "start": 1.22,
+      "end": 1.46,
+      "probability": 0.9299492239952087
+    },
+    {
+      "word": "しい",
+      "start": 1.46,
+      "end": 1.84,
+      "probability": 0.9934780597686768
+    },
+    {
+      "word": "倉",
+      "start": 1.84,
+      "end": 2.04,
+      "probability": 0.878914475440979
+    },
+    {
+      "word": "庫",
+      "start": 2.04,
+      "end": 2.22,
+      "probability": 0.9997042417526245
+    },
+    {
+      "word": "の",
+      "start": 2.22,
+      "end": 2.36,
+      "probability": 0.9821739196777344
+    },
+    {
+      "word": "建",
+      "start": 2.36,
+      "end": 2.58,
+      "probability": 0.9313852787017822
+    },
+    {
+      "word": "設",
+      "start": 2.58,
+      "end": 2.78,
+      "probability": 0.9902470111846924
+    },
+    {
+      "word": "を",
+      "start": 2.78,
+      "end": 2.98,
+      "probability": 0.9936321377754211
+    },
+    {
+      "word": "監",
+      "start": 2.98,
+      "end": 3.16,
+      "probability": 0.9363296329975128
+    },
+    {
+      "word": "督",
+      "start": 3.16,
+      "end": 3.34,
+      "probability": 0.9970447719097137
+    },
+    {
+      "word": "します。",
+      "start": 3.34,
+      "end": 3.7,
+      "probability": 0.9507094025611877
+    },
+    {
+      "word": "プ",
+      "start": 4.32,
+      "end": 4.72,
+      "probability": 0.8581001162528992
+    },
+    {
+      "word": "ロ",
+      "start": 4.72,
+      "end": 4.84,
+      "probability": 0.9988849759101868
+    },
+    {
+      "word": "ジ",
+      "start": 4.84,
+      "end": 4.98,
+      "probability": 0.9917808175086975
+    },
+    {
+      "word": "ェ",
+      "start": 4.98,
+      "end": 5.02,
+      "probability": 0.9974716901779175
+    },
+    {
+      "word": "ク",
+      "start": 5.02,
+      "end": 5.1,
+      "probability": 0.9994577765464783
+    },
+    {
+      "word": "ト",
+      "start": 5.1,
+      "end": 5.24,
+      "probability": 0.9967488050460815
+    },
+    {
+      "word": "を",
+      "start": 5.24,
+      "end": 5.36,
+      "probability": 0.9959661960601807
+    },
+    {
+      "word": "監",
+      "start": 5.36,
+      "end": 5.56,
+      "probability": 0.9991878271102905
+    },
+    {
+      "word": "督",
+      "start": 5.56,
+      "end": 5.76,
+      "probability": 0.9994016587734222
+    },
+    {
+      "word": "する。",
+      "start": 5.76,
+      "end": 6.04,
+      "probability": 0.9877510070800781
+    },
+    {
+      "word": "見",
+      "start": 6.92,
+      "end": 7.12,
+      "probability": 0.7624986171722412
+    },
+    {
+      "word": "守",
+      "start": 7.12,
+      "end": 7.32,
+      "probability": 0.9961947202682495
+    },
+    {
+      "word": "り",
+      "start": 7.32,
+      "end": 7.52,
+      "probability": 0.8966526389122009
+    },
+    {
+      "word": "式",
+      "start": 7.52,
+      "end": 7.68,
+      "probability": 0.9608421921730042
+    },
+    {
+      "word": "する。",
+      "start": 7.68,
+      "end": 7.98,
+      "probability": 0.9932429194450378
+    },
+    {
+      "word": "参",
+      "start": 8.98,
+      "end": 9.2,
+      "probability": 0.8646245896816254
+    },
+    {
+      "word": "加",
+      "start": 9.2,
+      "end": 9.36,
+      "probability": 0.9923458099365234
+    },
+    {
+      "word": "する。",
+      "start": 9.36,
+      "end": 9.66,
+      "probability": 0.9991852641105652
+    },
+    {
+      "word": "す",
+      "start": 10.68,
+      "end": 10.76,
+      "probability": 0.4360606074333191
+    },
+    {
+      "word": "べ",
+      "start": 10.76,
+      "end": 10.94,
+      "probability": 0.9998118281364441
+    },
+    {
+      "word": "て",
+      "start": 10.94,
+      "end": 11.06,
+      "probability": 0.9998428821563721
+    },
+    {
+      "word": "の",
+      "start": 11.06,
+      "end": 11.2,
+      "probability": 0.9980442523956299
+    },
+    {
+      "word": "部",
+      "start": 11.2,
+      "end": 11.36,
+      "probability": 0.9918505549430847
+    },
+    {
+      "word": "門",
+      "start": 11.36,
+      "end": 11.54,
+      "probability": 0.9893538951873779
+    },
+    {
+      "word": "長",
+      "start": 11.54,
+      "end": 11.78,
+      "probability": 0.4420740604400635
+    },
+    {
+      "word": "が",
+      "start": 11.78,
+      "end": 12.02,
+      "probability": 0.9954401254653931
+    },
+    {
+      "word": "企",
+      "start": 12.02,
+      "end": 12.18,
+      "probability": 0.9741475284099579
+    },
+    {
+      "word": "画",
+      "start": 12.18,
+      "end": 12.36,
+      "probability": 0.997160792350769
+    },
+    {
+      "word": "ワ",
+      "start": 12.36,
+      "end": 12.62,
+      "probability": 0.8885094523429871
+    },
+    {
+      "word": "ー",
+      "start": 12.62,
+      "end": 12.66,
+      "probability": 0.9979039430618286
+    },
+    {
+      "word": "ク",
+      "start": 12.66,
+      "end": 12.82,
+      "probability": 0.997914731502533
+    },
+    {
+      "word": "ショ",
+      "start": 12.82,
+      "end": 12.96,
+      "probability": 0.9922559261322021
+    },
+    {
+      "word": "ップ",
+      "start": 12.96,
+      "end": 13.14,
+      "probability": 0.9955947995185852
+    },
+    {
+      "word": "に",
+      "start": 13.14,
+      "end": 13.3,
+      "probability": 0.9921762347221375
+    },
+    {
+      "word": "参",
+      "start": 13.3,
+      "end": 13.56,
+      "probability": 0.9915783107280731
+    },
+    {
+      "word": "加",
+      "start": 13.56,
+      "end": 13.7,
+      "probability": 0.9997199177742004
+    },
+    {
+      "word": "する",
+      "start": 13.7,
+      "end": 13.9,
+      "probability": 0.997077465057373
+    },
+    {
+      "word": "こと",
+      "start": 13.9,
+      "end": 14.1,
+      "probability": 0.9544681906700134
+    },
+    {
+      "word": "にな",
+      "start": 14.1,
+      "end": 14.38,
+      "probability": 0.9932008385658264
+    },
+    {
+      "word": "って",
+      "start": 14.38,
+      "end": 14.6,
+      "probability": 0.9971792697906494
+    },
+    {
+      "word": "います。",
+      "start": 14.6,
+      "end": 14.82,
+      "probability": 0.9891622066497803
+    },
+    {
+      "word": "調",
+      "start": 15.74,
+      "end": 15.9,
+      "probability": 0.963226854801178
+    },
+    {
+      "word": "査",
+      "start": 15.9,
+      "end": 16.14,
+      "probability": 0.9985037744045258
+    },
+    {
+      "word": "に",
+      "start": 16.14,
+      "end": 16.28,
+      "probability": 0.9954949617385864
+    },
+    {
+      "word": "参",
+      "start": 16.28,
+      "end": 16.52,
+      "probability": 0.9972089529037476
+    },
+    {
+      "word": "加",
+      "start": 16.52,
+      "end": 16.68,
+      "probability": 0.9998113512992859
+    },
+    {
+      "word": "する。",
+      "start": 16.68,
+      "end": 16.94,
+      "probability": 0.9985629916191101
+    },
+    {
+      "word": "ず",
+      "start": 17.72,
+      "end": 17.96,
+      "probability": 0.08035380393266678
+    },
+    {
+      "word": "わ",
+      "start": 17.96,
+      "end": 18.1,
+      "probability": 0.957477867603302
+    },
+    {
+      "word": "わ",
+      "start": 18.1,
+      "end": 18.24,
+      "probability": 0.9584308862686157
+    },
+    {
+      "word": "る。",
+      "start": 18.24,
+      "end": 18.42,
+      "probability": 0.9980497360229492
+    },
+    {
+      "word": "保",
+      "start": 19.26,
+      "end": 19.44,
+      "probability": 0.5842295289039612
+    },
+    {
+      "word": "留",
+      "start": 19.44,
+      "end": 19.62,
+      "probability": 0.8324609398841858
+    },
+    {
+      "word": "中",
+      "start": 19.62,
+      "end": 19.84,
+      "probability": 0.9786419868469238
+    },
+    {
+      "word": "の",
+      "start": 19.84,
+      "end": 20.06,
+      "probability": 0.9958147406578064
+    },
+    {
+      "word": "密",
+      "start": 20.06,
+      "end": 20.22,
+      "probability": 0.5761585235595703
+    },
+    {
+      "word": "決",
+      "start": 20.22,
+      "end": 20.42,
+      "probability": 0.8216270804405212
+    },
+    {
+      "word": "定",
+      "start": 20.42,
+      "end": 20.68,
+      "probability": 0.9995567202568054
+    },
+    {
+      "word": "の。",
+      "start": 20.68,
+      "end": 20.88,
+      "probability": 0.9851047396659851
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.7,
+      "text": "ロシさんが新しい倉庫の建設を監督します。",
+      "avgLogprob": -0.13550702265717768,
+      "noSpeechProb": 0.0517590306699276
+    },
+    {
+      "start": 4.32,
+      "end": 6.04,
+      "text": "プロジェクトを監督する。",
+      "avgLogprob": -0.13550702265717768,
+      "noSpeechProb": 0.0517590306699276
+    },
+    {
+      "start": 6.92,
+      "end": 7.98,
+      "text": "見守り式する。",
+      "avgLogprob": -0.13550702265717768,
+      "noSpeechProb": 0.0517590306699276
+    },
+    {
+      "start": 8.98,
+      "end": 9.66,
+      "text": "参加する。",
+      "avgLogprob": -0.13550702265717768,
+      "noSpeechProb": 0.0517590306699276
+    },
+    {
+      "start": 10.68,
+      "end": 14.82,
+      "text": "すべての部門長が企画ワークショップに参加することになっています。",
+      "avgLogprob": -0.13550702265717768,
+      "noSpeechProb": 0.0517590306699276
+    },
+    {
+      "start": 15.74,
+      "end": 16.94,
+      "text": "調査に参加する。",
+      "avgLogprob": -0.13550702265717768,
+      "noSpeechProb": 0.0517590306699276
+    },
+    {
+      "start": 17.72,
+      "end": 18.42,
+      "text": "ずわわる。",
+      "avgLogprob": -0.13550702265717768,
+      "noSpeechProb": 0.0517590306699276
+    },
+    {
+      "start": 19.26,
+      "end": 20.88,
+      "text": "保留中の密決定の。",
+      "avgLogprob": -0.13550702265717768,
+      "noSpeechProb": 0.0517590306699276
+    }
+  ]
+}

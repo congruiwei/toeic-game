@@ -1,0 +1,581 @@
+{
+  "version": 1,
+  "id": "0e63feb0605ef63e670ca3b9baacc39f5bf0012ddbcd1990a022ad1d9d4463cb",
+  "language": "ja",
+  "generation": {
+    "model": "whisper-small",
+    "modelSha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+    "device": "cpu",
+    "computeType": "int8",
+    "packages": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1"
+    },
+    "beamSize": 1,
+    "conditionOnPreviousText": false,
+    "prompt": null,
+    "vadFilter": false,
+    "wordTimestamps": true,
+    "batchSeconds": 24,
+    "leadingPadSeconds": 0.4,
+    "gapSeconds": 0.6,
+    "boundaryToleranceSeconds": 0.12,
+    "assignment": "word-midpoint-in-actual-file-offset; strict-exact-v1"
+  },
+  "duration": 22.008187500000005,
+  "elapsedSeconds": 3.954,
+  "inputs": [
+    {
+      "offset": 0.4,
+      "end": 5.605375,
+      "sha256": "5982701010ddb33adf634a0cc3fe9f6017b85fa5bf7bce907cf6e8a1b52005c4",
+      "src": "./audio/generated/ja/jf_alpha/ddafdeb3b309c362259839c13179a79e.m4a"
+    },
+    {
+      "offset": 6.205375,
+      "end": 7.57075,
+      "sha256": "89045bdeb9a4e8412bf4edb1ca16f48c1d88ce21711d6625e7e9e1eb3aa5071d",
+      "src": "./audio/generated/ja/jf_alpha/9b02b8736b4a627fd97e62f19f954cae.m4a"
+    },
+    {
+      "offset": 8.17075,
+      "end": 9.70675,
+      "sha256": "c7646258392deed05b00cd595351fe50f0b12772239b901e82d2457fbe0b961f",
+      "src": "./audio/generated/ja/jf_alpha/76771f56217d30d8505dc60761f142ad.m4a"
+    },
+    {
+      "offset": 10.30675,
+      "end": 12.35475,
+      "sha256": "2fd3a7c1d6080cea528004fbcccffd96f936a0ec264dc213fe70420aac954e55",
+      "src": "./audio/generated/ja/jf_alpha/096a1dbfee859d8dc87bf92e29435f49.m4a"
+    },
+    {
+      "offset": 12.954749999999999,
+      "end": 17.008125,
+      "sha256": "eb574a7360f961cfa8f1f18dcd8c05425cd5ac7e505fe59c551a8db0e691e129",
+      "src": "./audio/generated/ja/jf_alpha/f5c0e2a6d0f214e3ee1e639038418ab6.m4a"
+    },
+    {
+      "offset": 17.608125,
+      "end": 18.930812500000002,
+      "sha256": "62e2ff71ff7066d8e4a632eba84f62652119a8362212d04e2c727716590034d0",
+      "src": "./audio/generated/ja/jf_alpha/5606b1d570a4b6ccf6cb3659af4b2c1d.m4a"
+    },
+    {
+      "offset": 19.530812500000003,
+      "end": 21.408187500000004,
+      "sha256": "10dc3946b1b2b0dec50e49004235ad0282209c738e0a81f8a466f7ad743d2e98",
+      "src": "./audio/generated/ja/jf_alpha/9be9938f1970d148267420cf0c4152ed.m4a"
+    }
+  ],
+  "words": [
+    {
+      "word": "会",
+      "start": 0.0,
+      "end": 0.62,
+      "probability": 0.7886614203453064
+    },
+    {
+      "word": "社",
+      "start": 0.62,
+      "end": 0.82,
+      "probability": 0.9975692629814148
+    },
+    {
+      "word": "は",
+      "start": 0.82,
+      "end": 1.0,
+      "probability": 0.9788075685501099
+    },
+    {
+      "word": "今",
+      "start": 1.0,
+      "end": 1.24,
+      "probability": 0.8744387626647949
+    },
+    {
+      "word": "週",
+      "start": 1.24,
+      "end": 1.46,
+      "probability": 0.6648609638214111
+    },
+    {
+      "word": "地",
+      "start": 1.46,
+      "end": 1.7,
+      "probability": 0.36922991275787354
+    },
+    {
+      "word": "元",
+      "start": 1.7,
+      "end": 1.84,
+      "probability": 0.9911625385284424
+    },
+    {
+      "word": "の",
+      "start": 1.84,
+      "end": 2.04,
+      "probability": 0.9956615567207336
+    },
+    {
+      "word": "図",
+      "start": 2.04,
+      "end": 2.2,
+      "probability": 0.9515469074249268
+    },
+    {
+      "word": "書",
+      "start": 2.2,
+      "end": 2.36,
+      "probability": 0.9965705871582031
+    },
+    {
+      "word": "館",
+      "start": 2.36,
+      "end": 2.56,
+      "probability": 0.9816886484622955
+    },
+    {
+      "word": "に",
+      "start": 2.56,
+      "end": 2.72,
+      "probability": 0.9753692746162415
+    },
+    {
+      "word": "納",
+      "start": 2.72,
+      "end": 2.9,
+      "probability": 0.7437860369682312
+    },
+    {
+      "word": "と",
+      "start": 2.9,
+      "end": 3.16,
+      "probability": 0.6775628924369812
+    },
+    {
+      "word": "パ",
+      "start": 3.16,
+      "end": 3.66,
+      "probability": 0.5405400395393372
+    },
+    {
+      "word": "ソ",
+      "start": 3.66,
+      "end": 3.82,
+      "probability": 0.9987890124320984
+    },
+    {
+      "word": "コ",
+      "start": 3.82,
+      "end": 3.98,
+      "probability": 0.9985499978065491
+    },
+    {
+      "word": "ン",
+      "start": 3.98,
+      "end": 4.08,
+      "probability": 0.9984121322631836
+    },
+    {
+      "word": "50",
+      "start": 4.08,
+      "end": 4.38,
+      "probability": 0.7229270935058594
+    },
+    {
+      "word": "台",
+      "start": 4.38,
+      "end": 4.66,
+      "probability": 0.9245821237564087
+    },
+    {
+      "word": "を",
+      "start": 4.66,
+      "end": 4.86,
+      "probability": 0.9707372188568115
+    },
+    {
+      "word": "寄",
+      "start": 4.86,
+      "end": 4.96,
+      "probability": 0.9409314393997192
+    },
+    {
+      "word": "付",
+      "start": 4.96,
+      "end": 5.06,
+      "probability": 0.9831810593605042
+    },
+    {
+      "word": "します。",
+      "start": 5.06,
+      "end": 5.42,
+      "probability": 0.942706823348999
+    },
+    {
+      "word": "お",
+      "start": 6.12,
+      "end": 6.38,
+      "probability": 0.8519446849822998
+    },
+    {
+      "word": "金",
+      "start": 6.38,
+      "end": 6.62,
+      "probability": 0.9812175035476685
+    },
+    {
+      "word": "を",
+      "start": 6.62,
+      "end": 6.82,
+      "probability": 0.9929611086845398
+    },
+    {
+      "word": "寄",
+      "start": 6.82,
+      "end": 6.94,
+      "probability": 0.9995679259300232
+    },
+    {
+      "word": "付",
+      "start": 6.94,
+      "end": 7.04,
+      "probability": 0.9988730549812317
+    },
+    {
+      "word": "する。",
+      "start": 7.04,
+      "end": 7.32,
+      "probability": 0.9968717694282532
+    },
+    {
+      "word": "助",
+      "start": 8.2,
+      "end": 8.4,
+      "probability": 0.8860344290733337
+    },
+    {
+      "word": "ける",
+      "start": 8.4,
+      "end": 8.68,
+      "probability": 0.9953778982162476
+    },
+    {
+      "word": "ため",
+      "start": 8.68,
+      "end": 8.9,
+      "probability": 0.9516783952713013
+    },
+    {
+      "word": "に",
+      "start": 8.9,
+      "end": 9.1,
+      "probability": 0.9992144107818604
+    },
+    {
+      "word": "送",
+      "start": 9.1,
+      "end": 9.28,
+      "probability": 0.8773149251937866
+    },
+    {
+      "word": "る。",
+      "start": 9.28,
+      "end": 10.2,
+      "probability": 0.9976602792739868
+    },
+    {
+      "word": "期",
+      "start": 10.4,
+      "end": 10.52,
+      "probability": 0.539651095867157
+    },
+    {
+      "word": "限",
+      "start": 10.52,
+      "end": 10.76,
+      "probability": 0.9512619972229004
+    },
+    {
+      "word": "の",
+      "start": 10.76,
+      "end": 10.94,
+      "probability": 0.9930536150932312
+    },
+    {
+      "word": "期",
+      "start": 10.94,
+      "end": 11.1,
+      "probability": 0.9348744750022888
+    },
+    {
+      "word": "待",
+      "start": 11.1,
+      "end": 11.24,
+      "probability": 0.9848785996437073
+    },
+    {
+      "word": "予",
+      "start": 11.24,
+      "end": 11.44,
+      "probability": 0.8826834559440613
+    },
+    {
+      "word": "定",
+      "start": 11.44,
+      "end": 11.64,
+      "probability": 0.9990972280502319
+    },
+    {
+      "word": "さ",
+      "start": 11.64,
+      "end": 11.86,
+      "probability": 0.9959917664527893
+    },
+    {
+      "word": "れた。",
+      "start": 11.86,
+      "end": 12.08,
+      "probability": 0.995335042476654
+    },
+    {
+      "word": "最",
+      "start": 12.94,
+      "end": 13.22,
+      "probability": 0.9416324496269226
+    },
+    {
+      "word": "終",
+      "start": 13.22,
+      "end": 13.52,
+      "probability": 0.9961163997650146
+    },
+    {
+      "word": "の",
+      "start": 13.52,
+      "end": 13.72,
+      "probability": 0.9915603995323181
+    },
+    {
+      "word": "支",
+      "start": 13.72,
+      "end": 13.88,
+      "probability": 0.9625257253646851
+    },
+    {
+      "word": "払",
+      "start": 13.88,
+      "end": 14.08,
+      "probability": 0.9906584024429321
+    },
+    {
+      "word": "い",
+      "start": 14.08,
+      "end": 14.22,
+      "probability": 0.9802990555763245
+    },
+    {
+      "word": "は、",
+      "start": 14.22,
+      "end": 14.36,
+      "probability": 0.9961906671524048
+    },
+    {
+      "word": "結",
+      "start": 14.6,
+      "end": 14.66,
+      "probability": 0.6035997867584229
+    },
+    {
+      "word": "末",
+      "start": 14.66,
+      "end": 14.94,
+      "probability": 0.9978100061416626
+    },
+    {
+      "word": "最後",
+      "start": 14.94,
+      "end": 15.3,
+      "probability": 0.9576384425163269
+    },
+    {
+      "word": "の",
+      "start": 15.3,
+      "end": 15.54,
+      "probability": 0.99949049949646
+    },
+    {
+      "word": "営",
+      "start": 15.54,
+      "end": 15.74,
+      "probability": 0.9791890680789948
+    },
+    {
+      "word": "業",
+      "start": 15.74,
+      "end": 15.96,
+      "probability": 0.9996702671051025
+    },
+    {
+      "word": "費",
+      "start": 15.96,
+      "end": 16.14,
+      "probability": 0.9853535294532776
+    },
+    {
+      "word": "が",
+      "start": 16.14,
+      "end": 16.26,
+      "probability": 0.9924947023391724
+    },
+    {
+      "word": "期",
+      "start": 16.26,
+      "end": 16.42,
+      "probability": 0.9898928999900818
+    },
+    {
+      "word": "限",
+      "start": 16.42,
+      "end": 16.6,
+      "probability": 0.9919729232788086
+    },
+    {
+      "word": "です。",
+      "start": 16.6,
+      "end": 16.84,
+      "probability": 0.9959169030189514
+    },
+    {
+      "word": "支",
+      "start": 17.62,
+      "end": 17.86,
+      "probability": 0.9883418679237366
+    },
+    {
+      "word": "払",
+      "start": 17.86,
+      "end": 18.08,
+      "probability": 0.9995396137237549
+    },
+    {
+      "word": "い",
+      "start": 18.08,
+      "end": 18.24,
+      "probability": 0.6112776398658752
+    },
+    {
+      "word": "記",
+      "start": 18.24,
+      "end": 18.38,
+      "probability": 0.2742472290992737
+    },
+    {
+      "word": "述。",
+      "start": 18.38,
+      "end": 18.64,
+      "probability": 0.9341740608215332
+    },
+    {
+      "word": "ある",
+      "start": 19.64,
+      "end": 19.78,
+      "probability": 0.9591410160064697
+    },
+    {
+      "word": "時",
+      "start": 19.78,
+      "end": 20.0,
+      "probability": 0.8562127947807312
+    },
+    {
+      "word": "まで",
+      "start": 20.0,
+      "end": 20.28,
+      "probability": 0.9913629293441772
+    },
+    {
+      "word": "に",
+      "start": 20.28,
+      "end": 20.48,
+      "probability": 0.9978819489479065
+    },
+    {
+      "word": "求",
+      "start": 20.48,
+      "end": 20.64,
+      "probability": 0.9925228953361511
+    },
+    {
+      "word": "め",
+      "start": 20.64,
+      "end": 20.86,
+      "probability": 0.9998347759246826
+    },
+    {
+      "word": "ら",
+      "start": 20.86,
+      "end": 20.96,
+      "probability": 0.9910920262336731
+    },
+    {
+      "word": "れる。",
+      "start": 20.96,
+      "end": 21.18,
+      "probability": 0.9931943416595459
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.42,
+      "text": "会社は今週地元の図書館に納とパソコン50台を寄付します。",
+      "avgLogprob": -0.14088880880312485,
+      "noSpeechProb": 0.10244065523147583
+    },
+    {
+      "start": 6.12,
+      "end": 7.32,
+      "text": "お金を寄付する。",
+      "avgLogprob": -0.14088880880312485,
+      "noSpeechProb": 0.10244065523147583
+    },
+    {
+      "start": 8.2,
+      "end": 10.2,
+      "text": "助けるために送る。",
+      "avgLogprob": -0.14088880880312485,
+      "noSpeechProb": 0.10244065523147583
+    },
+    {
+      "start": 10.4,
+      "end": 12.08,
+      "text": "期限の期待予定された。",
+      "avgLogprob": -0.14088880880312485,
+      "noSpeechProb": 0.10244065523147583
+    },
+    {
+      "start": 12.94,
+      "end": 16.84,
+      "text": "最終の支払いは、結末最後の営業費が期限です。",
+      "avgLogprob": -0.14088880880312485,
+      "noSpeechProb": 0.10244065523147583
+    },
+    {
+      "start": 17.62,
+      "end": 18.64,
+      "text": "支払い記述。",
+      "avgLogprob": -0.14088880880312485,
+      "noSpeechProb": 0.10244065523147583
+    },
+    {
+      "start": 19.64,
+      "end": 21.18,
+      "text": "ある時までに求められる。",
+      "avgLogprob": -0.14088880880312485,
+      "noSpeechProb": 0.10244065523147583
+    }
+  ]
+}

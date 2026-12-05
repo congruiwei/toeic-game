@@ -1,0 +1,416 @@
+{
+  "version": 1,
+  "id": "dba85c37076d4e879a419d32d97cadfd137e62ca54ce81aaf09c6baeb661558c",
+  "language": "en",
+  "generation": {
+    "model": "whisper-small",
+    "modelSha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+    "device": "cpu",
+    "computeType": "int8",
+    "packages": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1"
+    },
+    "beamSize": 1,
+    "conditionOnPreviousText": false,
+    "prompt": null,
+    "vadFilter": false,
+    "wordTimestamps": true,
+    "batchSeconds": 24,
+    "leadingPadSeconds": 0.4,
+    "gapSeconds": 0.6,
+    "boundaryToleranceSeconds": 0.12,
+    "assignment": "word-midpoint-in-actual-file-offset; strict-exact-v1"
+  },
+  "duration": 23.749437500000003,
+  "elapsedSeconds": 3.68,
+  "inputs": [
+    {
+      "offset": 0.4,
+      "end": 4.965375000000001,
+      "sha256": "d87a030c85ce557df831ec1d5be0190796548089f7c41e0399a74c7a7008e6f0",
+      "src": "./audio/generated/en/am_puck/773c66b08f59b6521e612a0691b048f0.m4a"
+    },
+    {
+      "offset": 5.565375,
+      "end": 12.05075,
+      "sha256": "3387058c08a3ea6b72767f5d395539067cfcd6fff39a914fb42ad7593b9866f7",
+      "src": "./audio/generated/en/af_bella/249355fadd464055dfeb6b1a930462da.m4a"
+    },
+    {
+      "offset": 12.65075,
+      "end": 17.9414375,
+      "sha256": "3e484dbc620cc9cce09876cc780277630c1cad559750dc4661d5de90f16d2b72",
+      "src": "./audio/generated/en/af_heart/9c4cb27984051eb9d665c1d0d70f59cf.m4a"
+    },
+    {
+      "offset": 18.5414375,
+      "end": 23.1494375,
+      "sha256": "3bce0f7bf3a632bdcc306ceed890032706f2ef584da5eb524785a14d63aa9d8c",
+      "src": "./audio/generated/en/am_puck/07045a95608b61671f057ea5b4d603ab.m4a"
+    }
+  ],
+  "words": [
+    {
+      "word": " Please",
+      "start": 0.0,
+      "end": 0.64,
+      "probability": 0.8674795627593994
+    },
+    {
+      "word": " be",
+      "start": 0.64,
+      "end": 0.88,
+      "probability": 0.9917612075805664
+    },
+    {
+      "word": " aware",
+      "start": 0.88,
+      "end": 1.1,
+      "probability": 0.9946603178977966
+    },
+    {
+      "word": " the",
+      "start": 1.1,
+      "end": 1.3,
+      "probability": 0.8588616847991943
+    },
+    {
+      "word": " coffee",
+      "start": 1.3,
+      "end": 1.56,
+      "probability": 0.9327600002288818
+    },
+    {
+      "word": " machine",
+      "start": 1.56,
+      "end": 2.04,
+      "probability": 0.99891197681427
+    },
+    {
+      "word": " now",
+      "start": 2.04,
+      "end": 2.28,
+      "probability": 0.9853417873382568
+    },
+    {
+      "word": " judges",
+      "start": 2.28,
+      "end": 2.62,
+      "probability": 0.9948909282684326
+    },
+    {
+      "word": " you",
+      "start": 2.62,
+      "end": 2.86,
+      "probability": 0.99332594871521
+    },
+    {
+      "word": " silently",
+      "start": 2.86,
+      "end": 3.24,
+      "probability": 0.9938449859619141
+    },
+    {
+      "word": " when",
+      "start": 3.24,
+      "end": 3.64,
+      "probability": 0.989450991153717
+    },
+    {
+      "word": " you",
+      "start": 3.64,
+      "end": 3.78,
+      "probability": 0.9981326460838318
+    },
+    {
+      "word": " choose",
+      "start": 3.78,
+      "end": 4.1,
+      "probability": 0.980445921421051
+    },
+    {
+      "word": " decaf.",
+      "start": 4.1,
+      "end": 4.76,
+      "probability": 0.8636135657628378
+    },
+    {
+      "word": " Every",
+      "start": 5.32,
+      "end": 5.84,
+      "probability": 0.8409017324447632
+    },
+    {
+      "word": " brief",
+      "start": 5.84,
+      "end": 6.14,
+      "probability": 0.9943087697029114
+    },
+    {
+      "word": " meeting",
+      "start": 6.14,
+      "end": 6.52,
+      "probability": 0.9971054196357727
+    },
+    {
+      "word": " on",
+      "start": 6.52,
+      "end": 6.68,
+      "probability": 0.9954991936683655
+    },
+    {
+      "word": " the",
+      "start": 6.68,
+      "end": 6.78,
+      "probability": 0.9969316720962524
+    },
+    {
+      "word": " calendar",
+      "start": 6.78,
+      "end": 7.16,
+      "probability": 0.9910861849784851
+    },
+    {
+      "word": " has",
+      "start": 7.16,
+      "end": 7.76,
+      "probability": 0.9781273603439331
+    },
+    {
+      "word": " secretly",
+      "start": 7.76,
+      "end": 8.18,
+      "probability": 0.9948039650917053
+    },
+    {
+      "word": " been",
+      "start": 8.18,
+      "end": 8.5,
+      "probability": 0.9978067278862
+    },
+    {
+      "word": " eating",
+      "start": 8.5,
+      "end": 8.74,
+      "probability": 0.9913622736930847
+    },
+    {
+      "word": " our",
+      "start": 8.74,
+      "end": 8.96,
+      "probability": 0.9938629865646362
+    },
+    {
+      "word": " afternoons",
+      "start": 8.96,
+      "end": 9.76,
+      "probability": 0.9668196042378744
+    },
+    {
+      "word": " since",
+      "start": 9.76,
+      "end": 10.26,
+      "probability": 0.9529564380645752
+    },
+    {
+      "word": " 2019.",
+      "start": 10.26,
+      "end": 11.44,
+      "probability": 0.9701529741287231
+    },
+    {
+      "word": " Accounting",
+      "start": 12.6,
+      "end": 13.22,
+      "probability": 0.9933968782424927
+    },
+    {
+      "word": " will",
+      "start": 13.22,
+      "end": 13.36,
+      "probability": 0.9975278973579407
+    },
+    {
+      "word": " cater",
+      "start": 13.36,
+      "end": 13.64,
+      "probability": 0.988184928894043
+    },
+    {
+      "word": " the",
+      "start": 13.64,
+      "end": 13.82,
+      "probability": 0.9940491914749146
+    },
+    {
+      "word": " party",
+      "start": 13.82,
+      "end": 14.1,
+      "probability": 0.9846605658531189
+    },
+    {
+      "word": " themselves,",
+      "start": 14.1,
+      "end": 14.56,
+      "probability": 0.9970964193344116
+    },
+    {
+      "word": " so",
+      "start": 15.1,
+      "end": 15.34,
+      "probability": 0.9957018494606018
+    },
+    {
+      "word": " expect",
+      "start": 15.34,
+      "end": 15.8,
+      "probability": 0.9946480393409729
+    },
+    {
+      "word": " exactly",
+      "start": 15.8,
+      "end": 16.32,
+      "probability": 0.9905023574829102
+    },
+    {
+      "word": " one",
+      "start": 16.32,
+      "end": 16.68,
+      "probability": 0.9396225214004517
+    },
+    {
+      "word": " cracker",
+      "start": 16.68,
+      "end": 17.1,
+      "probability": 0.9904649257659912
+    },
+    {
+      "word": " per",
+      "start": 17.1,
+      "end": 17.26,
+      "probability": 0.9968253374099731
+    },
+    {
+      "word": " person.",
+      "start": 17.26,
+      "end": 17.72,
+      "probability": 0.9992508292198181
+    },
+    {
+      "word": " Do",
+      "start": 18.38,
+      "end": 18.7,
+      "probability": 0.9913560152053833
+    },
+    {
+      "word": " not",
+      "start": 18.7,
+      "end": 18.88,
+      "probability": 0.9959709048271179
+    },
+    {
+      "word": " circulate",
+      "start": 18.88,
+      "end": 19.44,
+      "probability": 0.992609053850174
+    },
+    {
+      "word": " the",
+      "start": 19.44,
+      "end": 19.52,
+      "probability": 0.9974247217178345
+    },
+    {
+      "word": " party",
+      "start": 19.52,
+      "end": 19.78,
+      "probability": 0.9953016042709351
+    },
+    {
+      "word": " photos",
+      "start": 19.78,
+      "end": 20.22,
+      "probability": 0.9965240359306335
+    },
+    {
+      "word": " until",
+      "start": 20.22,
+      "end": 20.68,
+      "probability": 0.9905300736427307
+    },
+    {
+      "word": " legal",
+      "start": 20.68,
+      "end": 21.1,
+      "probability": 0.8171889781951904
+    },
+    {
+      "word": " has",
+      "start": 21.1,
+      "end": 21.4,
+      "probability": 0.9936285614967346
+    },
+    {
+      "word": " looked",
+      "start": 21.4,
+      "end": 21.6,
+      "probability": 0.996661901473999
+    },
+    {
+      "word": " at",
+      "start": 21.6,
+      "end": 21.76,
+      "probability": 0.9981476068496704
+    },
+    {
+      "word": " the",
+      "start": 21.76,
+      "end": 21.86,
+      "probability": 0.9966309666633606
+    },
+    {
+      "word": " karaoke",
+      "start": 21.86,
+      "end": 22.26,
+      "probability": 0.9691886901855469
+    },
+    {
+      "word": " section.",
+      "start": 22.26,
+      "end": 22.7,
+      "probability": 0.9991211295127869
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.76,
+      "text": " Please be aware the coffee machine now judges you silently when you choose decaf.",
+      "avgLogprob": -0.08825405843948063,
+      "noSpeechProb": 0.0057066879235208035
+    },
+    {
+      "start": 5.32,
+      "end": 11.44,
+      "text": " Every brief meeting on the calendar has secretly been eating our afternoons since 2019.",
+      "avgLogprob": -0.08825405843948063,
+      "noSpeechProb": 0.0057066879235208035
+    },
+    {
+      "start": 12.6,
+      "end": 17.72,
+      "text": " Accounting will cater the party themselves, so expect exactly one cracker per person.",
+      "avgLogprob": -0.08825405843948063,
+      "noSpeechProb": 0.0057066879235208035
+    },
+    {
+      "start": 18.38,
+      "end": 22.7,
+      "text": " Do not circulate the party photos until legal has looked at the karaoke section.",
+      "avgLogprob": -0.08825405843948063,
+      "noSpeechProb": 0.0057066879235208035
+    }
+  ]
+}

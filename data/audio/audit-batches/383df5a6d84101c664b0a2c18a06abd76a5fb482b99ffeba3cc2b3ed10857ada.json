@@ -1,0 +1,602 @@
+{
+  "version": 1,
+  "id": "383df5a6d84101c664b0a2c18a06abd76a5fb482b99ffeba3cc2b3ed10857ada",
+  "language": "ja",
+  "generation": {
+    "model": "whisper-small",
+    "modelSha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+    "device": "cpu",
+    "computeType": "int8",
+    "packages": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1"
+    },
+    "beamSize": 1,
+    "conditionOnPreviousText": false,
+    "prompt": null,
+    "vadFilter": false,
+    "wordTimestamps": true,
+    "batchSeconds": 24,
+    "leadingPadSeconds": 0.4,
+    "gapSeconds": 0.6,
+    "boundaryToleranceSeconds": 0.12,
+    "assignment": "word-midpoint-in-actual-file-offset; strict-exact-v1"
+  },
+  "duration": 22.733437500000004,
+  "elapsedSeconds": 3.427,
+  "inputs": [
+    {
+      "offset": 0.4,
+      "end": 5.861375000000001,
+      "sha256": "b5e6bb4b21a73d569afd95d8bfffc7d048634019954fb65ba0577e03e2e6282e",
+      "src": "./audio/generated/ja/jf_alpha/529ac1c3a34a00c268ca83aecb687cf7.m4a"
+    },
+    {
+      "offset": 6.461375,
+      "end": 8.253375,
+      "sha256": "92ec0e32481f08e93c0de7f41e82537918d09e6b2e478bc7077a12c6a06285df",
+      "src": "./audio/generated/ja/jf_alpha/c7773e894eb98162de35552b915d27a0.m4a"
+    },
+    {
+      "offset": 8.853375,
+      "end": 10.0480625,
+      "sha256": "7ae0e10f01357e0162f98875f8c0ede4fd266c989fdebae257a8d1ed4238dc5e",
+      "src": "./audio/generated/ja/jf_alpha/02da6bc1d2bad31c978e31b763f86a4a.m4a"
+    },
+    {
+      "offset": 10.6480625,
+      "end": 12.35475,
+      "sha256": "70ea6d3913113d2ee0b255f4294928cb8a6181445f860d48442729b80f9b3ed2",
+      "src": "./audio/generated/ja/jf_alpha/fc68a32988fa85773da61c4cf2aef287.m4a"
+    },
+    {
+      "offset": 12.954749999999999,
+      "end": 17.690749999999998,
+      "sha256": "3d45795b6f9d66585728fe609f959272476a8755d3695c1943919f30f245f8fe",
+      "src": "./audio/generated/ja/jf_alpha/846756442548da10e0b2e2608b69f453.m4a"
+    },
+    {
+      "offset": 18.29075,
+      "end": 19.69875,
+      "sha256": "c227e8100ee0718835dabb729f5100cafbe50fa134607bda499d10714bf63c34",
+      "src": "./audio/generated/ja/jf_alpha/d34135c69e5e9fe2023490b7005200a8.m4a"
+    },
+    {
+      "offset": 20.298750000000002,
+      "end": 22.133437500000003,
+      "sha256": "f141b5694c01dc293535f2711f66395a1e56e9ed1858f61bf4ac24064f977e0d",
+      "src": "./audio/generated/ja/jf_alpha/3a1459bb75c288ed096b55a1e51135cc.m4a"
+    }
+  ],
+  "words": [
+    {
+      "word": "新",
+      "start": 0.0,
+      "end": 0.66,
+      "probability": 0.8577790260314941
+    },
+    {
+      "word": "しい",
+      "start": 0.66,
+      "end": 1.14,
+      "probability": 0.9948474168777466
+    },
+    {
+      "word": "レ",
+      "start": 1.14,
+      "end": 1.34,
+      "probability": 0.9379072785377502
+    },
+    {
+      "word": "イ",
+      "start": 1.34,
+      "end": 1.38,
+      "probability": 0.8993841409683228
+    },
+    {
+      "word": "ア",
+      "start": 1.38,
+      "end": 1.5,
+      "probability": 0.9907917976379395
+    },
+    {
+      "word": "ウ",
+      "start": 1.5,
+      "end": 1.56,
+      "probability": 0.996692419052124
+    },
+    {
+      "word": "ト",
+      "start": 1.56,
+      "end": 1.72,
+      "probability": 0.9975748658180237
+    },
+    {
+      "word": "で",
+      "start": 1.72,
+      "end": 1.86,
+      "probability": 0.9893718361854553
+    },
+    {
+      "word": "デ",
+      "start": 1.86,
+      "end": 2.08,
+      "probability": 0.9757166504859924
+    },
+    {
+      "word": "ザ",
+      "start": 2.08,
+      "end": 2.22,
+      "probability": 0.9976219236850739
+    },
+    {
+      "word": "イ",
+      "start": 2.22,
+      "end": 2.36,
+      "probability": 0.999113142490387
+    },
+    {
+      "word": "ン",
+      "start": 2.36,
+      "end": 2.42,
+      "probability": 0.9614590406417847
+    },
+    {
+      "word": "と",
+      "start": 2.42,
+      "end": 2.58,
+      "probability": 0.9437553286552429
+    },
+    {
+      "word": "営",
+      "start": 2.58,
+      "end": 2.78,
+      "probability": 0.9785692393779755
+    },
+    {
+      "word": "業",
+      "start": 2.78,
+      "end": 2.98,
+      "probability": 0.999337375164032
+    },
+    {
+      "word": "の",
+      "start": 2.98,
+      "end": 3.14,
+      "probability": 0.9444432258605957
+    },
+    {
+      "word": "チ",
+      "start": 3.14,
+      "end": 3.36,
+      "probability": 0.8986490964889526
+    },
+    {
+      "word": "ーム",
+      "start": 3.36,
+      "end": 3.54,
+      "probability": 0.9992691874504089
+    },
+    {
+      "word": "間",
+      "start": 3.54,
+      "end": 3.78,
+      "probability": 0.5899598002433777
+    },
+    {
+      "word": "の",
+      "start": 3.78,
+      "end": 3.96,
+      "probability": 0.9894058108329773
+    },
+    {
+      "word": "連",
+      "start": 3.96,
+      "end": 4.14,
+      "probability": 0.9069264531135559
+    },
+    {
+      "word": "携",
+      "start": 4.14,
+      "end": 4.34,
+      "probability": 0.9833785593509674
+    },
+    {
+      "word": "が",
+      "start": 4.34,
+      "end": 4.5,
+      "probability": 0.9899864792823792
+    },
+    {
+      "word": "改",
+      "start": 4.5,
+      "end": 4.72,
+      "probability": 0.9649811387062073
+    },
+    {
+      "word": "善",
+      "start": 4.72,
+      "end": 4.94,
+      "probability": 0.998350590467453
+    },
+    {
+      "word": "する",
+      "start": 4.94,
+      "end": 5.2,
+      "probability": 0.968643307685852
+    },
+    {
+      "word": "は",
+      "start": 5.2,
+      "end": 5.34,
+      "probability": 0.9327237606048584
+    },
+    {
+      "word": "ず",
+      "start": 5.34,
+      "end": 5.46,
+      "probability": 0.9996482133865356
+    },
+    {
+      "word": "です。",
+      "start": 5.46,
+      "end": 5.72,
+      "probability": 0.9816625714302063
+    },
+    {
+      "word": "品",
+      "start": 6.42,
+      "end": 6.72,
+      "probability": 0.9649307131767273
+    },
+    {
+      "word": "質",
+      "start": 6.72,
+      "end": 6.98,
+      "probability": 0.9970086216926575
+    },
+    {
+      "word": "を",
+      "start": 6.98,
+      "end": 7.18,
+      "probability": 0.9962630867958069
+    },
+    {
+      "word": "向",
+      "start": 7.18,
+      "end": 7.36,
+      "probability": 0.930367648601532
+    },
+    {
+      "word": "上",
+      "start": 7.36,
+      "end": 7.58,
+      "probability": 0.9940997362136841
+    },
+    {
+      "word": "さ",
+      "start": 7.58,
+      "end": 7.82,
+      "probability": 0.9971281886100769
+    },
+    {
+      "word": "せ",
+      "start": 7.82,
+      "end": 7.98,
+      "probability": 0.9988817572593689
+    },
+    {
+      "word": "る、",
+      "start": 7.98,
+      "end": 8.46,
+      "probability": 0.9984174966812134
+    },
+    {
+      "word": "よ",
+      "start": 8.84,
+      "end": 9.08,
+      "probability": 0.9769992232322693
+    },
+    {
+      "word": "り",
+      "start": 9.08,
+      "end": 9.24,
+      "probability": 0.9986332058906555
+    },
+    {
+      "word": "良",
+      "start": 9.24,
+      "end": 9.4,
+      "probability": 0.6565953493118286
+    },
+    {
+      "word": "く",
+      "start": 9.4,
+      "end": 9.54,
+      "probability": 0.999735414981842
+    },
+    {
+      "word": "する。",
+      "start": 9.54,
+      "end": 9.8,
+      "probability": 0.9964638352394104
+    },
+    {
+      "word": "第",
+      "start": 10.76,
+      "end": 10.88,
+      "probability": 0.6655887365341187
+    },
+    {
+      "word": "1",
+      "start": 10.88,
+      "end": 11.14,
+      "probability": 0.9893978834152222
+    },
+    {
+      "word": "回",
+      "start": 11.14,
+      "end": 11.3,
+      "probability": 0.9782804250717163
+    },
+    {
+      "word": "の",
+      "start": 11.3,
+      "end": 11.48,
+      "probability": 0.997386634349823
+    },
+    {
+      "word": "就",
+      "start": 11.48,
+      "end": 11.7,
+      "probability": 0.6193230152130127
+    },
+    {
+      "word": "任",
+      "start": 11.7,
+      "end": 11.94,
+      "probability": 0.9913462996482849
+    },
+    {
+      "word": "の",
+      "start": 11.94,
+      "end": 12.18,
+      "probability": 0.9833178520202637
+    },
+    {
+      "word": "新",
+      "start": 12.18,
+      "end": 13.18,
+      "probability": 0.2054213583469391
+    },
+    {
+      "word": "しい",
+      "start": 13.18,
+      "end": 13.7,
+      "probability": 0.9949416518211365
+    },
+    {
+      "word": "安全",
+      "start": 13.7,
+      "end": 13.98,
+      "probability": 0.98307865858078
+    },
+    {
+      "word": "委",
+      "start": 13.98,
+      "end": 14.38,
+      "probability": 0.996228814125061
+    },
+    {
+      "word": "員",
+      "start": 14.38,
+      "end": 14.5,
+      "probability": 0.9994753003120422
+    },
+    {
+      "word": "会",
+      "start": 14.5,
+      "end": 14.7,
+      "probability": 0.9980354905128479
+    },
+    {
+      "word": "の",
+      "start": 14.7,
+      "end": 14.88,
+      "probability": 0.9951862692832947
+    },
+    {
+      "word": "第",
+      "start": 14.88,
+      "end": 15.1,
+      "probability": 0.826698899269104
+    },
+    {
+      "word": "1",
+      "start": 15.1,
+      "end": 15.36,
+      "probability": 0.9965298771858215
+    },
+    {
+      "word": "回",
+      "start": 15.36,
+      "end": 15.5,
+      "probability": 0.9805686473846436
+    },
+    {
+      "word": "会",
+      "start": 15.5,
+      "end": 15.72,
+      "probability": 0.9854772686958313
+    },
+    {
+      "word": "議",
+      "start": 15.72,
+      "end": 15.92,
+      "probability": 0.9985072016716003
+    },
+    {
+      "word": "は",
+      "start": 15.92,
+      "end": 16.06,
+      "probability": 0.9948803186416626
+    },
+    {
+      "word": "血",
+      "start": 16.06,
+      "end": 16.28,
+      "probability": 0.47011199593544006
+    },
+    {
+      "word": "曜",
+      "start": 16.28,
+      "end": 16.58,
+      "probability": 0.7952009737491608
+    },
+    {
+      "word": "日",
+      "start": 16.58,
+      "end": 16.72,
+      "probability": 0.9982388019561768
+    },
+    {
+      "word": "に",
+      "start": 16.72,
+      "end": 16.86,
+      "probability": 0.9956697225570679
+    },
+    {
+      "word": "開",
+      "start": 16.86,
+      "end": 17.04,
+      "probability": 0.9777373671531677
+    },
+    {
+      "word": "か",
+      "start": 17.04,
+      "end": 17.2,
+      "probability": 0.9948484897613525
+    },
+    {
+      "word": "れ",
+      "start": 17.2,
+      "end": 17.3,
+      "probability": 0.9990376234054565
+    },
+    {
+      "word": "ます。",
+      "start": 17.3,
+      "end": 17.52,
+      "probability": 0.9956089854240417
+    },
+    {
+      "word": "第",
+      "start": 18.4,
+      "end": 18.5,
+      "probability": 0.889950156211853
+    },
+    {
+      "word": "1",
+      "start": 18.5,
+      "end": 18.8,
+      "probability": 0.9966660141944885
+    },
+    {
+      "word": "回",
+      "start": 18.8,
+      "end": 18.98,
+      "probability": 0.9927296042442322
+    },
+    {
+      "word": "大",
+      "start": 18.98,
+      "end": 19.18,
+      "probability": 0.9663214087486267
+    },
+    {
+      "word": "会、",
+      "start": 19.18,
+      "end": 19.44,
+      "probability": 0.9978765249252319
+    },
+    {
+      "word": "一",
+      "start": 20.36,
+      "end": 20.54,
+      "probability": 0.6337345242500305
+    },
+    {
+      "word": "連",
+      "start": 20.54,
+      "end": 20.76,
+      "probability": 0.9887312054634094
+    },
+    {
+      "word": "の",
+      "start": 20.76,
+      "end": 20.96,
+      "probability": 0.998104453086853
+    },
+    {
+      "word": "中",
+      "start": 20.96,
+      "end": 21.16,
+      "probability": 0.9928262233734131
+    },
+    {
+      "word": "で",
+      "start": 21.16,
+      "end": 21.36,
+      "probability": 0.996798574924469
+    },
+    {
+      "word": "最",
+      "start": 21.36,
+      "end": 21.56,
+      "probability": 0.9680885076522827
+    },
+    {
+      "word": "初",
+      "start": 21.56,
+      "end": 21.76,
+      "probability": 0.9995867609977722
+    },
+    {
+      "word": "の",
+      "start": 21.76,
+      "end": 21.9,
+      "probability": 0.998071014881134
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.72,
+      "text": "新しいレイアウトでデザインと営業のチーム間の連携が改善するはずです。",
+      "avgLogprob": -0.14763436028186014,
+      "noSpeechProb": 0.030599895864725113
+    },
+    {
+      "start": 6.42,
+      "end": 9.8,
+      "text": "品質を向上させる、より良くする。",
+      "avgLogprob": -0.14763436028186014,
+      "noSpeechProb": 0.030599895864725113
+    },
+    {
+      "start": 10.76,
+      "end": 17.52,
+      "text": "第1回の就任の新しい安全委員会の第1回会議は血曜日に開かれます。",
+      "avgLogprob": -0.14763436028186014,
+      "noSpeechProb": 0.030599895864725113
+    },
+    {
+      "start": 18.4,
+      "end": 21.9,
+      "text": "第1回大会、一連の中で最初の",
+      "avgLogprob": -0.14763436028186014,
+      "noSpeechProb": 0.030599895864725113
+    }
+  ]
+}

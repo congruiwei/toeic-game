@@ -1,0 +1,191 @@
+{
+  "version": 1,
+  "id": "dd710bc39f002c00b6dcdaa40d7b77fcc5b5cf2174c6fa8cfaa3dbb89d4a5413",
+  "language": "ja",
+  "generation": {
+    "model": "whisper-small",
+    "modelSha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+    "device": "cpu",
+    "computeType": "int8",
+    "packages": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1"
+    },
+    "beamSize": 1,
+    "conditionOnPreviousText": false,
+    "prompt": null,
+    "vadFilter": false,
+    "wordTimestamps": true,
+    "batchSeconds": 24,
+    "leadingPadSeconds": 0.4,
+    "gapSeconds": 0.6,
+    "boundaryToleranceSeconds": 0.12,
+    "assignment": "word-midpoint-in-actual-file-offset; strict-exact-v1"
+  },
+  "duration": 6.2906875,
+  "elapsedSeconds": 2.902,
+  "inputs": [
+    {
+      "offset": 0.4,
+      "end": 5.6906875,
+      "sha256": "57ed12a3b2a56c7fa7d0dcab0d4d14c73f24b03519646b47e244bf51e4f3bd8e",
+      "src": "./audio/generated/ja/jf_alpha/e97a6a4f638da1b8d9cb6d52566d122b.m4a"
+    }
+  ],
+  "words": [
+    {
+      "word": "ア",
+      "start": 0.0,
+      "end": 0.6,
+      "probability": 0.8369449377059937
+    },
+    {
+      "word": "ナ",
+      "start": 0.6,
+      "end": 0.66,
+      "probability": 0.9805012941360474
+    },
+    {
+      "word": "リ",
+      "start": 0.66,
+      "end": 0.84,
+      "probability": 0.9931163191795349
+    },
+    {
+      "word": "スト",
+      "start": 0.84,
+      "end": 1.04,
+      "probability": 0.9519050717353821
+    },
+    {
+      "word": "は",
+      "start": 1.04,
+      "end": 1.28,
+      "probability": 0.9900740385055542
+    },
+    {
+      "word": "電",
+      "start": 1.28,
+      "end": 1.78,
+      "probability": 0.5175970196723938
+    },
+    {
+      "word": "動",
+      "start": 1.78,
+      "end": 2.04,
+      "probability": 0.9932652711868286
+    },
+    {
+      "word": "版",
+      "start": 2.04,
+      "end": 2.26,
+      "probability": 0.558266818523407
+    },
+    {
+      "word": "の",
+      "start": 2.26,
+      "end": 2.44,
+      "probability": 0.9975947737693787
+    },
+    {
+      "word": "需要",
+      "start": 2.44,
+      "end": 2.7,
+      "probability": 0.8223021030426025
+    },
+    {
+      "word": "が",
+      "start": 2.7,
+      "end": 2.96,
+      "probability": 0.9872073531150818
+    },
+    {
+      "word": "5",
+      "start": 2.96,
+      "end": 3.16,
+      "probability": 0.9254960417747498
+    },
+    {
+      "word": "年",
+      "start": 3.16,
+      "end": 3.3,
+      "probability": 0.9821823239326477
+    },
+    {
+      "word": "以",
+      "start": 3.3,
+      "end": 3.44,
+      "probability": 0.9911836385726929
+    },
+    {
+      "word": "内",
+      "start": 3.44,
+      "end": 3.62,
+      "probability": 0.9851765632629395
+    },
+    {
+      "word": "に",
+      "start": 3.62,
+      "end": 3.8,
+      "probability": 0.9923273921012878
+    },
+    {
+      "word": "倍",
+      "start": 3.8,
+      "end": 4.0,
+      "probability": 0.8294318318367004
+    },
+    {
+      "word": "増",
+      "start": 4.0,
+      "end": 4.24,
+      "probability": 0.9965561330318451
+    },
+    {
+      "word": "する",
+      "start": 4.24,
+      "end": 4.5,
+      "probability": 0.995745837688446
+    },
+    {
+      "word": "と",
+      "start": 4.5,
+      "end": 4.64,
+      "probability": 0.9824957847595215
+    },
+    {
+      "word": "予",
+      "start": 4.64,
+      "end": 4.78,
+      "probability": 0.9348828196525574
+    },
+    {
+      "word": "測",
+      "start": 4.78,
+      "end": 4.88,
+      "probability": 0.9668700993061066
+    },
+    {
+      "word": "して",
+      "start": 4.88,
+      "end": 5.12,
+      "probability": 0.9957208037376404
+    },
+    {
+      "word": "います。",
+      "start": 5.12,
+      "end": 5.4,
+      "probability": 0.9908522963523865
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.4,
+      "text": "アナリストは電動版の需要が5年以内に倍増すると予測しています。",
+      "avgLogprob": -0.16705282272831087,
+      "noSpeechProb": 0.003308946266770363
+    }
+  ]
+}

@@ -1,9 +1,9 @@
 {
   "ok": true,
   "errors": [],
-  "required": 17161,
-  "generated": 16660,
-  "audited": 16660,
+  "required": 18723,
+  "generated": 18222,
+  "audited": 18222,
   "systemFallbackCount": 501,
   "requiredFallbackCount": 501,
   "systemFallbackItems": [
@@ -5724,7 +5724,7 @@
       "originalIndividualASRMatched": false
     }
   ],
-  "unresolved": 316,
+  "unresolved": 417,
   "unresolvedItems": [
     {
       "token": "en:listening:p4-g01-q3/options/0/0",
@@ -6207,6 +6207,899 @@
       "retryPublished": false
     },
     {
+      "token": "ja:vocab:v-accommodate/example/0",
+      "asrStatus": "review",
+      "text": "新しい会議室は、テーブルを囲んで最大四十人を収容できます。",
+      "spoken": "新しい会議室は、テーブルを囲んで最大四十人を収容できます。",
+      "recognized": "新しい会議室は、テーブルを囲んで最大40人を収容できます。",
+      "src": "./audio/generated/ja/jf_alpha/94ac64e5abea82ff0faf07f6b6ed9dab.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "新しい会議室はテーブルを囲んで最大40人を収容できます",
+      "retrySha256": "b4c08906b9a4b8a2c2554a35fd81cf486d97e9f8c963ac62f9579cc3fa7dca0e",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-advance/meaning",
+      "asrStatus": "review",
+      "text": "事前（in advance で）",
+      "spoken": "事前、in advance で、",
+      "recognized": "事前になるワンステ",
+      "src": "./audio/generated/ja/jf_alpha/095f2efd8e2a62fe6cb4c7762561fd6d.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "事前になるワンステー",
+      "retrySha256": "75665e15d62ef788f9ecffd15f9faad415bcd8bc125cea2be2a22718e56b3e39",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-advance/example/0",
+      "asrStatus": "review",
+      "text": "会議室は少なくとも二日前に予約してください。",
+      "spoken": "会議室は少なくとも二日前に予約してください。",
+      "recognized": "会議室は少なくとも2日前に予約してください",
+      "src": "./audio/generated/ja/jf_alpha/e45686d2cf446c2c21465a96053de5d0.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "会議室は、少なくとも2日前に予約してください。",
+      "retrySha256": "6fa2cd7de60c9d8fc427f25d2fd91aea648052377ff3ff6fe37f9e90ac387eec",
+      "retryPublished": false
+    },
+    {
+      "token": "en:vocab:v-assign/collocation/0",
+      "asrStatus": "review",
+      "text": "assign a task",
+      "spoken": "assign a task",
+      "recognized": "Design a task.",
+      "src": "./audio/generated/en/am_puck/f409106d4458a83e437f9751e42240ab.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "Design a task.",
+      "retrySha256": "af2b9336b3d7e4ee1c977194259a1fbfba6bf3ca2a800d1cad4684f1d17ee825",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-cater/example/0",
+      "asrStatus": "review",
+      "text": "地元のレストランが、約二百人の招待客のために授賞式の夕食を提供します。",
+      "spoken": "地元のレストランが、約二百人の招待客のために授賞式の夕食を提供します。",
+      "recognized": "地元のレストランが約200人の招待客のために、受賞式の夕食を提供します。",
+      "src": "./audio/generated/ja/jf_alpha/04cd28c2bc7f49b408b5efb39382d054.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "地元のレストランが約200人の招待客のために受賞式の優職を提供します",
+      "retrySha256": "16738162bd6f22aee5fa9e49a403889cd75d2a3de3075f815501170d830912ad",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-conduct/meaning",
+      "asrStatus": "review",
+      "text": "実施する；行う",
+      "spoken": "実施する;行う",
+      "recognized": "実施するを行う",
+      "src": "./audio/generated/ja/jf_alpha/c5bbbc68084e7bb0a005311d6e84c1af.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "実施するを行う",
+      "retrySha256": "57dfa2d41e17bab072609b9c431d799e57949b9b5ca17224730dc3c544d01bab",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-consecutive/collocation/0",
+      "asrStatus": "review",
+      "text": "三日連続",
+      "spoken": "三日連続",
+      "recognized": "3日連続",
+      "src": "./audio/generated/ja/jf_alpha/8aa1b7fb0468ac2256c84dc7c630dcf9.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "みっか連続",
+      "retrySha256": "d87f03a1224d759a04abb77c284be920d33f3f7289dba2dc68767508c6911707",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-convenient/paraphrase/0",
+      "asrStatus": "review",
+      "text": "使いやすく適した",
+      "spoken": "使いやすく適した",
+      "recognized": "使いやすくできした",
+      "src": "./audio/generated/ja/jf_alpha/6e24fd85c382d040d81894be846fb9b0.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "図がいいやすくできした",
+      "retrySha256": "77333a65f934e33c1e728349b55767f89d4265dbe5f5f0d4d44bd64ba10b893f",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-dedicated/example/0",
+      "asrStatus": "review",
+      "text": "献身的なサポートスタッフが、週七日お客様の質問に答えています。",
+      "spoken": "献身的なサポートスタッフが、週七日お客様の質問に答えています。",
+      "recognized": "献身的なサポートスタッフが主なのかお客様の質問に答えています",
+      "src": "./audio/generated/ja/jf_alpha/5426e91d5bbcecb917347c92d6b9176f.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "検診的なサポートスタッフが週7日お客様の質問に答えています",
+      "retrySha256": "e5cc6ba9a192ed82a237b063f6d377764cce5ed845a7621659b89a23fc9da6bd",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-demonstrate/example/0",
+      "asrStatus": "review",
+      "text": "営業担当者が、見本市のブースで新しいソフトを実演します。",
+      "spoken": "営業担当者が、見本市のブースで新しいソフトを実演します。",
+      "recognized": "営業担当者が日本紙のブースで新しいソフトを実演します。",
+      "src": "./audio/generated/ja/jf_alpha/dc521425ee25da4480dbee955782812d.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "営業担当者が日本市のブースで新しいソフトを実演します",
+      "retrySha256": "11423b269271933d723d30b7dbd18bec7b5531f2a78acdf41738b7ddf9693c0f",
+      "retryPublished": false
+    },
+    {
+      "token": "en:vocab:v-depart/example/0",
+      "asrStatus": "review",
+      "text": "The shuttle to the airport will depart from the hotel lobby at six thirty.",
+      "spoken": "The shuttle to the airport will depart from the hotel lobby at six thirty.",
+      "recognized": "The shuttle to the airport will depart from the hotel lobby at 6.30.",
+      "src": "./audio/generated/en/af_bella/ded3d61f9b81e44bf8234162a6891372.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "The shuttle to the airport will depart from the hotel lobby at 6.30.",
+      "retrySha256": "1c7d0d9b765054e4d3e5972d7f365e6c7fb99408028dacea21f776f25b19463c",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-dependable/example/0",
+      "asrStatus": "review",
+      "text": "毎月期日どおりに部品を届けられる、頼りになる仕入先が必要です。",
+      "spoken": "毎月期日どおりに部品を届けられる、頼りになる仕入先が必要です。",
+      "recognized": "毎月期日通りに部品を届けられる頼りになる仕入れ先が必要です",
+      "src": "./audio/generated/ja/jf_alpha/ddb0d5c5ab0609fd7610b638674b4389.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "毎月記述通りに部品を届けられる頼りになる仕入れ先が必要です",
+      "retrySha256": "6e002e9ea5db6da7ebda5d690bcbc1db8bac6dae84483863beda0661ab329912",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-despite/example/0",
+      "asrStatus": "review",
+      "text": "大雪にもかかわらず、ほとんどの社員は時間どおりに出社しました。",
+      "spoken": "大雪にもかかわらず、ほとんどの社員は時間どおりに出社しました。",
+      "recognized": "大雪にもかかわらずほとんどの社員は時間通りに出社しました。",
+      "src": "./audio/generated/ja/jf_alpha/9e96a813125236ec292460c93b2562b8.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "大雪にもかかわらずほとんどの社員は時間通りに出車しました",
+      "retrySha256": "8ead5baeeb71678fbf8aa6cd2632e275196109b1e60776146b20f9c96ec0f863",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-dispose/meaning",
+      "asrStatus": "review",
+      "text": "処分する（dispose of）",
+      "spoken": "処分する、dispose of、",
+      "recognized": "処分するダスパウザー",
+      "src": "./audio/generated/ja/jf_alpha/b38d32f8dce748a1a3c1e9baea978dd6.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "処分するデスポーザー",
+      "retrySha256": "1677ebca6395335ae78c36b6cab6f3816a35860c5c73e399512e59911e62a77b",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-dispose/paraphrase/0",
+      "asrStatus": "review",
+      "text": "きちんと捨てる",
+      "spoken": "きちんと捨てる",
+      "recognized": "偽人と捨てる",
+      "src": "./audio/generated/ja/jf_alpha/76d19667cc292bdf3b7e359c1b69683e.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "偽人と捨てる",
+      "retrySha256": "cc1ec9c5ca2e5074610b3d0047782412dbb0693e68ead04faad7137719b38720",
+      "retryPublished": false
+    },
+    {
+      "token": "en:vocab:v-due/meaning",
+      "asrStatus": "review",
+      "text": "due",
+      "spoken": "due",
+      "recognized": "Do.",
+      "src": "./audio/generated/en/am_puck/c1a3c72d0c87dd8e4f2a2c3ff2b049fa.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "Do.",
+      "retrySha256": "169fcc69a7120509b39e323895c3737eb4753128c6edd5c11f182c476c2831a5",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-due/meaning",
+      "asrStatus": "review",
+      "text": "期限の来た；予定された",
+      "spoken": "期限の来た;予定された",
+      "recognized": "機嫌の期待予定された",
+      "src": "./audio/generated/ja/jf_alpha/096a1dbfee859d8dc87bf92e29435f49.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "期限の期待予定された",
+      "retrySha256": "3c32d5fdf7df9c77bfdd654d6be107c7a3f784320846ebbde27a5f456cdee091",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-due/example/0",
+      "asrStatus": "review",
+      "text": "最終の支払いは月末最後の営業日が期限です。",
+      "spoken": "最終の支払いは月末最後の営業日が期限です。",
+      "recognized": "最終の支払いは、月末最後の営業費が期限です。",
+      "src": "./audio/generated/ja/jf_alpha/f5c0e2a6d0f214e3ee1e639038418ab6.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "最終の支払いは、月末最後の営業費が起源です。",
+      "retrySha256": "39bac188103f464bf3abe47f2e0ea062de9491fd28b8d434490e375a886fd426",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-eager/meaning",
+      "asrStatus": "review",
+      "text": "熱心な；〜したがっている",
+      "spoken": "熱心な;したがっている",
+      "recognized": "熱心なをしたがっている",
+      "src": "./audio/generated/ja/jf_alpha/4621213900e9746c20757897e9c44ffc.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "ねっしんなを従っている",
+      "retrySha256": "d6e658126283649fd3f1290a4601e16cd898529bf7c75dce86038646fd9fc8c7",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-eager/collocation/0",
+      "asrStatus": "review",
+      "text": "進んで手伝う",
+      "spoken": "進んで手伝う",
+      "recognized": "進んで手伝いう。",
+      "src": "./audio/generated/ja/jf_alpha/dfa3205f0599f545b4bfa25eced1052f.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "進んで手伝い",
+      "retrySha256": "d31c07d1e43beea543befa8e14cf3531903133e0b8c64980c23d42d9e596d955",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-encourage/paraphrase/0",
+      "asrStatus": "review",
+      "text": "〜するよう後押しする",
+      "spoken": "するよう後押しする",
+      "recognized": "するよ後押しする",
+      "src": "./audio/generated/ja/jf_alpha/37e01efcfa4bc9f4891a8114daf8492e.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "するよ後押しする",
+      "retrySha256": "102c437caa4d1ae9d5ca019c125313cef95dc0a73d7392eb9445a8b1978c20be",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-entire/example/0",
+      "asrStatus": "review",
+      "text": "六月末に全社員が新しいビルへ移ります。",
+      "spoken": "六月末に全社員が新しいビルへ移ります。",
+      "recognized": "6月末に全社員が新しいビルへ移ります。",
+      "src": "./audio/generated/ja/jf_alpha/1058f348ad7da32909cf34cf8d22dbf0.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "6月末に全社員が新しいビルへ移ります",
+      "retrySha256": "6e0460a38abeef9394f4902ed63a5bfb8052fb651298fb0da2fb03535ab4baf3",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-eventually/example/0",
+      "asrStatus": "review",
+      "text": "遅れていた荷物は、結局予定日の三日後に届きました。",
+      "spoken": "遅れていた荷物は、結局予定日の三日後に届きました。",
+      "recognized": "遅れていた荷物は結局予定費の3日後に届きました。",
+      "src": "./audio/generated/ja/jf_alpha/d174d56a5adf8f60802f4b08d9ec70c4.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "遅れていた荷物は結局予定日の3日後に届きました",
+      "retrySha256": "f79f7a9a5dbf61cf1e08f3a8de70fa8b1f6b1b3ea229ddddeada2b93dec67899",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-extensive/example/0",
+      "asrStatus": "review",
+      "text": "ホテルは大規模な改装のため閉館中で、四月に再開します。",
+      "spoken": "ホテルは大規模な改装のため閉館中で、四月に再開します。",
+      "recognized": "ホテルは大規模な改装のため閉館中で4月に再開します。",
+      "src": "./audio/generated/ja/jf_alpha/dcd74117511b4ab9d38d5a8327a3ce13.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "ホテルは大規模な改装のため閉館中で4月に再開します",
+      "retrySha256": "e422eaf7d96835d82b37f691bc4099a778633dd42bb73c26947c3179f440058c",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-fulfill/meaning",
+      "asrStatus": "review",
+      "text": "満たす；履行する",
+      "spoken": "満たす;履行する",
+      "recognized": "満たす立候補する",
+      "src": "./audio/generated/ja/jf_alpha/72fbd1e8812d2c7e5035c55b26e372ed.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "満たす立候する",
+      "retrySha256": "47a57a6e0319f25d3ccc266183aa01f1761fc8d01753e7a8162d19bc775322cb",
+      "retryPublished": false
+    },
+    {
+      "token": "en:vocab:v-identify/paraphrase/0",
+      "asrStatus": "review",
+      "text": "find and name",
+      "spoken": "find and name",
+      "recognized": "Find a name.",
+      "src": "./audio/generated/en/af_heart/1287ce5ffbcb74e815663cdbe7bde9d1.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "Find a name.",
+      "retrySha256": "6f59a7d037d0338fb3bdc1ec58a1efc80be8ba56bd203fbe92f9529b4f17ecfd",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-investigate/example/0",
+      "asrStatus": "review",
+      "text": "部長は請求ミスを調査し、二日以内に返答すると約束しました。",
+      "spoken": "部長は請求ミスを調査し、二日以内に返答すると約束しました。",
+      "recognized": "部長は請求ミスを調査し、2日以内に返答すると約束しました。",
+      "src": "./audio/generated/ja/jf_alpha/73a5db11123d2df4088c6d12c55f314b.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "部長は請求ミスを調査し、2日以内に返答すると約束しました。",
+      "retrySha256": "133bba2988ffb5474bee236e18300515550e76d2cb9167f52971eae1d3836284",
+      "retryPublished": false
+    },
+    {
+      "token": "en:vocab:v-involve/meaning",
+      "asrStatus": "review",
+      "text": "involve",
+      "spoken": "involve",
+      "recognized": "Involves",
+      "src": "./audio/generated/en/af_heart/22d6467350cbf74658fa07cfc7f4f83f.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "involves.",
+      "retrySha256": "b9569ff1c12a1a8ce77f16bb687045aef4f3afd4ff7868062c509e37d8e6c24f",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-involve/collocation/0",
+      "asrStatus": "review",
+      "text": "出張を伴う",
+      "spoken": "出張を伴う",
+      "recognized": "主張を伴う",
+      "src": "./audio/generated/ja/jf_alpha/26c2d4ece4a4b6b93c8028e6c493a34d.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "主張を伴う",
+      "retrySha256": "85b95008d77504b08b74f52a7bcfd4da2eb5de48dd83829ec2a8e1c1c105182b",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-opportunity/paraphrase/0",
+      "asrStatus": "review",
+      "text": "よい機会",
+      "spoken": "よい機会",
+      "recognized": "良い機会へ",
+      "src": "./audio/generated/ja/jf_alpha/35b266da15487f6529911fba9d0a45a5.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "良い機会へ",
+      "retrySha256": "2dd95bded9e5435ef4178bf83ac425c7d4388242e393e668eb25a75e4ead6123",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-organize/example/0",
+      "asrStatus": "review",
+      "text": "今年はチェンさんが会社の年次ピクニックを企画します。",
+      "spoken": "今年はチェンさんが会社の年次ピクニックを企画します。",
+      "recognized": "今年はチェーンさんが会社の年次ピクニックを企画します。",
+      "src": "./audio/generated/ja/jf_alpha/dfc09a5fbc0a9d4521db2acf1b888526.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "今年はチェーンさんが会社の年次ピクニックを企画します",
+      "retrySha256": "3b00c77f0dbf569c12eda9916192375ae63fa02aa61c7c61bc442e207109ad3b",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-participate/paraphrase/0",
+      "asrStatus": "review",
+      "text": "加わる",
+      "spoken": "加わる",
+      "recognized": "図は割る",
+      "src": "./audio/generated/ja/jf_alpha/848de36c69204b459c5e42939f4d93da.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "ずわわる",
+      "retrySha256": "b03b00d077983b4f36b9699d4e1538e84e1dbcca40c95ae46969626f45e67ce0",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-potential/example/0",
+      "asrStatus": "review",
+      "text": "営業チームは見本市で何人かの見込み客と会いました。",
+      "spoken": "営業チームは見本市で何人かの見込み客と会いました。",
+      "recognized": "営業チームは日本市で何人かの見込み客と会いました。",
+      "src": "./audio/generated/ja/jf_alpha/107efebfa0baeafca866667efbf0403f.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "営業チームは日本詩で何人かの見込み客と会いました",
+      "retrySha256": "e01da8315a232b57522dd66a4497fae243d0e01f440527d6a3c275ec403319cd",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-prefer/example/0",
+      "asrStatus": "review",
+      "text": "ほとんどの宿泊客は眺めのよい上の階の部屋を好みます。",
+      "spoken": "ほとんどの宿泊客は眺めのよい上の階の部屋を好みます。",
+      "recognized": "ほとんどの宿泊客は、眺めの余裕への木座端の部屋を好みます。",
+      "src": "./audio/generated/ja/jf_alpha/b2e26416d02b2b0c4da3289834923d71.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "ほとんどの宿泊客は、長めの余裕への刻端の部屋を好みます",
+      "retrySha256": "3f9a62ce17ea3d2b3a67f96609c36c15c30a47456683e1c85a5312bd6c4d643e",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-prevent/meaning",
+      "asrStatus": "review",
+      "text": "防ぐ",
+      "spoken": "防ぐ",
+      "recognized": "うせぐ",
+      "src": "./audio/generated/ja/jf_alpha/9932abd87c8511bd0d0513f7b9b2ce88.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "うせぐ",
+      "retrySha256": "5dbf5177f686ac9be83469db30bb8c91b0792c8bc8183e8117e755df39ddd2cc",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-previous/example/0",
+      "asrStatus": "review",
+      "text": "書類の二ページ目に以前の雇用主を記入してください。",
+      "spoken": "書類の二ページ目に以前の雇用主を記入してください。",
+      "recognized": "書類の2ページ目に依然の雇用紙を記入してください",
+      "src": "./audio/generated/ja/jf_alpha/25c3fef0fa4417f7b84b39258ca92fa4.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "書類の2ページ目に以前の雇用紙を記入してください",
+      "retrySha256": "fe177a422067851cac669bda07dd21d8622d4e5ba3366e84f2606c55fa8c2a73",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-primary/meaning",
+      "asrStatus": "review",
+      "text": "主要な",
+      "spoken": "主要な",
+      "recognized": "しような",
+      "src": "./audio/generated/ja/jf_alpha/0fd96a97d122112ba6cd04eca88f6326.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "しような",
+      "retrySha256": "31786e8adeb584c18004a1cc11c9ed30c804eec30d00ee23f7e5d1741cb9143d",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-prohibit/collocation/0",
+      "asrStatus": "review",
+      "text": "喫煙を禁止する",
+      "spoken": "喫煙を禁止する",
+      "recognized": "実演を禁止する",
+      "src": "./audio/generated/ja/jf_alpha/b080dd39e464cae3d2a66c382c57fb61.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "実演を禁止する",
+      "retrySha256": "7963b2462a294eb58b523883a0b7a4e5b87dc8c3eeb5dc6eb40d72fb94ad0686",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-prohibit/paraphrase/0",
+      "asrStatus": "review",
+      "text": "正式に禁じる",
+      "spoken": "正式に禁じる",
+      "recognized": "正式に感じる",
+      "src": "./audio/generated/ja/jf_alpha/3f068fde9c3413fb3ac27c6dafa39624.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "正式に感じる",
+      "retrySha256": "58d7ce285563379eb0ee87d4447527a1ddb997f18eb3a1f8724867c931c4cd0d",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-recognize/example/0",
+      "asrStatus": "review",
+      "text": "会社は夕食会で、優れた勤務をした社員五人を表彰します。",
+      "spoken": "会社は夕食会で、優れた勤務をした社員五人を表彰します。",
+      "recognized": "会社は夕食会で優れた勤務をした社員5人を表彰します。",
+      "src": "./audio/generated/ja/jf_alpha/62563bdf71fd348f790f9f9181799f65.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "会社は有職界で優れた勤務をした社員5人を表彰します",
+      "retrySha256": "7bc46e7cbb1e09bd7850799efad11147c102ce0f2fe921fc71ee712ac5c40765",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-remind/example/0",
+      "asrStatus": "review",
+      "text": "オフィスは金曜に早く閉まることを、チームに念押ししてください。",
+      "spoken": "オフィスは金曜に早く閉まることを、チームに念押ししてください。",
+      "recognized": "オフィスは金曜に早く閉まることをチームに念押してください。",
+      "src": "./audio/generated/ja/jf_alpha/6fc7fe2c4bcf8ea760d43698574bd28f.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "オフィスは金曜に早く締まることをチームに根をしてください",
+      "retrySha256": "57f98c3276b066fc9b9578eca508283401b6c09e55d3f03f1f78c1096332989f",
+      "retryPublished": false
+    },
+    {
+      "token": "en:vocab:v-represent/paraphrase/0",
+      "asrStatus": "review",
+      "text": "act or speak for",
+      "spoken": "act or speak for",
+      "recognized": "Actors speak for her.",
+      "src": "./audio/generated/en/am_puck/d818341fb65461d38bcb9a8aef16d032.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "Actor speak for",
+      "retrySha256": "364947705857134a3fd9a4cd386ae14bd9911861437483dc1bc5f73e8bbb2003",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-satisfy/meaning",
+      "asrStatus": "review",
+      "text": "満足させる；満たす",
+      "spoken": "満足させる;満たす",
+      "recognized": "満足させるみったす",
+      "src": "./audio/generated/ja/jf_alpha/025b38d6764117b93ae18c6e5faa9e5f.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "満足させるみったす",
+      "retrySha256": "02478b7eae0faf4cae965a911ea35603552fade4137f8c36bacadb0e50b4952f",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-surpass/example/0",
+      "asrStatus": "review",
+      "text": "今四半期の売上は昨年の記録を上回る見込みです。",
+      "spoken": "今四半期の売上は昨年の記録を上回る見込みです。",
+      "recognized": "今市販機の売上は昨年の記録を上回る見込みです。",
+      "src": "./audio/generated/ja/jf_alpha/e5eaa4f5f0eca5d71a91026949936bb6.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "今市販機の売り上げは昨年の記録を上回る見込みです",
+      "retrySha256": "f570194cd5fc49ea76aa8eb946ade6f42ee360453c0de4f4193d42fd22c1209b",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-terminate/example/0",
+      "asrStatus": "review",
+      "text": "どちらの当事者も、三十日前の書面通知で契約を解除できます。",
+      "spoken": "どちらの当事者も、三十日前の書面通知で契約を解除できます。",
+      "recognized": "どちらの当事者も30日前の書面通知で契約を解除できます。",
+      "src": "./audio/generated/ja/jf_alpha/4104d2c70648ba26b0b54ad223f2f67f.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "どちらの当事者も30日前の署面通知で契約を解除できます",
+      "retrySha256": "f91bfdc68fd6ec41250890d3b48b08165108785f0beb4bdda747be306ef5e81d",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-installation-setup/example/0",
+      "asrStatus": "review",
+      "text": "新しい空調システムの設置には二日かかります。",
+      "spoken": "新しい空調システムの設置には二日かかります。",
+      "recognized": "新しい空調システムの設置には2日かかります。",
+      "src": "./audio/generated/ja/jf_alpha/0a8f17db5a6bc22dbac8e7dd82405584.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "新しい空上システムの設置には2日かかります",
+      "retrySha256": "ec2d4ee0324d1431c0f9a073df139b7118f856e7a5258507fbd78b677e775f89",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-effective-results/example/0",
+      "asrStatus": "review",
+      "text": "毎日の短い会議は、プロジェクトを予定どおりに進めるのに効果的でした。",
+      "spoken": "毎日の短い会議は、プロジェクトを予定どおりに進めるのに効果的でした。",
+      "recognized": "毎日の短い会議は、プロジェクトを予定通りに進めるのに効果的でした。",
+      "src": "./audio/generated/ja/jf_alpha/80752ab3f416eefe34d1dbe5b1dbd70d.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "毎日の短い会議はプロジェクトを予定通りに進めるのに効果的でした",
+      "retrySha256": "fb16ea494185fd05bc9b41b2e96c169a294f5aa1b3851c2d180cc744e3013a85",
+      "retryPublished": false
+    },
+    {
       "token": "en:vocab:v-access/confusables/0/0",
       "asrStatus": "review",
       "text": "assess",
@@ -6470,6 +7363,538 @@
       "asrAttemptCount": 2,
       "retryRecognized": "Perspective",
       "retrySha256": "8c770514f61cf8c8c068fd3db3dc463a07093e953965f0bd2f467bc58ae90fe3",
+      "retryPublished": false
+    },
+    {
+      "token": "en:vocab:v-achieve/clozeDistractors/2/0",
+      "asrStatus": "review",
+      "text": "cater",
+      "spoken": "cater",
+      "recognized": "Gator",
+      "src": "./audio/generated/en/am_puck/02e143120f4a74cd5a0f13edec430b49.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "K-Durf",
+      "retrySha256": "0355bbf3605d5ebaa12682586bfccd61fd13fe2cc9c8636330a47668a8f394a1",
+      "retryPublished": false
+    },
+    {
+      "token": "en:vocab:v-adjust/clozeDistractors/0/0",
+      "asrStatus": "review",
+      "text": "surpass",
+      "spoken": "surpass",
+      "recognized": "Your pass.",
+      "src": "./audio/generated/en/am_puck/4c1f5a8fd63b12db2adf2f09d9d6fad9.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "to your past",
+      "retrySha256": "0cec5cab9b95678260c30c2e614e4c64a830f108346525bcbc092ddc610229d0",
+      "retryPublished": false
+    },
+    {
+      "token": "en:vocab:v-assign/clozeDistractors/0/0",
+      "asrStatus": "review",
+      "text": "surpass",
+      "spoken": "surpass",
+      "recognized": "Your pass.",
+      "src": "./audio/generated/en/am_puck/4c1f5a8fd63b12db2adf2f09d9d6fad9.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "to your past",
+      "retrySha256": "0cec5cab9b95678260c30c2e614e4c64a830f108346525bcbc092ddc610229d0",
+      "retryPublished": false
+    },
+    {
+      "token": "en:vocab:v-assume/clozeDistractors/2/0",
+      "asrStatus": "review",
+      "text": "surpass",
+      "spoken": "surpass",
+      "recognized": "Your pass.",
+      "src": "./audio/generated/en/am_puck/4c1f5a8fd63b12db2adf2f09d9d6fad9.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "to your past",
+      "retrySha256": "0cec5cab9b95678260c30c2e614e4c64a830f108346525bcbc092ddc610229d0",
+      "retryPublished": false
+    },
+    {
+      "token": "en:vocab:v-consecutive/clozeDistractors/2/0",
+      "asrStatus": "review",
+      "text": "prospective",
+      "spoken": "prospective",
+      "recognized": "Perspective",
+      "src": "./audio/generated/en/af_heart/84b36d363c9e6aca8833b2ce4ee85d2c.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "Perspective",
+      "retrySha256": "e93aee449f8ec039fd9efbb0db27bfd7b782685e79a908327617e7e4fa163372",
+      "retryPublished": false
+    },
+    {
+      "token": "en:vocab:v-convenient/clozeDistractors/2/0",
+      "asrStatus": "review",
+      "text": "chief",
+      "spoken": "chief",
+      "recognized": "GF",
+      "src": "./audio/generated/en/am_puck/eae99334035121be5b72f432fe189c06.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "GF",
+      "retrySha256": "edff10b1ec8285f330cdd994ded53dd5862a56a493fa2f1a0d6f5cd006e95fee",
+      "retryPublished": false
+    },
+    {
+      "token": "en:vocab:v-convince/clozeDistractors/2/0",
+      "asrStatus": "review",
+      "text": "complement",
+      "spoken": "complement",
+      "recognized": "Compliment.",
+      "src": "./audio/generated/en/af_bella/68c99f73267e2106c900b62f79b0c363.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "Compliment",
+      "retrySha256": "cc6b7d2f40ed778878269d89004ad699a4f45c084ca15f907e593dec32c03678",
+      "retryPublished": false
+    },
+    {
+      "token": "en:vocab:v-correspond/clozeDistractors/2/0",
+      "asrStatus": "review",
+      "text": "stow",
+      "spoken": "stow",
+      "recognized": "So",
+      "src": "./audio/generated/en/am_puck/6cda7dea7d2cf05754c4f13c33010067.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "STO",
+      "retrySha256": "b941d4fd38b08459d136cac4a0ccd4c9fae279b436a85a3520010322a8d81177",
+      "retryPublished": false
+    },
+    {
+      "token": "en:vocab:v-dependable/clozeDistractors/2/0",
+      "asrStatus": "review",
+      "text": "due",
+      "spoken": "due",
+      "recognized": "Do.",
+      "src": "./audio/generated/en/af_bella/fff2da194a73a24b3ca316d0e68ebd9f.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "Do.",
+      "retrySha256": "1c6984fcb77867d93e641754fb0bae10278c7e7c9a705dc2e210ecb54db6fe17",
+      "retryPublished": false
+    },
+    {
+      "token": "en:vocab:v-entire/clozeDistractors/2/0",
+      "asrStatus": "review",
+      "text": "economical",
+      "spoken": "economical",
+      "recognized": "Economico.",
+      "src": "./audio/generated/en/af_heart/c9dab73dbd14d95795a16c52b94fbbd0.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "economic",
+      "retrySha256": "45cb5472100ff1ca85e798fa8c7d64af3e256974cfa14b1e64f45e60edf80a30",
+      "retryPublished": false
+    },
+    {
+      "token": "en:vocab:v-establish/clozeDistractors/1/0",
+      "asrStatus": "review",
+      "text": "require",
+      "spoken": "require",
+      "recognized": "Required.",
+      "src": "./audio/generated/en/am_puck/11aee1957299f3aab2ddac1c91e51c94.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "Requires",
+      "retrySha256": "bb90354ad4a7bbe313ac868abeae89f7b1bbdd9f6540c454870116a1396d9544",
+      "retryPublished": false
+    },
+    {
+      "token": "en:vocab:v-generate/clozeDistractors/1/0",
+      "asrStatus": "review",
+      "text": "disburse",
+      "spoken": "disburse",
+      "recognized": "Disperse.",
+      "src": "./audio/generated/en/am_puck/14437fb23248d195e49a0e90a2c2dd15.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "Disburst",
+      "retrySha256": "0ddda7a4dfc50ca3c7c5355328c81f15735165ca97f0adbd16310bc70b285914",
+      "retryPublished": false
+    },
+    {
+      "token": "en:vocab:v-highlight/clozeDistractors/0/0",
+      "asrStatus": "review",
+      "text": "encroach",
+      "spoken": "encroach",
+      "recognized": "In Crow",
+      "src": "./audio/generated/en/af_bella/eb5cd8bd5e759287d4fcb51e027f5739.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "in crow.",
+      "retrySha256": "5ff29d6ffc9e4f6e0272d096665f5e04a99b165f156344dea7d813105f253616",
+      "retryPublished": false
+    },
+    {
+      "token": "en:vocab:v-intend/clozeDistractors/2/0",
+      "asrStatus": "review",
+      "text": "cover",
+      "spoken": "cover",
+      "recognized": "Cover it.",
+      "src": "./audio/generated/en/am_puck/cfe37e57c32b601481668dbc2c9c2897.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "COVERY",
+      "retrySha256": "6adb8f4c71682dd8ed7d98da94f8808cb635cf16b1819dec5bb6147f55caed21",
+      "retryPublished": false
+    },
+    {
+      "token": "en:vocab:v-investigate/clozeDistractors/1/0",
+      "asrStatus": "review",
+      "text": "advise",
+      "spoken": "advise",
+      "recognized": "Advice.",
+      "src": "./audio/generated/en/am_puck/5e495d9598ee4a617f08a3ccdc5c4dc2.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "Advice",
+      "retrySha256": "ea1545feb901e74cd4a4c6091e51c6a38284c2205a784a088d16a820a90639d2",
+      "retryPublished": false
+    },
+    {
+      "token": "en:vocab:v-modify/clozeDistractors/1/0",
+      "asrStatus": "review",
+      "text": "cater",
+      "spoken": "cater",
+      "recognized": "Gator",
+      "src": "./audio/generated/en/am_puck/02e143120f4a74cd5a0f13edec430b49.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "K-Durf",
+      "retrySha256": "0355bbf3605d5ebaa12682586bfccd61fd13fe2cc9c8636330a47668a8f394a1",
+      "retryPublished": false
+    },
+    {
+      "token": "en:vocab:v-opportunity/clozeDistractors/2/0",
+      "asrStatus": "review",
+      "text": "effect",
+      "spoken": "effect",
+      "recognized": "A fact.",
+      "src": "./audio/generated/en/af_bella/d201e2408e76600b49be859e1e9ff69c.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "A fact.",
+      "retrySha256": "c2ef72a888d5c565b8788845118006eddcca11c39bdbb435c7a15d4e82f82126",
+      "retryPublished": false
+    },
+    {
+      "token": "en:vocab:v-overlook/clozeDistractors/2/0",
+      "asrStatus": "review",
+      "text": "encroach",
+      "spoken": "encroach",
+      "recognized": "In Crow",
+      "src": "./audio/generated/en/af_heart/cb261eb0829157a4866d7cec95430e89.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "in crow",
+      "retrySha256": "1c89efbb74a550ac1503a6c9442291d3a2968361907cf568fd610235119eac2d",
+      "retryPublished": false
+    },
+    {
+      "token": "en:vocab:v-recognize/clozeDistractors/1/0",
+      "asrStatus": "review",
+      "text": "complement",
+      "spoken": "complement",
+      "recognized": "Compliment.",
+      "src": "./audio/generated/en/am_puck/e0a85325c94f26fcb2a5aa1ff9bde277.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "Compliments",
+      "retrySha256": "5a1ee849523d6893bd4273e07e614884fe390208134e598c7a06f3274a935d5b",
+      "retryPublished": false
+    },
+    {
+      "token": "en:vocab:v-release/clozeDistractors/1/0",
+      "asrStatus": "review",
+      "text": "stow",
+      "spoken": "stow",
+      "recognized": "So",
+      "src": "./audio/generated/en/am_puck/6cda7dea7d2cf05754c4f13c33010067.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "STO",
+      "retrySha256": "b941d4fd38b08459d136cac4a0ccd4c9fae279b436a85a3520010322a8d81177",
+      "retryPublished": false
+    },
+    {
+      "token": "en:vocab:v-represent/clozeDistractors/1/0",
+      "asrStatus": "review",
+      "text": "cover",
+      "spoken": "cover",
+      "recognized": "Cover it.",
+      "src": "./audio/generated/en/am_puck/cfe37e57c32b601481668dbc2c9c2897.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "COVERY",
+      "retrySha256": "6adb8f4c71682dd8ed7d98da94f8808cb635cf16b1819dec5bb6147f55caed21",
+      "retryPublished": false
+    },
+    {
+      "token": "en:vocab:v-restore/clozeDistractors/2/0",
+      "asrStatus": "review",
+      "text": "charge",
+      "spoken": "charge",
+      "recognized": "chart.",
+      "src": "./audio/generated/en/af_heart/66d82879909e1bb21177d91766f4bbc3.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "Shari.",
+      "retrySha256": "5292cf6856dc792093422e4ac20b1f3f9e739d207bb89abcca317bd19c5b3d56",
+      "retryPublished": false
+    },
+    {
+      "token": "en:vocab:v-satisfy/clozeDistractors/0/0",
+      "asrStatus": "review",
+      "text": "cater",
+      "spoken": "cater",
+      "recognized": "Gator",
+      "src": "./audio/generated/en/am_puck/02e143120f4a74cd5a0f13edec430b49.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "K-Durf",
+      "retrySha256": "0355bbf3605d5ebaa12682586bfccd61fd13fe2cc9c8636330a47668a8f394a1",
+      "retryPublished": false
+    },
+    {
+      "token": "en:vocab:v-stable/clozeDistractors/2/0",
+      "asrStatus": "review",
+      "text": "latter",
+      "spoken": "latter",
+      "recognized": "Ladder",
+      "src": "./audio/generated/en/af_heart/8b6ce588749dda69f09a6d4a15ab7371.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "Bladder",
+      "retrySha256": "d69a17f2fcec5302f08a1f3aca027f554dc21c35479e52e61209d195c4421b33",
+      "retryPublished": false
+    },
+    {
+      "token": "en:vocab:v-supervise/clozeDistractors/1/0",
+      "asrStatus": "review",
+      "text": "disburse",
+      "spoken": "disburse",
+      "recognized": "Disperse.",
+      "src": "./audio/generated/en/af_bella/23d69cf1ce3249d9f069d72f6fa1eb17.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "disperse",
+      "retrySha256": "81fa71cec83bba82a8b762722acd7b9c092706f34c95e095fec359316f1a43fc",
+      "retryPublished": false
+    },
+    {
+      "token": "en:vocab:v-undergo/clozeDistractors/0/0",
+      "asrStatus": "review",
+      "text": "carpool",
+      "spoken": "carpool",
+      "recognized": "Carpools.",
+      "src": "./audio/generated/en/am_puck/8b06272fc47dda081e5e850400b4fee3.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "Carpools",
+      "retrySha256": "66ff6697d46c160fcf0283601142e2803f79ac9996dcc68e424627b82b5f39f6",
+      "retryPublished": false
+    },
+    {
+      "token": "en:vocab:v-undergo/clozeDistractors/1/0",
+      "asrStatus": "review",
+      "text": "assist",
+      "spoken": "assist",
+      "recognized": "resist",
+      "src": "./audio/generated/en/am_puck/ac67f22263102059d186336d05a221b1.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "resist",
+      "retrySha256": "fd336ce94d4b7aba2934942fab88efafa5ffa283187bc9391cb5f4d2d21cab7b",
+      "retryPublished": false
+    },
+    {
+      "token": "en:vocab:v-utilize/clozeDistractors/2/0",
+      "asrStatus": "review",
+      "text": "omit",
+      "spoken": "omit",
+      "recognized": "Match.",
+      "src": "./audio/generated/en/am_puck/c9cc9ba70ffe6c129600da5f5b7caf4c.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "I'm it.",
+      "retrySha256": "fe40ca0a8ff5c8f634bbee922a949b31d515369143e30c8a4a5ddd89ea24f279",
       "retryPublished": false
     },
     {
@@ -6847,25 +8272,6 @@
       "asrAttemptCount": 2,
       "retryRecognized": "センスボルは判断が賢明なことここで、センスディブは小さな変化を検知できることです。",
       "retrySha256": "44265b8be51abd232354b6b186adc469b0261d4956176ce218c4e1d58283f3be",
-      "retryPublished": false
-    },
-    {
-      "token": "ja:vocab:cg-effective-efficient/difference/0",
-      "asrStatus": "review",
-      "text": "ここで effective は正式に有効となること、efficient は時間や労力の無駄が少ないことです。",
-      "spoken": "ここで effective は正式に有効となること、efficient は時間や労力の無駄が少ないことです。",
-      "recognized": "ここでエフェクティブは、正式に有効となることを、エフィシェントは時間や労力の無駄が少ないことです。",
-      "src": "./audio/generated/ja/jf_alpha/7472a8c10ec715fda76cd46328ace1e3.m4a",
-      "triage": {
-        "category": "meaning-tense-or-omission",
-        "priority": "normal",
-        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
-      },
-      "retried": true,
-      "synthesisAttemptCount": 2,
-      "asrAttemptCount": 2,
-      "retryRecognized": "ここでエフェクティブは、正式に有効となること、オフィシェントは時間や労力の無駄が少ないことです。",
-      "retrySha256": "f3d841559fe89581ad40e8e47c1c1ae13a727b1f122ad493e19670911a879ad6",
       "retryPublished": false
     },
     {
@@ -7327,10 +8733,10 @@
     {
       "token": "ja:vocab:cg-stairs-stares/difference/0",
       "asrStatus": "review",
-      "text": "stairs は階段で、stares はじっと見つめる視線という名詞の複数形です。",
-      "spoken": "stairs は階段で、stares はじっと見つめる視線という名詞の複数形です。",
-      "recognized": "ステイルズは階段で、ステイルズはじっと見つめる視線という名詞の複数形です。",
-      "src": "./audio/generated/ja/jf_alpha/360392bba10e4c529578c37bf9a2e7a0.m4a",
+      "text": "stairs は階段（名詞）、stares は stare at の形でよく使う「じっと見る」の三人称単数形で、発音は同じです。",
+      "spoken": "stairs は階段、名詞、、stares は stare at の形でよく使うじっと見るの三人称単数形で、発音は同じです。",
+      "recognized": "ステーズは階段名詞ステーズはステーはの形で、よく使うジットミルの三人称単数形で発音は同じです。",
+      "src": "./audio/generated/ja/jf_alpha/908f9397147dcb47a0e57fd1d63b74a1.m4a",
       "triage": {
         "category": "meaning-tense-or-omission",
         "priority": "normal",
@@ -7339,8 +8745,8 @@
       "retried": true,
       "synthesisAttemptCount": 2,
       "asrAttemptCount": 2,
-      "retryRecognized": "ステイルズは階段でステイルズはじっと見つめる視線という名詞の複数形です",
-      "retrySha256": "9bcc5c3aa61c49e30cda37267d3fa53ff4c3de25f87589f77c3f112de5c8ef64",
+      "retryRecognized": "ステーウズは階段名詞ステーウズはステーアットの形で、よく使うじっと見るの3人賞単数系で発音は同じです。",
+      "retrySha256": "61a1a8bcea90fd8e20a7572ff5ae7e57344ec76840fc080db60ac1cd7a2c49f7",
       "retryPublished": false
     },
     {
@@ -7591,11 +8997,30 @@
       "retryPublished": false
     },
     {
+      "token": "en:vocab:cg-installation-installment/difference/0",
+      "asrStatus": "review",
+      "text": "An installation is the work of putting equipment in place; an installment is one payment in a series.",
+      "spoken": "An installation is the work of putting equipment in place; an installment is one payment in a series.",
+      "recognized": "In a gallery an installation can be a work of art, an installment is one payment in a series.",
+      "src": "./audio/generated/en/am_puck/36ecc7d4a7faec52444f40f31c420011.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "In a gallery, an installation can be a work of art. An installment is one payment in a series.",
+      "retrySha256": "00fef11de3c6185794be4cf37ef6f60db7b79bad67e6d7c587e740e007381f3e",
+      "retryPublished": false
+    },
+    {
       "token": "ja:vocab:cg-installation-installment/difference/0",
       "asrStatus": "review",
-      "text": "美術館で installation は空間を使った作品を指すことがあり、installment は分割払いの一回分です。",
-      "spoken": "美術館で installation は空間を使った作品を指すことがあり、installment は分割払いのいっかい分です。",
-      "recognized": "美術館でインストレーションは、空間を使った作品を指すことがあり、インストーメントは分割払いの一回分です。",
+      "text": "installation は設備の設置や取り付け工事、installment は分割払いの一回分です。",
+      "spoken": "installation は設備の設置や取り付け工事、installment は分割払いのいっかい分です。",
+      "recognized": "美術館でインストレーションは、空間を使った作品を指すことがあり、インストーメントは分割払いの1回分です。",
       "src": "./audio/generated/ja/jf_alpha/a09d811695deb6b52cc952ab161fb4f8.m4a",
       "triage": {
         "category": "meaning-tense-or-omission",
@@ -7605,8 +9030,8 @@
       "retried": true,
       "synthesisAttemptCount": 2,
       "asrAttemptCount": 2,
-      "retryRecognized": "美術館でインストレーションは、空間を使った作品を指すことがあり、インストーメントは分割払いの一回分です。",
-      "retrySha256": "38f6bb36d29e3f016c12e39da673c548efa40c96f42a05198ecb2b82d43db671",
+      "retryRecognized": "美術館でインストレーションは空間を使った作品を刺すことがあり、インストーメントは分割払いの一回分です。",
+      "retrySha256": "8ce06c3c49314bd6c2ab2d632f148a8efa8ff9f5e4ea5f9b20cc42335d159fc6",
       "retryPublished": false
     },
     {
@@ -7631,9 +9056,9 @@
     {
       "token": "ja:vocab:lex-conf-stares/example/0",
       "asrStatus": "review",
-      "text": "珍しい展示物に、見本市の来場者が好奇心に満ちた視線を向けました。",
-      "spoken": "珍しい展示物に、見本市の来場者が好奇心に満ちた視線を向けました。",
-      "recognized": "珍しい展示物に、日本一の来場者が好奇心に満ちた視線を向けました。",
+      "text": "荷積み場のドアが開くたびに、警備員は監視モニターをじっと見ます。",
+      "spoken": "荷積み場のドアが開くたびに、警備員は監視モニターをじっと見ます。",
+      "recognized": "珍しい展示物に日本一の来場者が好奇心に満ちた視線を向けました。",
       "src": "./audio/generated/ja/jf_alpha/46ccd9e0eb1331c6fcf36aabadc07ace.m4a",
       "triage": {
         "category": "meaning-tense-or-omission",
@@ -7644,7 +9069,7 @@
       "synthesisAttemptCount": 2,
       "asrAttemptCount": 2,
       "retryRecognized": "珍しい展示物に、日本一の来場者が好奇心に満ちた視線を向けました。",
-      "retrySha256": "697837dc002c127ea0c34ab687cc7c5858f8ac4cb09d6a0952a2ff1f6f7769c9",
+      "retrySha256": "1c0a35002ce88a71fa089af271ba9f69f35909058419ec538b08f56ce7c154b1",
       "retryPublished": false
     },
     {
@@ -7669,9 +9094,9 @@
     {
       "token": "ja:vocab:cf-effective/sentence/0",
       "asrStatus": "review",
-      "text": "改定規則は月曜日に発効し、それまでは現行規則だけを適用できます。",
-      "spoken": "改定規則は月曜日に発効し、それまでは現行規則だけを適用できます。",
-      "recognized": "改定規則は、月曜日に発行しそれまでは現行規則だけを適用できます。",
+      "text": "新しい研修制度は効果的だと分かり、一か月で苦情が半分に減りました。",
+      "spoken": "新しい研修制度は効果的だと分かり、一か月で苦情が半分に減りました。",
+      "recognized": "改定規則は月曜日に発行しそれまでは現行規則だけを適用できます。",
       "src": "./audio/generated/ja/jf_alpha/a58d48aea86288985667a0db07b44d38.m4a",
       "triage": {
         "category": "meaning-tense-or-omission",
@@ -7681,8 +9106,8 @@
       "retried": true,
       "synthesisAttemptCount": 2,
       "asrAttemptCount": 2,
-      "retryRecognized": "改定規則は、月曜日に発行しそれまでは現行規則だけを適用できます。",
-      "retrySha256": "37b8080c4db811d779649d202aa230a15bd5b1f9442aef28a3ecabcbdb658fd3",
+      "retryRecognized": "海底規則は月曜日に発行しそれまでは現行規則だけを適用できます",
+      "retrySha256": "4e4c83032b0109ecb43119f70451111741a1f389a9a57f275aaec5bf440c6212",
       "retryPublished": false
     },
     {
@@ -7892,6 +9317,25 @@
       "asrAttemptCount": 2,
       "retryRecognized": "クロークの係員は公園の間ずっと勤務に入りお客様の口頭を預かっていました。",
       "retrySha256": "81892dbc06adfb81562ad8c6d89cd9c49ced8f435acd67cd4baa4c4bc456d236",
+      "retryPublished": false
+    },
+    {
+      "token": "en:vocab:cf-installation/sentence/0",
+      "asrStatus": "review",
+      "text": "The installation of the new security cameras will finish before the office opens on Monday.",
+      "spoken": "The installation of the new security cameras will finish before the office opens on Monday.",
+      "recognized": "Visitors can walk through the artist's glass installation, which fills an entire gallery.",
+      "src": "./audio/generated/en/af_bella/ab0650bbd62f9cec335b4b31ad5addfe.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "Visitors can walk through the artist's glass installation, which fills an entire gallery.",
+      "retrySha256": "9b76f53b6c22cf2351e61130d90251441754e01d390a2f28cd90116f8c1ef4a6",
       "retryPublished": false
     },
     {
@@ -10707,6 +12151,443 @@
       "retryPublished": false
     },
     {
+      "token": "ja:vocab:v-accommodate/humor/0",
+      "asrStatus": "review",
+      "text": "うちの小さな休憩室は六人か誕生日ケーキ一つなら収容できますが、両方は無理です。",
+      "spoken": "うちの小さな休憩室は六人か誕生日ケーキ一つなら収容できますが、両方は無理です。",
+      "recognized": "うちの小さな休憩室は、6人か誕生日ケーキ1つなら収容できますが、両方は無理です。",
+      "src": "./audio/generated/ja/jf_alpha/30aa4217523ba3b7ca91692660c7114b.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "うちの小さな休憩室は、6人か誕生日ケーキ1つなら収容できますが、両方は無理です。",
+      "retrySha256": "37a87e1d4893cd235f013328dfa770fe591ba2c3fc0dccb2ddc3d6311796602c",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-alter/humor/0",
+      "asrStatus": "review",
+      "text": "社長がずっとアヒルに見えると言うので、ロゴを三回変更しました。",
+      "spoken": "社長がずっとアヒルに見えると言うので、ロゴを三回変更しました。",
+      "recognized": "社長がずっとアヒルに見えるというのでロゴを3回変更しました。",
+      "src": "./audio/generated/ja/jf_alpha/d22adf85bcf54d47972cb9f677e6c758.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "社長がずっとアヒルに見えるというのでロゴを3回変更しました",
+      "retrySha256": "8095579e98094ae391d797c5799a79a335e959f1b1eb2e949f8223bdea1ad8d7",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-apply/humor/0",
+      "asrStatus": "review",
+      "text": "毎年角の席に応募しますが、毎年観葉植物に取られます。",
+      "spoken": "毎年角の席に応募しますが、毎年観葉植物に取られます。",
+      "recognized": "毎年各の席に応募しますが、毎年観葉植物に取られます。",
+      "src": "./audio/generated/ja/jf_alpha/4269a82189630fc83432b8483698450a.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "毎年各の石に応募しますが、毎年関用植物に取られます",
+      "retrySha256": "c6f3bf4b4849294d3c33a982708a4f538ac0d209d13c129b77cb0cd992f23adb",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-approach/humor/0",
+      "asrStatus": "review",
+      "text": "会議の新しいやり方は立ったまま行うことで、おかげで四時間に短縮されました。",
+      "spoken": "会議の新しいやり方は立ったまま行うことで、おかげで四時間に短縮されました。",
+      "recognized": "会議の新しいやり方は、たったまま行うことでおかげで4時間に短縮されました。",
+      "src": "./audio/generated/ja/jf_alpha/650464750469afcca32b7a69d8c81f9e.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "会議の新しいやり方はたったまま行うことでおかげで4時間に短縮されました",
+      "retrySha256": "46ca7931bd6c45362da3a4c38c92f2628831afbbbd307ee17d18d81c4e37eb9e",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-assign/humor/0",
+      "asrStatus": "review",
+      "text": "紙詰まりのプリンターは、昨日正常だと言った人に割り当ててください。",
+      "spoken": "紙詰まりのプリンターは、昨日正常だと言った人に割り当ててください。",
+      "recognized": "紙詰まりのプリンターは機能性上だと言った人に割り当ててください。",
+      "src": "./audio/generated/ja/jf_alpha/9d6048ef80d14ae794dd3b5735ff1ffb.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "紙詰まりのプリンターは機能性上だといった人に割り当ててください",
+      "retrySha256": "cf8d73f524914f505e72c6fcf6148ea68f056469e466b987b68a433a355a2e7f",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-assume/humor/0",
+      "asrStatus": "review",
+      "text": "誰も場所を教えてくれないので、その会議は任意参加だと想定しています。",
+      "spoken": "誰も場所を教えてくれないので、その会議は任意参加だと想定しています。",
+      "recognized": "誰も場所を教えてくれないのでその会議は2,2,3かだと想定しています",
+      "src": "./audio/generated/ja/jf_alpha/fb05378f578d071faa3d78b13ed60113.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "誰も場所を教えてくれないので、その会議は2・2・3日だと想定しています。",
+      "retrySha256": "a652f69e47ee7450eaa1115e4fe1fafb0b33e509e297ef3fc3f890d143cedc3f",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-attract/humor/0",
+      "asrStatus": "review",
+      "text": "無料のピザは全社員を引きつけます。辞めたと思っていた三人も含めて。",
+      "spoken": "無料のピザは全社員を引きつけます。辞めたと思っていた三人も含めて。",
+      "recognized": "無料のピザは全社員を引きつけますやめたと思っていた3人も含めて",
+      "src": "./audio/generated/ja/jf_alpha/856d0d737344b1a26e318b5cd644eac3.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "無料のピザは前社員を引きつけますやめたと思っていた3人も含めて",
+      "retrySha256": "cc55063d42da054f682a83630fb8e47b32b24d19a4cdb4189d5d98edce11036c",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-cater/humor/0",
+      "asrStatus": "review",
+      "text": "経理部がパーティーの料理を自分たちで用意するので、一人クラッカー一枚と思ってください。",
+      "spoken": "経理部がパーティーの料理を自分たちで用意するので、一人クラッカー一枚と思ってください。",
+      "recognized": "ケイリブがパーティーの料理を自分たちで用意するので、一人クラッカーインマイと思ってください。",
+      "src": "./audio/generated/ja/jf_alpha/ac1b95599d5503d0df6507b008ca2f44.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "経理部がパーティーの料理を自分たちで用意するので一人クラッカーインマイトを持ってください",
+      "retrySha256": "ef69e0b7a6dbf5a6dd8d6616f518e62c9263df9585f7703d8e5898dd33eb50ac",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-consecutive/humor/0",
+      "asrStatus": "review",
+      "text": "プリンターが三日連続で動いていて、IT部は今とても不安です。",
+      "spoken": "プリンターが三日連続で動いていて、アイ ティー 部は今とても不安です。",
+      "recognized": "プリンターが3日連続で動いていて、IT部は今とても不安です。",
+      "src": "./audio/generated/ja/jf_alpha/9022d694fed3cd3c873d0b1574861bbe.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "プリンターが3日連続で動いていて、IT部は今とても不安です",
+      "retrySha256": "f33aca079595437fe71e9c5dfdbb91b7344f0a2c98b6b80ea9096d90add87fdb",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-convince/humor/0",
+      "asrStatus": "review",
+      "text": "月曜は冗談に向かないと上司を納得させるのに、グラフが六枚必要でした。",
+      "spoken": "月曜は冗談に向かないと上司を納得させるのに、グラフが六枚必要でした。",
+      "recognized": "月曜は上段に向かないと上司を納得させるのにグラフが6枚必要でした。",
+      "src": "./audio/generated/ja/jf_alpha/8400d81b7869b529f63cb4e7df1e08b6.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "月用は冗談に向かないと上紙を納得させるのにグラフが6枚必要でした",
+      "retrySha256": "442209809a684c294c9749209afc9b88ff52e2736def9616f3c5d093671549c1",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-coordinate/humor/0",
+      "asrStatus": "review",
+      "text": "十二人分の昼食を取りまとめていますが、実際のプロジェクトより大変です。",
+      "spoken": "十二人分の昼食を取りまとめていますが、実際のプロジェクトより大変です。",
+      "recognized": "12人分の昼食を取りまとめていますが、実際のプロジェクトより大変です。",
+      "src": "./audio/generated/ja/jf_alpha/7feaba6eb11f1a3441125d27daa94835.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "12人分の中職を取りまとめていますが、実際のプロジェクトより大変です。",
+      "retrySha256": "d2a683093b4b3c161b3a5c2ec6a9457fbcb3394f12cd5f83fe9ddd6f45d92e3a",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-correspond/humor/0",
+      "asrStatus": "review",
+      "text": "朝九時前の私の顔は、社員証の写真と一致しません。",
+      "spoken": "朝九時前の私の顔は、社員証の写真と一致しません。",
+      "recognized": "浅久寺前の私の顔は社員証の写真と一致しません。",
+      "src": "./audio/generated/ja/jf_alpha/fe4272e6fceec259753f57cca192224f.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "あさくじまえのわたくしの顔はしゃいんしょうの写真と一致しません",
+      "retrySha256": "0bd38d45c201d9e2a80a19f1f746f92443220547821dd2ebcbfb81a009f62201",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-enroll/humor/0",
+      "asrStatus": "review",
+      "text": "毎年一月にフィットネス講座に登録し、毎回一度も行きません。",
+      "spoken": "毎年一月にフィットネス講座に登録し、毎回一度も行きません。",
+      "recognized": "毎年1月にフィットネス講座に登録し、毎回一度も行きません。",
+      "src": "./audio/generated/ja/jf_alpha/592f4fed5a5df8b86eb6e59d37b0bb14.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "毎年1月にフィットネス講座に登録し、毎回一度も行きません",
+      "retrySha256": "f396b78dd404a46d881e69be437d19e96868024dc7429948a3fd5351abd5478c",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-generate/humor/0",
+      "asrStatus": "review",
+      "text": "週例会議はアイデアはたくさん生みますが、決定は一つも生みません。",
+      "spoken": "週例会議はアイデアはたくさん生みますが、決定は一つも生みません。",
+      "recognized": "修例会議はアイデアはたくさん生みますが決定は一つも生みません。",
+      "src": "./audio/generated/ja/jf_alpha/2692fcebb15b3bd55ac2ec6bd41bc942.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "就例会議はアイデアはたくさん生みますが決定は一つも生みません",
+      "retrySha256": "b8ba90265c2f71d2cddaf94f7f45aa79071fd722f844e36a1ee3ab4b5c1e985c",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-opportunity/humor/0",
+      "asrStatus": "review",
+      "text": "紙詰まりのたびに、見たことのない同僚と出会う機会が生まれます。",
+      "spoken": "紙詰まりのたびに、見たことのない同僚と出会う機会が生まれます。",
+      "recognized": "神詰まりの旅に見たことのない同僚と出会う機会が生まれます",
+      "src": "./audio/generated/ja/jf_alpha/ede1e376212ce165f450535a54865ea2.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "神隅の旅に見たことのない同僚と出会う機会が生まれます",
+      "retrySha256": "8987e415e889ecf7dd1dcc998176179c293dee254f145ccc84ea3ffaa61b3471",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-persuade/humor/0",
+      "asrStatus": "review",
+      "text": "チームの説得には会議一回、プリンターの説得には三回かかりました。",
+      "spoken": "チームの説得には会議いっかい、プリンターの説得には三回かかりました。",
+      "recognized": "チームの説得には、会議1回プリンターの説得には3回かかりました。",
+      "src": "./audio/generated/ja/jf_alpha/6b4799c4ea6e315f6f27df5c3f77e169.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "チームの説得には会議1回プリンターの説得には3回かかりました",
+      "retrySha256": "2ce41d382fdc34bac777ac50e9d92c1daf8f2b29e62a1136ac14a0660dd7b415",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-prevent/humor/0",
+      "asrStatus": "review",
+      "text": "ドアの張り紙では魚の電子レンジ加熱は防げませんが、努力はしました。",
+      "spoken": "ドアの張り紙では魚の電子レンジ加熱は防げませんが、努力はしました。",
+      "recognized": "銅の張り紙では、魚の電子レンジ加熱は防げませんが努力はしました。",
+      "src": "./audio/generated/ja/jf_alpha/82465623b80cc31dbba920e0c8e2073a.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "銅の張り紙では、魚の電子レンジ加熱は防げませんが努力はしました。",
+      "retrySha256": "ef682599d62d5c4ecfb93fcb4a62daf7e61b236b6c4b443848e1a3195456d027",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-receive/humor/0",
+      "asrStatus": "review",
+      "text": "一日に約二百通のメールを受け取りますが、読むのはケーキの件だけです。",
+      "spoken": "一日に約二百通のメールを受け取りますが、読むのはケーキの件だけです。",
+      "recognized": "1日に約200通りのメールを受け取りますが、読むのは景気の件だけです。",
+      "src": "./audio/generated/ja/jf_alpha/3b6230c5e7d9c3bf7820dbf4bd976c17.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "スイタチに約200通りのメールを受け取りますが、読むのはケーキの件だけです。",
+      "retrySha256": "39591ac927572077807d03acf53f1b5fc446f0e446bcb4c1509622b8b9283f44",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-remind/humor/0",
+      "asrStatus": "review",
+      "text": "リマインダーを設定するのをやめるよう念押ししてください。今は全部無視しているので。",
+      "spoken": "リマインダーを設定するのをやめるよう念押ししてください。今は全部無視しているので。",
+      "recognized": "リマインダーを設定するのをやめるよう寝押ししてください今は全部無視しているので",
+      "src": "./audio/generated/ja/jf_alpha/42dda3ed513459ee648034136e624868.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "リマインダーを設定するのをやめるよう寝押してください今は全部無視しているので",
+      "retrySha256": "66cac82cff412b2f83188811acc5402f51284e9d5b14eb4005c8cfff1254e244",
+      "retryPublished": false
+    },
+    {
+      "token": "en:vocab:v-replace/humor/0",
+      "asrStatus": "review",
+      "text": "We tried to replace the old printer, but it heard us and started working perfectly.",
+      "spoken": "We tried to replace the old printer, but it heard us and started working perfectly.",
+      "recognized": "We tried to replace the old printer, but it hurt us and started working perfectly.",
+      "src": "./audio/generated/en/af_bella/78ca0620e4952f052f1ec597d491ae69.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "We tried to replace the old printer, but it hurt us and started working perfectly.",
+      "retrySha256": "8607c7588a6f328c7b9531a9af07263506754b7ba8395558413587117f9a489d",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-satisfy/humor/0",
+      "asrStatus": "review",
+      "text": "全部署を満足させるピザはありませんが、データ集めのため注文を続けています。",
+      "spoken": "全部署を満足させるピザはありませんが、データ集めのため注文を続けています。",
+      "recognized": "全部賞を満足させるピザはありませんがデータ集めのため注文を続けています。",
+      "src": "./audio/generated/ja/jf_alpha/33c5173a243fbcadb282fd4176a77f30.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "全部賞を満足させるピザはありませんがデータ集めのため注文を続けています",
+      "retrySha256": "8a77d47c39b1600fab9dd868070902c93ba107469d5b75f53bd3fc4649a080ff",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-supervise/humor/0",
+      "asrStatus": "review",
+      "text": "三人と、とても自立したコーヒーマシン一台を監督しています。",
+      "spoken": "三人と、とても自立したコーヒーマシン一台を監督しています。",
+      "recognized": "3人ととても自立したコーヒーマシン1台を監督しています。",
+      "src": "./audio/generated/ja/jf_alpha/2961fb9ce99401bb8cf6d1d4ab4a050d.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "3人ととても自立したコーヒーマシン1台を監督しています",
+      "retrySha256": "74bbe8a76c6137ec5f8d6b4448368e36281032e3033ce90fed5dc4b7d70794c1",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-effective-results/humor/0",
+      "asrStatus": "review",
+      "text": "会議を終わらせる最も効果的な方法は、昼食が届いたと言うことです。",
+      "spoken": "会議を終わらせる最も効果的な方法は、昼食が届いたと言うことです。",
+      "recognized": "会議を終わらせる最も効果的な方法は昼食が届いたということです",
+      "src": "./audio/generated/ja/jf_alpha/3b953e3040ed37c7a8ada0cc5eb2c612.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "会議を終わらせる最も効果的な方法は注釈が届いたということです",
+      "retrySha256": "01e608cc1c25d0e91add9749d0b956bfd9283af57890479449eb40c5eafc88bf",
+      "retryPublished": false
+    },
+    {
       "token": "ja:vocab:morph-pre-re/forms/0",
       "asrStatus": "review",
       "text": "再び；元に戻して",
@@ -11581,6 +13462,25 @@
       "retryPublished": false
     },
     {
+      "token": "ja:vocab:v-legible/parts-note",
+      "asrStatus": "review",
+      "text": "leg は「脚」ではなく、ラテン語 legere（読む）から来ています。legible は「読み取れる」という意味です。",
+      "spoken": "leg は脚ではなく、ラテン語 legere、読む、から来ています。legible は読み取れるという意味です。",
+      "recognized": "レイグはアシではなくラテン語レイジュ読むから来ています。 レイジュボは読み取れるという意味です。",
+      "src": "./audio/generated/ja/jf_alpha/e21d16ba70de044d9d07638056a4b028.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "レイグは足ではなくラテンゴレイジュを読むからきています。 レイジュ語は読み取れるという意味です。",
+      "retrySha256": "bd52946e9d2f82a61f94783ad524dff1d849dcdf30a70e470d2ad9f119f59f2a",
+      "retryPublished": false
+    },
+    {
       "token": "ja:vocab:v-quarterly/parts-trap",
       "asrStatus": "review",
       "text": "このカードの quarterly は形容詞です。-ly で終わる語がすべて副詞とは限りません。",
@@ -11673,6 +13573,25 @@
       "asrAttemptCount": 2,
       "retryRecognized": "ポーションを運ぶのPORTと設備時に分け、 魔戦分け前部分を表す別のラテン語に由来します。",
       "retrySha256": "57fc7b4b415b3ef6e2d8ed95e667aeedadda27c22890103d641beee9b3f63cb4",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-department/parts-note",
+      "asrStatus": "review",
+      "text": "ここの depart は「出発する」ではなく、古い意味の「分ける」です。department は全体から分けられた部門です。",
+      "spoken": "ここの depart は出発するではなく、古い意味の分けるです。department は全体から分けられた部門です。",
+      "recognized": "ここのDepartmentは出発するではなく古い意味の分けるです。Departmentは全体から分けられた部門です。",
+      "src": "./audio/generated/ja/jf_alpha/eb26277ffde4636f0a03a441a0889790.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "ここのデパートは、出発するではなく古い意味の分けるです。 デパートメントは全体から分けられた部門です。",
+      "retrySha256": "e08b9333afbb88b447f23cce891124936df1dfac820d516fe469e59f31341efe",
       "retryPublished": false
     },
     {
@@ -12234,6 +14153,53 @@
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-loose/example/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-lose/example/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-awareness/meaning",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-accommodate/example/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-advance/meaning",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-advance/example/0",
+    "WARN: remaining review after 2 actual ASR attempts en:vocab:v-assign/collocation/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-cater/example/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-conduct/meaning",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-consecutive/collocation/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-convenient/paraphrase/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-dedicated/example/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-demonstrate/example/0",
+    "WARN: remaining review after 2 actual ASR attempts en:vocab:v-depart/example/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-dependable/example/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-despite/example/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-dispose/meaning",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-dispose/paraphrase/0",
+    "WARN: remaining review after 2 actual ASR attempts en:vocab:v-due/meaning",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-due/meaning",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-due/example/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-eager/meaning",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-eager/collocation/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-encourage/paraphrase/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-entire/example/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-eventually/example/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-extensive/example/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-fulfill/meaning",
+    "WARN: remaining review after 2 actual ASR attempts en:vocab:v-identify/paraphrase/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-investigate/example/0",
+    "WARN: remaining review after 2 actual ASR attempts en:vocab:v-involve/meaning",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-involve/collocation/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-opportunity/paraphrase/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-organize/example/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-participate/paraphrase/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-potential/example/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-prefer/example/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-prevent/meaning",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-previous/example/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-primary/meaning",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-prohibit/collocation/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-prohibit/paraphrase/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-recognize/example/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-remind/example/0",
+    "WARN: remaining review after 2 actual ASR attempts en:vocab:v-represent/paraphrase/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-satisfy/meaning",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-surpass/example/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-terminate/example/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-installation-setup/example/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-effective-results/example/0",
     "WARN: remaining review after 2 actual ASR attempts en:vocab:v-access/confusables/0/0",
     "WARN: remaining review after 2 actual ASR attempts en:vocab:v-access/confusables/1/0",
     "WARN: remaining review after 2 actual ASR attempts en:vocab:v-access-use/confusables/0/0",
@@ -12248,6 +14214,34 @@
     "WARN: remaining review after 2 actual ASR attempts en:vocab:v-lie-deceive/confusables/0/0",
     "WARN: remaining review after 2 actual ASR attempts en:vocab:v-rise/clozeDistractors/2/0",
     "WARN: remaining review after 2 actual ASR attempts en:vocab:v-perspective/confusables/0/0",
+    "WARN: remaining review after 2 actual ASR attempts en:vocab:v-achieve/clozeDistractors/2/0",
+    "WARN: remaining review after 2 actual ASR attempts en:vocab:v-adjust/clozeDistractors/0/0",
+    "WARN: remaining review after 2 actual ASR attempts en:vocab:v-assign/clozeDistractors/0/0",
+    "WARN: remaining review after 2 actual ASR attempts en:vocab:v-assume/clozeDistractors/2/0",
+    "WARN: remaining review after 2 actual ASR attempts en:vocab:v-consecutive/clozeDistractors/2/0",
+    "WARN: remaining review after 2 actual ASR attempts en:vocab:v-convenient/clozeDistractors/2/0",
+    "WARN: remaining review after 2 actual ASR attempts en:vocab:v-convince/clozeDistractors/2/0",
+    "WARN: remaining review after 2 actual ASR attempts en:vocab:v-correspond/clozeDistractors/2/0",
+    "WARN: remaining review after 2 actual ASR attempts en:vocab:v-dependable/clozeDistractors/2/0",
+    "WARN: remaining review after 2 actual ASR attempts en:vocab:v-entire/clozeDistractors/2/0",
+    "WARN: remaining review after 2 actual ASR attempts en:vocab:v-establish/clozeDistractors/1/0",
+    "WARN: remaining review after 2 actual ASR attempts en:vocab:v-generate/clozeDistractors/1/0",
+    "WARN: remaining review after 2 actual ASR attempts en:vocab:v-highlight/clozeDistractors/0/0",
+    "WARN: remaining review after 2 actual ASR attempts en:vocab:v-intend/clozeDistractors/2/0",
+    "WARN: remaining review after 2 actual ASR attempts en:vocab:v-investigate/clozeDistractors/1/0",
+    "WARN: remaining review after 2 actual ASR attempts en:vocab:v-modify/clozeDistractors/1/0",
+    "WARN: remaining review after 2 actual ASR attempts en:vocab:v-opportunity/clozeDistractors/2/0",
+    "WARN: remaining review after 2 actual ASR attempts en:vocab:v-overlook/clozeDistractors/2/0",
+    "WARN: remaining review after 2 actual ASR attempts en:vocab:v-recognize/clozeDistractors/1/0",
+    "WARN: remaining review after 2 actual ASR attempts en:vocab:v-release/clozeDistractors/1/0",
+    "WARN: remaining review after 2 actual ASR attempts en:vocab:v-represent/clozeDistractors/1/0",
+    "WARN: remaining review after 2 actual ASR attempts en:vocab:v-restore/clozeDistractors/2/0",
+    "WARN: remaining review after 2 actual ASR attempts en:vocab:v-satisfy/clozeDistractors/0/0",
+    "WARN: remaining review after 2 actual ASR attempts en:vocab:v-stable/clozeDistractors/2/0",
+    "WARN: remaining review after 2 actual ASR attempts en:vocab:v-supervise/clozeDistractors/1/0",
+    "WARN: remaining review after 2 actual ASR attempts en:vocab:v-undergo/clozeDistractors/0/0",
+    "WARN: remaining review after 2 actual ASR attempts en:vocab:v-undergo/clozeDistractors/1/0",
+    "WARN: remaining review after 2 actual ASR attempts en:vocab:v-utilize/clozeDistractors/2/0",
     "WARN: remaining review after 2 actual ASR attempts en:reading:read-sound-check/documents/0/text/0",
     "WARN: remaining review after 2 actual ASR attempts en:reading:read-sound-bag/documents/2/text/6",
     "WARN: remaining review after 2 actual ASR attempts en:vocab:lex-4d87d824/meaning",
@@ -12267,7 +14261,6 @@
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:cg-economic-economical/difference/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:cg-considerable-considerate/difference/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:cg-sensible-sensitive/difference/0",
-    "WARN: remaining review after 2 actual ASR attempts ja:vocab:cg-effective-efficient/difference/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:cg-comparable-compatible/difference/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:cg-complaint-compliance/difference/0",
     "WARN: remaining review after 2 actual ASR attempts en:vocab:cg-complimentary-complementary/difference/0",
@@ -12306,6 +14299,7 @@
     "WARN: remaining review after 2 actual ASR attempts en:vocab:cg-consignor-consignee/difference/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:cg-consignor-consignee/difference/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:cg-attendee-attendant/difference/0",
+    "WARN: remaining review after 2 actual ASR attempts en:vocab:cg-installation-installment/difference/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:cg-installation-installment/difference/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:cg-shareholder-stakeholder/difference/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:lex-conf-stares/example/0",
@@ -12322,6 +14316,7 @@
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:cf-consignee/sentence/0",
     "WARN: remaining review after 2 actual ASR attempts en:vocab:cf-attendant/sentence/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:cf-attendant/sentence/0",
+    "WARN: remaining review after 2 actual ASR attempts en:vocab:cf-installation/sentence/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:cf-installment/sentence/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-available/humor/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-reservation/humor/0",
@@ -12470,6 +14465,29 @@
     "WARN: remaining review after 2 actual ASR attempts en:vocab:v-rise/humor/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-rise/humor/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-wireless/humor/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-accommodate/humor/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-alter/humor/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-apply/humor/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-approach/humor/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-assign/humor/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-assume/humor/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-attract/humor/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-cater/humor/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-consecutive/humor/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-convince/humor/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-coordinate/humor/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-correspond/humor/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-enroll/humor/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-generate/humor/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-opportunity/humor/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-persuade/humor/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-prevent/humor/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-receive/humor/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-remind/humor/0",
+    "WARN: remaining review after 2 actual ASR attempts en:vocab:v-replace/humor/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-satisfy/humor/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-supervise/humor/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-effective-results/humor/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:morph-pre-re/forms/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:morph-pre-sub/forms/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:morph-pre-inter/forms/0",
@@ -12516,23 +14534,25 @@
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:morph-suf-ity/note",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:morph-suf-al-noun/meaning",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:morph-suf-ous/meaning",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-legible/parts-note",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-quarterly/parts-trap",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-notify/parts-note",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-costly/parts-trap",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-reusable/parts-note",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-portion/parts-trap",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-department/parts-note",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-inflammable/parts-trap",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-copyright/parts-note",
     "WARN: remaining review after 2 actual ASR attempts en:labels:labels/am_puck/A",
     "WARN: remaining review after 2 actual ASR attempts en:labels:labels/am_puck/B",
     "WARN: remaining review after 2 actual ASR attempts en:labels:labels/af_bella/A"
   ],
-  "uniqueFiles": 16208,
-  "historicalFiles": 5163,
+  "uniqueFiles": 17598,
+  "historicalFiles": 5336,
   "orphanFiles": [],
   "unexpectedMetadataFiles": [],
   "pendingInputCorrections": [],
-  "audioBytes": 362133833,
+  "audioBytes": 384566278,
   "allowIncomplete": false,
   "strictQuality": false
 }

@@ -1,0 +1,169 @@
+{
+  "version": 1,
+  "id": "362291b4420eedc122bef9bb2ac64461dcc1f390616668841075f3739e1d2f7f",
+  "language": "en",
+  "generation": {
+    "model": "whisper-small",
+    "modelSha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+    "device": "cpu",
+    "computeType": "int8",
+    "packages": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1"
+    },
+    "beamSize": 1,
+    "conditionOnPreviousText": false,
+    "prompt": null,
+    "vadFilter": false,
+    "wordTimestamps": true,
+    "batchSeconds": 24,
+    "leadingPadSeconds": 0.4,
+    "gapSeconds": 0.6,
+    "boundaryToleranceSeconds": 0.12,
+    "assignment": "word-midpoint-in-actual-file-offset; strict-exact-v1"
+  },
+  "duration": 8.4294375,
+  "elapsedSeconds": 2.6,
+  "inputs": [
+    {
+      "offset": 0.4,
+      "end": 4.453375,
+      "sha256": "eb96d17578c548a8ee31ad64299cb0eba62b6d2a64ab647bdb15f26512f439be",
+      "src": "./audio/generated/en/am_puck/fa9a3bc6fed9d075644b1ef1dcf492cf.m4a"
+    },
+    {
+      "offset": 5.053375,
+      "end": 6.41875,
+      "sha256": "62aacc1931a95dd9c645bf511bf4e43044f796a5b99a2a02246bf8a179582666",
+      "src": "./audio/generated/en/am_puck/7030ac22093a3ed68613c9c1dc99a579.m4a"
+    },
+    {
+      "offset": 7.01875,
+      "end": 7.8294375,
+      "sha256": "5a8f5474b2b25aed5dcd15eb1f64d8b70afa99dfa1ef55d6aa64337f6d169aea",
+      "src": "./audio/generated/en/am_puck/b512ca3cc23939da30bd2531b7b669b7.m4a"
+    }
+  ],
+  "words": [
+    {
+      "word": " The",
+      "start": 0.0,
+      "end": 0.56,
+      "probability": 0.8358842730522156
+    },
+    {
+      "word": " solar",
+      "start": 0.56,
+      "end": 0.82,
+      "probability": 0.9947446584701538
+    },
+    {
+      "word": " panels",
+      "start": 0.82,
+      "end": 1.26,
+      "probability": 0.9980953335762024
+    },
+    {
+      "word": " on",
+      "start": 1.26,
+      "end": 1.44,
+      "probability": 0.9973902106285095
+    },
+    {
+      "word": " the",
+      "start": 1.44,
+      "end": 1.54,
+      "probability": 0.998984158039093
+    },
+    {
+      "word": " roof",
+      "start": 1.54,
+      "end": 1.74,
+      "probability": 0.9947945475578308
+    },
+    {
+      "word": " generate",
+      "start": 1.74,
+      "end": 2.2,
+      "probability": 0.9569315910339355
+    },
+    {
+      "word": " enough",
+      "start": 2.2,
+      "end": 2.62,
+      "probability": 0.9968030452728271
+    },
+    {
+      "word": " power",
+      "start": 2.62,
+      "end": 3.04,
+      "probability": 0.9967267513275146
+    },
+    {
+      "word": " for",
+      "start": 3.04,
+      "end": 3.24,
+      "probability": 0.9976781010627747
+    },
+    {
+      "word": " the",
+      "start": 3.24,
+      "end": 3.34,
+      "probability": 0.9987780451774597
+    },
+    {
+      "word": " whole",
+      "start": 3.34,
+      "end": 3.5,
+      "probability": 0.9902468919754028
+    },
+    {
+      "word": " building.",
+      "start": 3.5,
+      "end": 3.88,
+      "probability": 0.9978682994842529
+    },
+    {
+      "word": " Generate",
+      "start": 4.68,
+      "end": 5.52,
+      "probability": 0.9841942489147186
+    },
+    {
+      "word": " revenue.",
+      "start": 5.52,
+      "end": 5.9,
+      "probability": 0.6323421597480774
+    },
+    {
+      "word": " Produce.",
+      "start": 6.74,
+      "end": 7.58,
+      "probability": 0.9800710678100586
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.88,
+      "text": " The solar panels on the roof generate enough power for the whole building.",
+      "avgLogprob": -0.2726965408240046,
+      "noSpeechProb": 0.005415220279246569
+    },
+    {
+      "start": 4.68,
+      "end": 5.9,
+      "text": " Generate revenue.",
+      "avgLogprob": -0.2726965408240046,
+      "noSpeechProb": 0.005415220279246569
+    },
+    {
+      "start": 6.74,
+      "end": 7.58,
+      "text": " Produce.",
+      "avgLogprob": -0.2726965408240046,
+      "noSpeechProb": 0.005415220279246569
+    }
+  ]
+}

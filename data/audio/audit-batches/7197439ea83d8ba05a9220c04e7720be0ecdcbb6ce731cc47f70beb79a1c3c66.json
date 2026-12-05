@@ -1,0 +1,672 @@
+{
+  "version": 1,
+  "id": "7197439ea83d8ba05a9220c04e7720be0ecdcbb6ce731cc47f70beb79a1c3c66",
+  "language": "ja",
+  "generation": {
+    "model": "whisper-small",
+    "modelSha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+    "device": "cpu",
+    "computeType": "int8",
+    "packages": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1"
+    },
+    "beamSize": 1,
+    "conditionOnPreviousText": false,
+    "prompt": null,
+    "vadFilter": false,
+    "wordTimestamps": true,
+    "batchSeconds": 24,
+    "leadingPadSeconds": 0.4,
+    "gapSeconds": 0.6,
+    "boundaryToleranceSeconds": 0.12,
+    "assignment": "word-midpoint-in-actual-file-offset; strict-exact-v1"
+  },
+  "duration": 23.97350000000001,
+  "elapsedSeconds": 3.523,
+  "inputs": [
+    {
+      "offset": 0.4,
+      "end": 5.8186875,
+      "sha256": "523345ae8f7bf440c4ae6e198741bc41cc4f63e84f8f9e3ba978b80f012b16c9",
+      "src": "./audio/generated/ja/jf_alpha/47c8686de2684640b72ae48a1787a2ab.m4a"
+    },
+    {
+      "offset": 6.4186875,
+      "end": 8.0826875,
+      "sha256": "156655938713a5b9c65d9d1ee1489b8d8afecdef5f713fc66c362cd1ef7d96d1",
+      "src": "./audio/generated/ja/jf_alpha/e6023f9af8941366596efb134fa22397.m4a"
+    },
+    {
+      "offset": 8.6826875,
+      "end": 10.0906875,
+      "sha256": "d4d2486d39190dd7f7661a6de06595dfae6ca9a2ac98f3bf255ce01de526c235",
+      "src": "./audio/generated/ja/jf_alpha/380f2deb41bed00868fbae3ef599910d.m4a"
+    },
+    {
+      "offset": 10.6906875,
+      "end": 11.9280625,
+      "sha256": "22adb6c143f077352321e749f9adb692d9023934d7a624d38beae134ac942ae6",
+      "src": "./audio/generated/ja/jf_alpha/b1a73c19f4bf0a1d7d84d2c3c7d45de4.m4a"
+    },
+    {
+      "offset": 12.528062499999999,
+      "end": 16.79475,
+      "sha256": "0e42cc34c55a897bb431b3e9b6104c7df6f76fa8d4c4758215f214b5c40b8e7f",
+      "src": "./audio/generated/ja/jf_alpha/6fc7fe2c4bcf8ea760d43698574bd28f.m4a"
+    },
+    {
+      "offset": 17.394750000000002,
+      "end": 18.845437500000003,
+      "sha256": "e476ff5f624e7fba963710b58ec9d7e8c55aae73cab85096b432e822c17a353d",
+      "src": "./audio/generated/ja/jf_alpha/8e919c8306c73ddd3f2c6ff8a3cdccd2.m4a"
+    },
+    {
+      "offset": 19.445437500000004,
+      "end": 21.024125000000005,
+      "sha256": "f223d6f74bfeaa3a404024ae47c8ab64fb120e7a26c8ed281b995b20a23ea8fc",
+      "src": "./audio/generated/ja/jf_alpha/5c02233d556befc900fb811835876576.m4a"
+    },
+    {
+      "offset": 21.624125000000006,
+      "end": 23.373500000000007,
+      "sha256": "fa7500a7d5bbadf0bbc4dc02e031e56feeabe67c74680707ed88e1e4c799d9dd",
+      "src": "./audio/generated/ja/jf_alpha/c61feafe7f8c0f1f1c1f4c0be1c84f40.m4a"
+    }
+  ],
+  "words": [
+    {
+      "word": "会",
+      "start": 0.0,
+      "end": 0.62,
+      "probability": 0.8683568835258484
+    },
+    {
+      "word": "社",
+      "start": 0.62,
+      "end": 0.82,
+      "probability": 0.9977152347564697
+    },
+    {
+      "word": "は",
+      "start": 0.82,
+      "end": 0.98,
+      "probability": 0.9669454097747803
+    },
+    {
+      "word": "年",
+      "start": 0.98,
+      "end": 1.26,
+      "probability": 0.9205147624015808
+    },
+    {
+      "word": "末",
+      "start": 1.26,
+      "end": 1.56,
+      "probability": 0.9989711344242096
+    },
+    {
+      "word": "小",
+      "start": 1.56,
+      "end": 1.82,
+      "probability": 0.23508253693580627
+    },
+    {
+      "word": "線",
+      "start": 1.82,
+      "end": 2.04,
+      "probability": 0.22148291766643524
+    },
+    {
+      "word": "に",
+      "start": 2.04,
+      "end": 2.24,
+      "probability": 0.9883618950843811
+    },
+    {
+      "word": "間",
+      "start": 2.24,
+      "end": 2.44,
+      "probability": 0.8928528428077698
+    },
+    {
+      "word": "に",
+      "start": 2.44,
+      "end": 2.6,
+      "probability": 0.984142005443573
+    },
+    {
+      "word": "合",
+      "start": 2.6,
+      "end": 2.68,
+      "probability": 0.9179844260215759
+    },
+    {
+      "word": "う",
+      "start": 2.68,
+      "end": 2.82,
+      "probability": 0.9984391331672668
+    },
+    {
+      "word": "よう",
+      "start": 2.82,
+      "end": 2.98,
+      "probability": 0.9286728501319885
+    },
+    {
+      "word": "新",
+      "start": 2.98,
+      "end": 3.24,
+      "probability": 0.8124079704284668
+    },
+    {
+      "word": "しい",
+      "start": 3.24,
+      "end": 3.62,
+      "probability": 0.9932827949523926
+    },
+    {
+      "word": "タ",
+      "start": 3.62,
+      "end": 3.8,
+      "probability": 0.8069844245910645
+    },
+    {
+      "word": "ブ",
+      "start": 3.8,
+      "end": 3.9,
+      "probability": 0.9954515099525452
+    },
+    {
+      "word": "レ",
+      "start": 3.9,
+      "end": 4.02,
+      "probability": 0.9800998568534851
+    },
+    {
+      "word": "ット",
+      "start": 4.02,
+      "end": 4.2,
+      "probability": 0.9753699898719788
+    },
+    {
+      "word": "を",
+      "start": 4.2,
+      "end": 4.34,
+      "probability": 0.7727364897727966
+    },
+    {
+      "word": "発",
+      "start": 4.34,
+      "end": 4.52,
+      "probability": 0.9505633115768433
+    },
+    {
+      "word": "売",
+      "start": 4.52,
+      "end": 4.78,
+      "probability": 0.9957740008831024
+    },
+    {
+      "word": "する",
+      "start": 4.78,
+      "end": 5.02,
+      "probability": 0.7265124917030334
+    },
+    {
+      "word": "予",
+      "start": 5.02,
+      "end": 5.2,
+      "probability": 0.9967537522315979
+    },
+    {
+      "word": "定",
+      "start": 5.2,
+      "end": 5.36,
+      "probability": 0.9998314380645752
+    },
+    {
+      "word": "です",
+      "start": 5.36,
+      "end": 5.66,
+      "probability": 0.8479394912719727
+    },
+    {
+      "word": "製",
+      "start": 6.3599999999999985,
+      "end": 6.72,
+      "probability": 0.6062686443328857
+    },
+    {
+      "word": "品",
+      "start": 6.72,
+      "end": 6.98,
+      "probability": 0.9995405673980713
+    },
+    {
+      "word": "を",
+      "start": 6.98,
+      "end": 7.12,
+      "probability": 0.9614883661270142
+    },
+    {
+      "word": "発",
+      "start": 7.12,
+      "end": 7.3,
+      "probability": 0.9901050925254822
+    },
+    {
+      "word": "売",
+      "start": 7.3,
+      "end": 7.58,
+      "probability": 0.9996744692325592
+    },
+    {
+      "word": "する",
+      "start": 7.58,
+      "end": 7.86,
+      "probability": 0.9625996351242065
+    },
+    {
+      "word": "一",
+      "start": 8.559999999999999,
+      "end": 8.92,
+      "probability": 0.3494328558444977
+    },
+    {
+      "word": "般",
+      "start": 8.92,
+      "end": 9.14,
+      "probability": 0.9881412982940674
+    },
+    {
+      "word": "向",
+      "start": 9.14,
+      "end": 9.32,
+      "probability": 0.9555737972259521
+    },
+    {
+      "word": "け",
+      "start": 9.32,
+      "end": 9.5,
+      "probability": 0.9944472312927246
+    },
+    {
+      "word": "に",
+      "start": 9.5,
+      "end": 9.56,
+      "probability": 0.9444981217384338
+    },
+    {
+      "word": "出",
+      "start": 9.56,
+      "end": 9.72,
+      "probability": 0.9581217765808105
+    },
+    {
+      "word": "す",
+      "start": 9.72,
+      "end": 10.22,
+      "probability": 0.9981870055198669
+    },
+    {
+      "word": "思",
+      "start": 10.22,
+      "end": 10.94,
+      "probability": 0.6749349236488342
+    },
+    {
+      "word": "い",
+      "start": 10.94,
+      "end": 11.14,
+      "probability": 0.9983217120170593
+    },
+    {
+      "word": "出",
+      "start": 11.14,
+      "end": 11.22,
+      "probability": 0.8702172636985779
+    },
+    {
+      "word": "さ",
+      "start": 11.22,
+      "end": 11.4,
+      "probability": 0.9867441654205322
+    },
+    {
+      "word": "せ",
+      "start": 11.4,
+      "end": 11.52,
+      "probability": 0.9959914088249207
+    },
+    {
+      "word": "る",
+      "start": 11.52,
+      "end": 11.98,
+      "probability": 0.9931339025497437
+    },
+    {
+      "word": "オ",
+      "start": 12.36,
+      "end": 12.72,
+      "probability": 0.4374169409275055
+    },
+    {
+      "word": "フ",
+      "start": 12.72,
+      "end": 12.82,
+      "probability": 0.9722713232040405
+    },
+    {
+      "word": "ィ",
+      "start": 12.82,
+      "end": 12.94,
+      "probability": 0.9962406158447266
+    },
+    {
+      "word": "ス",
+      "start": 12.94,
+      "end": 13.04,
+      "probability": 0.9850253462791443
+    },
+    {
+      "word": "は",
+      "start": 13.04,
+      "end": 13.24,
+      "probability": 0.9856656193733215
+    },
+    {
+      "word": "金",
+      "start": 13.24,
+      "end": 13.48,
+      "probability": 0.5437219142913818
+    },
+    {
+      "word": "曜",
+      "start": 13.48,
+      "end": 13.68,
+      "probability": 0.7756993472576141
+    },
+    {
+      "word": "に",
+      "start": 13.68,
+      "end": 13.84,
+      "probability": 0.9439443945884705
+    },
+    {
+      "word": "早",
+      "start": 13.84,
+      "end": 14.08,
+      "probability": 0.8362541794776917
+    },
+    {
+      "word": "く",
+      "start": 14.08,
+      "end": 14.26,
+      "probability": 0.9979650974273682
+    },
+    {
+      "word": "締",
+      "start": 14.26,
+      "end": 14.42,
+      "probability": 0.7198749780654907
+    },
+    {
+      "word": "ま",
+      "start": 14.42,
+      "end": 14.54,
+      "probability": 0.976811945438385
+    },
+    {
+      "word": "る",
+      "start": 14.54,
+      "end": 14.62,
+      "probability": 0.9996495246887207
+    },
+    {
+      "word": "こと",
+      "start": 14.62,
+      "end": 14.76,
+      "probability": 0.9450253248214722
+    },
+    {
+      "word": "を",
+      "start": 14.76,
+      "end": 14.98,
+      "probability": 0.9954313039779663
+    },
+    {
+      "word": "チ",
+      "start": 14.98,
+      "end": 15.16,
+      "probability": 0.9665364027023315
+    },
+    {
+      "word": "ーム",
+      "start": 15.16,
+      "end": 15.32,
+      "probability": 0.9987947940826416
+    },
+    {
+      "word": "に",
+      "start": 15.32,
+      "end": 15.54,
+      "probability": 0.8827837109565735
+    },
+    {
+      "word": "根",
+      "start": 15.54,
+      "end": 15.72,
+      "probability": 0.40256139636039734
+    },
+    {
+      "word": "押",
+      "start": 15.72,
+      "end": 15.86,
+      "probability": 0.8009438216686249
+    },
+    {
+      "word": "して",
+      "start": 15.86,
+      "end": 16.1,
+      "probability": 0.9419088363647461
+    },
+    {
+      "word": "ください",
+      "start": 16.1,
+      "end": 16.58,
+      "probability": 0.9334686994552612
+    },
+    {
+      "word": "社",
+      "start": 17.299999999999997,
+      "end": 17.66,
+      "probability": 0.9333720207214355
+    },
+    {
+      "word": "員",
+      "start": 17.66,
+      "end": 17.84,
+      "probability": 0.9970495700836182
+    },
+    {
+      "word": "に",
+      "start": 17.84,
+      "end": 17.96,
+      "probability": 0.9456961154937744
+    },
+    {
+      "word": "根",
+      "start": 17.96,
+      "end": 18.12,
+      "probability": 0.9712975025177002
+    },
+    {
+      "word": "押",
+      "start": 18.12,
+      "end": 18.26,
+      "probability": 0.9825685620307922
+    },
+    {
+      "word": "し",
+      "start": 18.26,
+      "end": 18.4,
+      "probability": 0.6453728675842285
+    },
+    {
+      "word": "する",
+      "start": 18.4,
+      "end": 18.64,
+      "probability": 0.9873959422111511
+    },
+    {
+      "word": "人",
+      "start": 19.299999999999997,
+      "end": 19.66,
+      "probability": 0.90565425157547
+    },
+    {
+      "word": "に",
+      "start": 19.66,
+      "end": 19.92,
+      "probability": 0.99471515417099
+    },
+    {
+      "word": "思",
+      "start": 19.92,
+      "end": 20.14,
+      "probability": 0.9874574542045593
+    },
+    {
+      "word": "い",
+      "start": 20.14,
+      "end": 20.3,
+      "probability": 0.9978253841400146
+    },
+    {
+      "word": "出",
+      "start": 20.3,
+      "end": 20.4,
+      "probability": 0.9941353797912598
+    },
+    {
+      "word": "さ",
+      "start": 20.4,
+      "end": 20.56,
+      "probability": 0.9988186955451965
+    },
+    {
+      "word": "せ",
+      "start": 20.56,
+      "end": 20.72,
+      "probability": 0.9972994923591614
+    },
+    {
+      "word": "る",
+      "start": 20.72,
+      "end": 21.42,
+      "probability": 0.9928353428840637
+    },
+    {
+      "word": "鳥",
+      "start": 21.42,
+      "end": 21.9,
+      "probability": 0.8387877941131592
+    },
+    {
+      "word": "の",
+      "start": 21.9,
+      "end": 22.1,
+      "probability": 0.8953348398208618
+    },
+    {
+      "word": "ぞ",
+      "start": 22.1,
+      "end": 22.22,
+      "probability": 0.23280151188373566
+    },
+    {
+      "word": "く",
+      "start": 22.22,
+      "end": 22.36,
+      "probability": 0.9691958427429199
+    },
+    {
+      "word": "撤",
+      "start": 22.36,
+      "end": 22.6,
+      "probability": 0.7649564743041992
+    },
+    {
+      "word": "去",
+      "start": 22.6,
+      "end": 22.8,
+      "probability": 0.92692631483078
+    },
+    {
+      "word": "する",
+      "start": 22.8,
+      "end": 23.08,
+      "probability": 0.9947110414505005
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.66,
+      "text": "会社は年末小線に間に合うよう新しいタブレットを発売する予定です",
+      "avgLogprob": -0.2411113549501468,
+      "noSpeechProb": 0.06491082906723022
+    },
+    {
+      "start": 6.3599999999999985,
+      "end": 7.86,
+      "text": "製品を発売する",
+      "avgLogprob": -0.2411113549501468,
+      "noSpeechProb": 0.06491082906723022
+    },
+    {
+      "start": 8.559999999999999,
+      "end": 10.22,
+      "text": "一般向けに出す",
+      "avgLogprob": -0.2411113549501468,
+      "noSpeechProb": 0.06491082906723022
+    },
+    {
+      "start": 10.22,
+      "end": 11.98,
+      "text": "思い出させる",
+      "avgLogprob": -0.2411113549501468,
+      "noSpeechProb": 0.06491082906723022
+    },
+    {
+      "start": 12.36,
+      "end": 16.58,
+      "text": "オフィスは金曜に早く締まることをチームに根押してください",
+      "avgLogprob": -0.2411113549501468,
+      "noSpeechProb": 0.06491082906723022
+    },
+    {
+      "start": 17.299999999999997,
+      "end": 18.64,
+      "text": "社員に根押しする",
+      "avgLogprob": -0.2411113549501468,
+      "noSpeechProb": 0.06491082906723022
+    },
+    {
+      "start": 19.299999999999997,
+      "end": 21.42,
+      "text": "人に思い出させる",
+      "avgLogprob": -0.2411113549501468,
+      "noSpeechProb": 0.06491082906723022
+    },
+    {
+      "start": 21.42,
+      "end": 23.08,
+      "text": "鳥のぞく撤去する",
+      "avgLogprob": -0.2411113549501468,
+      "noSpeechProb": 0.06491082906723022
+    }
+  ]
+}

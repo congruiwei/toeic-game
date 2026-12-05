@@ -1,0 +1,546 @@
+{
+  "version": 1,
+  "id": "96ad30bba936188346d1407a5a8279d822fdd849839a32366b24a95e84783ca8",
+  "language": "ja",
+  "generation": {
+    "model": "whisper-small",
+    "modelSha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+    "device": "cpu",
+    "computeType": "int8",
+    "packages": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1"
+    },
+    "beamSize": 1,
+    "conditionOnPreviousText": false,
+    "prompt": null,
+    "vadFilter": false,
+    "wordTimestamps": true,
+    "batchSeconds": 24,
+    "leadingPadSeconds": 0.4,
+    "gapSeconds": 0.6,
+    "boundaryToleranceSeconds": 0.12,
+    "assignment": "word-midpoint-in-actual-file-offset; strict-exact-v1"
+  },
+  "duration": 23.890875,
+  "elapsedSeconds": 3.415,
+  "inputs": [
+    {
+      "offset": 0.4,
+      "end": 1.8933749999999998,
+      "sha256": "61087db985275950b5a5d22e8a5cf591ff1fee3693ced2a26d6a27f44f2c073d",
+      "src": "./audio/generated/ja/jf_alpha/37e01efcfa4bc9f4891a8114daf8492e.m4a"
+    },
+    {
+      "offset": 2.493375,
+      "end": 4.24275,
+      "sha256": "9d33983780157cdf9d7d3fc5251f0019939aac3741c21f04ddc2aea006d67601",
+      "src": "./audio/generated/ja/jf_alpha/f03938550ece1eff25fc798ad9f8de2e.m4a"
+    },
+    {
+      "offset": 4.84275,
+      "end": 9.237437499999999,
+      "sha256": "0340cb74ffc25673c05e08477eb5b72e632a24f2aa2de1ade891adb371d549e0",
+      "src": "./audio/generated/ja/jf_alpha/8699e0f39918410b2041be46aaa632ac.m4a"
+    },
+    {
+      "offset": 9.837437499999998,
+      "end": 11.416124999999997,
+      "sha256": "fa7da4fe82e715241670b8d54ec271cc746b94352a2661315200e4d025df8662",
+      "src": "./audio/generated/ja/jf_alpha/0199346380bfd6a28f0051f9085a0943.m4a"
+    },
+    {
+      "offset": 12.016124999999997,
+      "end": 14.064124999999997,
+      "sha256": "94b02a606859507ec6ff9a9002ec2f966ebb01296e79b7f6a659bf6cf1a2d07d",
+      "src": "./audio/generated/ja/jf_alpha/3032ae30ee9fb937ff1e9427944ffa0e.m4a"
+    },
+    {
+      "offset": 14.664124999999997,
+      "end": 15.730812499999997,
+      "sha256": "188fef87f774a32f44a19aed84ef4c9d16194ba88c8d2d5348d34923e377d62d",
+      "src": "./audio/generated/ja/jf_alpha/d4223f211c4ccd2c059d2b7419eae654.m4a"
+    },
+    {
+      "offset": 16.330812499999997,
+      "end": 19.829499999999996,
+      "sha256": "c186d6543402791edc16cfb8d8ded12f37d8c805f069e01c5897a5a44c7b2b5c",
+      "src": "./audio/generated/ja/jf_alpha/1058f348ad7da32909cf34cf8d22dbf0.m4a"
+    },
+    {
+      "offset": 20.429499999999997,
+      "end": 21.5815,
+      "sha256": "ddbffeb582ad337ceabf2cac8072483c89e915df0ff3bb3b8b2d67ddbc53ff06",
+      "src": "./audio/generated/ja/jf_alpha/9c7dc69caccc8857415d6e57b482ce46.m4a"
+    },
+    {
+      "offset": 22.1815,
+      "end": 23.290875,
+      "sha256": "cb8ba55a93b745463ab6a199fdfc5ee6037926215b98e0d843932964fce79469",
+      "src": "./audio/generated/ja/jf_alpha/480c8d10479b7653404f5d9468f4a6c0.m4a"
+    }
+  ],
+  "words": [
+    {
+      "word": "する",
+      "start": 0.0,
+      "end": 0.7,
+      "probability": 0.4298195540904999
+    },
+    {
+      "word": "よう",
+      "start": 0.7,
+      "end": 0.92,
+      "probability": 0.7317712306976318
+    },
+    {
+      "word": "あ",
+      "start": 0.92,
+      "end": 1.1,
+      "probability": 0.1926921159029007
+    },
+    {
+      "word": "通",
+      "start": 1.1,
+      "end": 1.26,
+      "probability": 0.3860856890678406
+    },
+    {
+      "word": "し",
+      "start": 1.26,
+      "end": 1.42,
+      "probability": 0.8722003102302551
+    },
+    {
+      "word": "する、",
+      "start": 1.42,
+      "end": 1.66,
+      "probability": 0.9318199157714844
+    },
+    {
+      "word": "登録",
+      "start": 2.22,
+      "end": 2.84,
+      "probability": 0.9421697854995728
+    },
+    {
+      "word": "する、",
+      "start": 2.84,
+      "end": 3.22,
+      "probability": 0.9646791815757751
+    },
+    {
+      "word": "入",
+      "start": 3.36,
+      "end": 3.48,
+      "probability": 0.9912543892860413
+    },
+    {
+      "word": "学",
+      "start": 3.48,
+      "end": 3.68,
+      "probability": 0.9908521771430969
+    },
+    {
+      "word": "する。",
+      "start": 3.68,
+      "end": 4.06,
+      "probability": 0.9974174499511719
+    },
+    {
+      "word": "社",
+      "start": 4.74,
+      "end": 5.14,
+      "probability": 0.8914775848388672
+    },
+    {
+      "word": "員",
+      "start": 5.14,
+      "end": 5.32,
+      "probability": 0.9964138865470886
+    },
+    {
+      "word": "は",
+      "start": 5.32,
+      "end": 5.5,
+      "probability": 0.9900074005126953
+    },
+    {
+      "word": "社",
+      "start": 5.5,
+      "end": 5.66,
+      "probability": 0.8923006057739258
+    },
+    {
+      "word": "内",
+      "start": 5.66,
+      "end": 5.84,
+      "probability": 0.9984670281410217
+    },
+    {
+      "word": "ポ",
+      "start": 5.84,
+      "end": 6.08,
+      "probability": 0.9711325764656067
+    },
+    {
+      "word": "ー",
+      "start": 6.08,
+      "end": 6.14,
+      "probability": 0.9897128343582153
+    },
+    {
+      "word": "タ",
+      "start": 6.14,
+      "end": 6.26,
+      "probability": 0.9781346321105957
+    },
+    {
+      "word": "ル",
+      "start": 6.26,
+      "end": 6.36,
+      "probability": 0.9997180104255676
+    },
+    {
+      "word": "から",
+      "start": 6.36,
+      "end": 6.56,
+      "probability": 0.9927619099617004
+    },
+    {
+      "word": "オ",
+      "start": 6.56,
+      "end": 6.88,
+      "probability": 0.7608897089958191
+    },
+    {
+      "word": "ン",
+      "start": 6.88,
+      "end": 6.98,
+      "probability": 0.9943284392356873
+    },
+    {
+      "word": "ライ",
+      "start": 6.98,
+      "end": 7.14,
+      "probability": 0.997459352016449
+    },
+    {
+      "word": "ン",
+      "start": 7.14,
+      "end": 7.26,
+      "probability": 0.9959545135498047
+    },
+    {
+      "word": "ご",
+      "start": 7.26,
+      "end": 7.4,
+      "probability": 0.268627792596817
+    },
+    {
+      "word": "学",
+      "start": 7.4,
+      "end": 7.58,
+      "probability": 0.843691885471344
+    },
+    {
+      "word": "講",
+      "start": 7.58,
+      "end": 7.84,
+      "probability": 0.6695262789726257
+    },
+    {
+      "word": "座",
+      "start": 7.84,
+      "end": 7.96,
+      "probability": 0.9848238825798035
+    },
+    {
+      "word": "に",
+      "start": 7.96,
+      "end": 8.1,
+      "probability": 0.9945518374443054
+    },
+    {
+      "word": "登録",
+      "start": 8.1,
+      "end": 8.44,
+      "probability": 0.9936331510543823
+    },
+    {
+      "word": "で",
+      "start": 8.44,
+      "end": 8.68,
+      "probability": 0.974653422832489
+    },
+    {
+      "word": "きます。",
+      "start": 8.68,
+      "end": 9.0,
+      "probability": 0.999625563621521
+    },
+    {
+      "word": "講",
+      "start": 9.82,
+      "end": 10.1,
+      "probability": 0.9888043999671936
+    },
+    {
+      "word": "座",
+      "start": 10.1,
+      "end": 10.28,
+      "probability": 0.9999489188194275
+    },
+    {
+      "word": "に",
+      "start": 10.28,
+      "end": 10.42,
+      "probability": 0.9975695013999939
+    },
+    {
+      "word": "登録",
+      "start": 10.42,
+      "end": 10.74,
+      "probability": 0.9963393211364746
+    },
+    {
+      "word": "する。",
+      "start": 10.74,
+      "end": 11.16,
+      "probability": 0.9903433322906494
+    },
+    {
+      "word": "講",
+      "start": 11.96,
+      "end": 12.24,
+      "probability": 0.9961113333702087
+    },
+    {
+      "word": "座",
+      "start": 12.24,
+      "end": 12.44,
+      "probability": 0.9999723434448242
+    },
+    {
+      "word": "に",
+      "start": 12.44,
+      "end": 12.6,
+      "probability": 0.9982056617736816
+    },
+    {
+      "word": "正",
+      "start": 12.6,
+      "end": 12.82,
+      "probability": 0.979488730430603
+    },
+    {
+      "word": "式",
+      "start": 12.82,
+      "end": 13.06,
+      "probability": 0.9946181178092957
+    },
+    {
+      "word": "に",
+      "start": 13.06,
+      "end": 13.22,
+      "probability": 0.9979944229125977
+    },
+    {
+      "word": "参",
+      "start": 13.22,
+      "end": 13.44,
+      "probability": 0.996249258518219
+    },
+    {
+      "word": "加",
+      "start": 13.44,
+      "end": 13.6,
+      "probability": 0.9967484474182129
+    },
+    {
+      "word": "する。",
+      "start": 13.6,
+      "end": 13.86,
+      "probability": 0.9982743263244629
+    },
+    {
+      "word": "全",
+      "start": 14.76,
+      "end": 14.92,
+      "probability": 0.9621812701225281
+    },
+    {
+      "word": "体",
+      "start": 14.92,
+      "end": 15.24,
+      "probability": 0.9924418926239014
+    },
+    {
+      "word": "の",
+      "start": 15.24,
+      "end": 15.44,
+      "probability": 0.9918171763420105
+    },
+    {
+      "word": "6",
+      "start": 15.44,
+      "end": 16.56,
+      "probability": 0.5764942169189453
+    },
+    {
+      "word": "月",
+      "start": 16.56,
+      "end": 16.82,
+      "probability": 0.9861183166503906
+    },
+    {
+      "word": "末",
+      "start": 16.82,
+      "end": 17.04,
+      "probability": 0.9930995404720306
+    },
+    {
+      "word": "に",
+      "start": 17.04,
+      "end": 17.28,
+      "probability": 0.9968178272247314
+    },
+    {
+      "word": "全",
+      "start": 17.28,
+      "end": 17.54,
+      "probability": 0.9500740170478821
+    },
+    {
+      "word": "社",
+      "start": 17.54,
+      "end": 17.8,
+      "probability": 0.9957284331321716
+    },
+    {
+      "word": "員",
+      "start": 17.8,
+      "end": 17.94,
+      "probability": 0.9990618824958801
+    },
+    {
+      "word": "が",
+      "start": 17.94,
+      "end": 18.1,
+      "probability": 0.9986768364906311
+    },
+    {
+      "word": "新",
+      "start": 18.1,
+      "end": 18.32,
+      "probability": 0.9806380271911621
+    },
+    {
+      "word": "しい",
+      "start": 18.32,
+      "end": 18.68,
+      "probability": 0.9983029365539551
+    },
+    {
+      "word": "ビ",
+      "start": 18.68,
+      "end": 18.84,
+      "probability": 0.9859235286712646
+    },
+    {
+      "word": "ル",
+      "start": 18.84,
+      "end": 18.9,
+      "probability": 0.998372495174408
+    },
+    {
+      "word": "へ",
+      "start": 18.9,
+      "end": 19.06,
+      "probability": 0.9768648147583008
+    },
+    {
+      "word": "移",
+      "start": 19.06,
+      "end": 19.22,
+      "probability": 0.9811091423034668
+    },
+    {
+      "word": "ります。",
+      "start": 19.22,
+      "end": 19.6,
+      "probability": 0.9911831617355347
+    },
+    {
+      "word": "シ",
+      "start": 20.38,
+      "end": 20.62,
+      "probability": 0.26434600353240967
+    },
+    {
+      "word": "ーム",
+      "start": 20.62,
+      "end": 20.82,
+      "probability": 0.9829163551330566
+    },
+    {
+      "word": "全",
+      "start": 20.82,
+      "end": 21.04,
+      "probability": 0.9963034391403198
+    },
+    {
+      "word": "体。",
+      "start": 21.04,
+      "end": 21.54,
+      "probability": 0.9990799427032471
+    },
+    {
+      "word": "ま",
+      "start": 22.18,
+      "end": 22.4,
+      "probability": 0.4894888401031494
+    },
+    {
+      "word": "る",
+      "start": 22.4,
+      "end": 22.52,
+      "probability": 0.9980939030647278
+    },
+    {
+      "word": "ご",
+      "start": 22.52,
+      "end": 22.68,
+      "probability": 0.9829068779945374
+    },
+    {
+      "word": "と",
+      "start": 22.68,
+      "end": 22.82,
+      "probability": 0.9982293248176575
+    },
+    {
+      "word": "の。",
+      "start": 22.82,
+      "end": 23.0,
+      "probability": 0.9908620119094849
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 19.6,
+      "text": "するようあ通しする、登録する、入学する。社員は社内ポータルからオンラインご学講座に登録できます。講座に登録する。講座に正式に参加する。全体の6月末に全社員が新しいビルへ移ります。",
+      "avgLogprob": -0.20865111370035944,
+      "noSpeechProb": 0.1679079681634903
+    },
+    {
+      "start": 20.38,
+      "end": 23.0,
+      "text": "シーム全体。まるごとの。",
+      "avgLogprob": -0.20865111370035944,
+      "noSpeechProb": 0.1679079681634903
+    }
+  ]
+}

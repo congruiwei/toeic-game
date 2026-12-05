@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "id": "d0f085aafed4cf0d219d56becfdb6b07dafc860a184e47f864319e4296b7b680",
+  "language": "en",
+  "generation": {
+    "model": "whisper-small",
+    "modelSha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+    "device": "cpu",
+    "computeType": "int8",
+    "packages": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1"
+    },
+    "beamSize": 1,
+    "conditionOnPreviousText": false,
+    "prompt": null,
+    "vadFilter": false,
+    "wordTimestamps": true,
+    "batchSeconds": 24,
+    "leadingPadSeconds": 0.4,
+    "gapSeconds": 0.6,
+    "boundaryToleranceSeconds": 0.12,
+    "assignment": "word-midpoint-in-actual-file-offset; strict-exact-v1"
+  },
+  "duration": 5.829437499999999,
+  "elapsedSeconds": 2.307,
+  "inputs": [
+    {
+      "offset": 0.4,
+      "end": 1.125375,
+      "sha256": "98c333d2aabc5b90b91efbd756457a9d03f6d297ff0938dda70a7ed0d2b5845d",
+      "src": "./audio/generated/en/af_bella/8a89159abba317229bcf7dd7042c218b.m4a"
+    },
+    {
+      "offset": 1.725375,
+      "end": 2.45075,
+      "sha256": "24e348f618e8f132297e7fdba323fcb396b0eca66fc7a55661481accddcf22b3",
+      "src": "./audio/generated/en/af_heart/bec5667c9d31b97f94bf5d16e4c49619.m4a"
+    },
+    {
+      "offset": 3.0507500000000003,
+      "end": 3.8614375,
+      "sha256": "de41be3c1d2204cc2568764711030c4b1c9cb599e9c74b9a2d0ff74362c1da0a",
+      "src": "./audio/generated/en/af_heart/1168c5f234a5c30e96f41884fbaaf4b0.m4a"
+    },
+    {
+      "offset": 4.4614375,
+      "end": 5.2294374999999995,
+      "sha256": "09ad188c73d11ad8af1c77ff4e12b97ab3779cb780bbccd5dd1f0fa8838d745a",
+      "src": "./audio/generated/en/af_bella/af77f64131d0ec9ebc74374295b7588a.m4a"
+    }
+  ],
+  "words": [
+    {
+      "word": " Submit.",
+      "start": 0.0,
+      "end": 0.98,
+      "probability": 0.8260788321495056
+    },
+    {
+      "word": " Assure.",
+      "start": 1.54,
+      "end": 2.18,
+      "probability": 0.9593582153320312
+    },
+    {
+      "word": " Confirm.",
+      "start": 2.98,
+      "end": 3.64,
+      "probability": 0.9941544830799103
+    },
+    {
+      "word": " Reduce.",
+      "start": 4.48,
+      "end": 4.92,
+      "probability": 0.9826246500015259
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.92,
+      "text": " Submit. Assure. Confirm. Reduce.",
+      "avgLogprob": -0.32240821917851764,
+      "noSpeechProb": 0.015106729231774807
+    }
+  ]
+}

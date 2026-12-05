@@ -30516,8 +30516,8 @@
   },
   "generation": {
     "individual": {
-      "model": "whisper-large-v3",
-      "modelSha256": "69f74147e3334731bc3a76048724833325d2ec74642fb52620eda87352e3d4f1",
+      "model": "whisper-small",
+      "modelSha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
       "device": "cpu",
       "computeType": "int8",
       "packages": {
@@ -30530,8 +30530,28 @@
       "prompt": null,
       "vadFilter": false
     },
-    "screening": null,
+    "screening": {
+      "model": "whisper-small",
+      "modelSha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+      "device": "cpu",
+      "computeType": "int8",
+      "packages": {
+        "faster-whisper": "1.2.1",
+        "ctranslate2": "4.9.0",
+        "av": "16.0.1"
+      },
+      "beamSize": 1,
+      "conditionOnPreviousText": false,
+      "prompt": null,
+      "vadFilter": false,
+      "wordTimestamps": true,
+      "batchSeconds": 24,
+      "leadingPadSeconds": 0.4,
+      "gapSeconds": 0.6,
+      "boundaryToleranceSeconds": 0.12,
+      "assignment": "word-midpoint-in-actual-file-offset; strict-exact-v1"
+    },
     "policy": "Stable boundary and normalized exact only; every other file gets individual beam-5 inference"
   },
-  "sourceSha256": "f18db1d3f5453fbcbed1c222c89c76e95045083005c1bea0c77f76e6734090c9"
+  "sourceSha256": "3037ee7537cf9a076ee9b75cdd6abba1551b2e45199e2afb5bfaf0e0c102769c"
 }

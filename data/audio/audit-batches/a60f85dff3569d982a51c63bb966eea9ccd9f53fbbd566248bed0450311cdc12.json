@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "id": "a60f85dff3569d982a51c63bb966eea9ccd9f53fbbd566248bed0450311cdc12",
+  "language": "en",
+  "generation": {
+    "model": "whisper-small",
+    "modelSha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+    "device": "cpu",
+    "computeType": "int8",
+    "packages": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1"
+    },
+    "beamSize": 1,
+    "conditionOnPreviousText": false,
+    "prompt": null,
+    "vadFilter": false,
+    "wordTimestamps": true,
+    "batchSeconds": 24,
+    "leadingPadSeconds": 0.4,
+    "gapSeconds": 0.6,
+    "boundaryToleranceSeconds": 0.12,
+    "assignment": "word-midpoint-in-actual-file-offset; strict-exact-v1"
+  },
+  "duration": 7.874749999999999,
+  "elapsedSeconds": 2.662,
+  "inputs": [
+    {
+      "offset": 0.4,
+      "end": 4.0266875,
+      "sha256": "9b5c119f3e6309aa470b34da81bae2a8bdcb2c4ca55321f521555426c9bf0163",
+      "src": "./audio/generated/en/af_heart/5a144fdd68451c2308705e3c52d0742f.m4a"
+    },
+    {
+      "offset": 4.6266875,
+      "end": 5.949375,
+      "sha256": "009b64a0eecbb23e27f9971aad64e78ab1f6b4360dea0073c1c204aa3f31b2d0",
+      "src": "./audio/generated/en/af_heart/e00294528b1248e899dc607f187323f9.m4a"
+    },
+    {
+      "offset": 6.5493749999999995,
+      "end": 7.274749999999999,
+      "sha256": "ad47e061a4875a344ad1c79ba7029c1da0e480d4830f151fc805ac87c2cd9588",
+      "src": "./audio/generated/en/af_heart/1e2af550026a208935c8dc7f8a268862.m4a"
+    }
+  ],
+  "words": [
+    {
+      "word": " Please",
+      "start": 0.0,
+      "end": 0.66,
+      "probability": 0.7964732050895691
+    },
+    {
+      "word": " list",
+      "start": 0.66,
+      "end": 0.98,
+      "probability": 0.9926875829696655
+    },
+    {
+      "word": " your",
+      "start": 0.98,
+      "end": 1.14,
+      "probability": 0.9976855516433716
+    },
+    {
+      "word": " previous",
+      "start": 1.14,
+      "end": 1.42,
+      "probability": 0.9867680668830872
+    },
+    {
+      "word": " employers",
+      "start": 1.42,
+      "end": 2.04,
+      "probability": 0.9944509863853455
+    },
+    {
+      "word": " on",
+      "start": 2.04,
+      "end": 2.56,
+      "probability": 0.9922490119934082
+    },
+    {
+      "word": " the",
+      "start": 2.56,
+      "end": 2.66,
+      "probability": 0.998999297618866
+    },
+    {
+      "word": " second",
+      "start": 2.66,
+      "end": 2.92,
+      "probability": 0.9676023125648499
+    },
+    {
+      "word": " page",
+      "start": 2.92,
+      "end": 3.28,
+      "probability": 0.996720016002655
+    },
+    {
+      "word": " of",
+      "start": 3.28,
+      "end": 3.4,
+      "probability": 0.9974197149276733
+    },
+    {
+      "word": " the",
+      "start": 3.4,
+      "end": 3.5,
+      "probability": 0.9962310194969177
+    },
+    {
+      "word": " form.",
+      "start": 3.5,
+      "end": 3.82,
+      "probability": 0.9667783379554749
+    },
+    {
+      "word": " Previous",
+      "start": 4.64,
+      "end": 5.06,
+      "probability": 0.9613060355186462
+    },
+    {
+      "word": " experience.",
+      "start": 5.06,
+      "end": 5.54,
+      "probability": 0.5888823866844177
+    },
+    {
+      "word": " Earlier.",
+      "start": 6.5,
+      "end": 6.88,
+      "probability": 0.9383700489997864
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.82,
+      "text": " Please list your previous employers on the second page of the form.",
+      "avgLogprob": -0.21650208017000785,
+      "noSpeechProb": 0.03605378419160843
+    },
+    {
+      "start": 4.64,
+      "end": 5.54,
+      "text": " Previous experience.",
+      "avgLogprob": -0.21650208017000785,
+      "noSpeechProb": 0.03605378419160843
+    },
+    {
+      "start": 6.5,
+      "end": 6.88,
+      "text": " Earlier.",
+      "avgLogprob": -0.21650208017000785,
+      "noSpeechProb": 0.03605378419160843
+    }
+  ]
+}
