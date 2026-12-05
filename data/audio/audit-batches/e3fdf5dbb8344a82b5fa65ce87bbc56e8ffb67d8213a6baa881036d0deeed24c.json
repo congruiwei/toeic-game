@@ -1,0 +1,682 @@
+{
+  "version": 1,
+  "id": "e3fdf5dbb8344a82b5fa65ce87bbc56e8ffb67d8213a6baa881036d0deeed24c",
+  "language": "ja",
+  "generation": {
+    "model": "whisper-small",
+    "modelSha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+    "device": "cpu",
+    "computeType": "int8",
+    "packages": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1"
+    },
+    "beamSize": 1,
+    "conditionOnPreviousText": false,
+    "prompt": null,
+    "vadFilter": false,
+    "wordTimestamps": true,
+    "batchSeconds": 24,
+    "leadingPadSeconds": 0.4,
+    "gapSeconds": 0.6,
+    "boundaryToleranceSeconds": 0.12,
+    "assignment": "word-midpoint-in-actual-file-offset; strict-exact-v1"
+  },
+  "duration": 22.34675,
+  "elapsedSeconds": 3.293,
+  "inputs": [
+    {
+      "offset": 0.4,
+      "end": 3.7279999999999998,
+      "sha256": "1b83d9d646661c4afa478f6e61070eeeedd1949ffebe6e28d2c127999ec7fe08",
+      "src": "./audio/generated/ja/jf_alpha/bb1ecedcbae8ee288becb2187c994f6b.m4a"
+    },
+    {
+      "offset": 4.327999999999999,
+      "end": 7.997375,
+      "sha256": "4a251640f8ecdb0a5597ec9adb1cfe475207d1d5740d9ed5a28322d47d3f372f",
+      "src": "./audio/generated/ja/jf_alpha/7e624aedf6dbc1e7dbd5a42bd89e784e.m4a"
+    },
+    {
+      "offset": 8.597375,
+      "end": 11.157375,
+      "sha256": "469c3137992d357bc8a3bcf208bbfc8d498597232d8b075f85d918b16b1e9eec",
+      "src": "./audio/generated/ja/jf_alpha/cb67f49ab55cb84509db54fc84a82e7e.m4a"
+    },
+    {
+      "offset": 11.757375,
+      "end": 14.701374999999999,
+      "sha256": "1d167b5bfa418663d3df28bb63af4f834b52964d05aed70fdd8de41c9e185b55",
+      "src": "./audio/generated/ja/jf_alpha/1d3391dba7652d1801abd3c1a6124eea.m4a"
+    },
+    {
+      "offset": 15.301374999999998,
+      "end": 18.58675,
+      "sha256": "b19e806e0207c8ecf8f5716bb1d323e7a1666919a9ab4dffb9f8349a9a90f256",
+      "src": "./audio/generated/ja/jf_alpha/21b5262ab4fd2b09b8f4ff978e5296ff.m4a"
+    },
+    {
+      "offset": 19.18675,
+      "end": 21.74675,
+      "sha256": "22923f97fec50c586d8f628001f5debd944e26b3808cbbf2a604dc953a63dedb",
+      "src": "./audio/generated/ja/jf_alpha/0649ca7fc319f527bf78c28346f91883.m4a"
+    }
+  ],
+  "words": [
+    {
+      "word": "良",
+      "start": 0.0,
+      "end": 0.64,
+      "probability": 0.32034704089164734
+    },
+    {
+      "word": "い",
+      "start": 0.64,
+      "end": 0.72,
+      "probability": 0.9990164041519165
+    },
+    {
+      "word": "です",
+      "start": 0.72,
+      "end": 0.92,
+      "probability": 0.9705989360809326
+    },
+    {
+      "word": "が",
+      "start": 0.92,
+      "end": 1.12,
+      "probability": 0.9827662706375122
+    },
+    {
+      "word": "ゲ",
+      "start": 1.12,
+      "end": 1.34,
+      "probability": 0.8601866364479065
+    },
+    {
+      "word": "スト",
+      "start": 1.34,
+      "end": 1.52,
+      "probability": 0.9979204535484314
+    },
+    {
+      "word": "用",
+      "start": 1.52,
+      "end": 1.74,
+      "probability": 0.9379560351371765
+    },
+    {
+      "word": "に",
+      "start": 1.74,
+      "end": 1.92,
+      "probability": 0.9900463223457336
+    },
+    {
+      "word": "もう",
+      "start": 1.92,
+      "end": 2.12,
+      "probability": 0.9721094965934753
+    },
+    {
+      "word": "一",
+      "start": 2.12,
+      "end": 2.36,
+      "probability": 0.531334400177002
+    },
+    {
+      "word": "客",
+      "start": 2.36,
+      "end": 2.48,
+      "probability": 0.5828793048858643
+    },
+    {
+      "word": "椅",
+      "start": 2.48,
+      "end": 2.66,
+      "probability": 0.822700172662735
+    },
+    {
+      "word": "子",
+      "start": 2.66,
+      "end": 2.74,
+      "probability": 0.9900302886962891
+    },
+    {
+      "word": "が",
+      "start": 2.74,
+      "end": 2.86,
+      "probability": 0.9516281485557556
+    },
+    {
+      "word": "必",
+      "start": 2.86,
+      "end": 3.02,
+      "probability": 0.9672588109970093
+    },
+    {
+      "word": "要",
+      "start": 3.02,
+      "end": 3.28,
+      "probability": 0.9979941844940186
+    },
+    {
+      "word": "です。",
+      "start": 3.28,
+      "end": 3.56,
+      "probability": 0.7791749835014343
+    },
+    {
+      "word": "ゲ",
+      "start": 4.26,
+      "end": 4.5,
+      "probability": 0.7729858160018921
+    },
+    {
+      "word": "スト",
+      "start": 4.5,
+      "end": 4.72,
+      "probability": 0.9991270899772644
+    },
+    {
+      "word": "が",
+      "start": 4.72,
+      "end": 4.92,
+      "probability": 0.974003255367279
+    },
+    {
+      "word": "3",
+      "start": 4.92,
+      "end": 5.18,
+      "probability": 0.9049422144889832
+    },
+    {
+      "word": "時",
+      "start": 5.18,
+      "end": 5.34,
+      "probability": 0.9963387250900269
+    },
+    {
+      "word": "に",
+      "start": 5.34,
+      "end": 5.48,
+      "probability": 0.9983643889427185
+    },
+    {
+      "word": "到",
+      "start": 5.48,
+      "end": 5.7,
+      "probability": 0.9858239889144897
+    },
+    {
+      "word": "着",
+      "start": 5.7,
+      "end": 5.9,
+      "probability": 0.9958869814872742
+    },
+    {
+      "word": "する",
+      "start": 5.9,
+      "end": 6.16,
+      "probability": 0.993378221988678
+    },
+    {
+      "word": "前",
+      "start": 6.16,
+      "end": 6.4,
+      "probability": 0.989974319934845
+    },
+    {
+      "word": "に",
+      "start": 6.4,
+      "end": 6.62,
+      "probability": 0.9992548823356628
+    },
+    {
+      "word": "一",
+      "start": 6.62,
+      "end": 6.8,
+      "probability": 0.7750739455223083
+    },
+    {
+      "word": "客",
+      "start": 6.8,
+      "end": 6.96,
+      "probability": 0.9724687933921814
+    },
+    {
+      "word": "運",
+      "start": 6.96,
+      "end": 7.2,
+      "probability": 0.9490925073623657
+    },
+    {
+      "word": "び",
+      "start": 7.2,
+      "end": 7.42,
+      "probability": 0.9932942986488342
+    },
+    {
+      "word": "入",
+      "start": 7.42,
+      "end": 7.5,
+      "probability": 0.808238685131073
+    },
+    {
+      "word": "れ",
+      "start": 7.5,
+      "end": 7.54,
+      "probability": 0.9979302883148193
+    },
+    {
+      "word": "ます。",
+      "start": 7.54,
+      "end": 7.82,
+      "probability": 0.9287046194076538
+    },
+    {
+      "word": "2",
+      "start": 8.64,
+      "end": 8.78,
+      "probability": 0.4957369565963745
+    },
+    {
+      "word": "人",
+      "start": 8.78,
+      "end": 8.98,
+      "probability": 0.8710834980010986
+    },
+    {
+      "word": "目",
+      "start": 8.98,
+      "end": 9.12,
+      "probability": 0.9961047172546387
+    },
+    {
+      "word": "の",
+      "start": 9.12,
+      "end": 9.26,
+      "probability": 0.9876013398170471
+    },
+    {
+      "word": "和",
+      "start": 9.26,
+      "end": 9.44,
+      "probability": 0.7876131534576416
+    },
+    {
+      "word": "者",
+      "start": 9.44,
+      "end": 9.54,
+      "probability": 0.5925567150115967
+    },
+    {
+      "word": "は",
+      "start": 9.54,
+      "end": 9.7,
+      "probability": 0.9979538917541504
+    },
+    {
+      "word": "何",
+      "start": 9.7,
+      "end": 9.88,
+      "probability": 0.9517356157302856
+    },
+    {
+      "word": "を",
+      "start": 9.88,
+      "end": 10.12,
+      "probability": 0.9985488057136536
+    },
+    {
+      "word": "持",
+      "start": 10.12,
+      "end": 10.26,
+      "probability": 0.9822976589202881
+    },
+    {
+      "word": "って",
+      "start": 10.26,
+      "end": 10.44,
+      "probability": 0.9938964247703552
+    },
+    {
+      "word": "きます",
+      "start": 10.44,
+      "end": 10.64,
+      "probability": 0.9011344313621521
+    },
+    {
+      "word": "か?",
+      "start": 10.64,
+      "end": 10.94,
+      "probability": 0.9964956641197205
+    },
+    {
+      "word": "何",
+      "start": 11.86,
+      "end": 12.02,
+      "probability": 0.8530761003494263
+    },
+    {
+      "word": "を",
+      "start": 12.02,
+      "end": 12.3,
+      "probability": 0.9991834759712219
+    },
+    {
+      "word": "目",
+      "start": 12.3,
+      "end": 12.44,
+      "probability": 0.9441124200820923
+    },
+    {
+      "word": "印",
+      "start": 12.44,
+      "end": 12.64,
+      "probability": 0.8785380125045776
+    },
+    {
+      "word": "に",
+      "start": 12.64,
+      "end": 12.92,
+      "probability": 0.990490198135376
+    },
+    {
+      "word": "マ",
+      "start": 12.92,
+      "end": 13.1,
+      "probability": 0.947627604007721
+    },
+    {
+      "word": "ー",
+      "start": 13.1,
+      "end": 13.18,
+      "probability": 0.9973989725112915
+    },
+    {
+      "word": "ケ",
+      "start": 13.18,
+      "end": 13.28,
+      "probability": 0.998788058757782
+    },
+    {
+      "word": "ット",
+      "start": 13.28,
+      "end": 13.5,
+      "probability": 0.9992157220840454
+    },
+    {
+      "word": "を",
+      "start": 13.5,
+      "end": 13.64,
+      "probability": 0.9915457367897034
+    },
+    {
+      "word": "見",
+      "start": 13.64,
+      "end": 13.74,
+      "probability": 0.9903354644775391
+    },
+    {
+      "word": "つ",
+      "start": 13.74,
+      "end": 13.86,
+      "probability": 0.9687363505363464
+    },
+    {
+      "word": "け",
+      "start": 13.86,
+      "end": 13.96,
+      "probability": 0.9965147376060486
+    },
+    {
+      "word": "ら",
+      "start": 13.96,
+      "end": 14.06,
+      "probability": 0.9763729572296143
+    },
+    {
+      "word": "れ",
+      "start": 14.06,
+      "end": 14.14,
+      "probability": 0.9972401857376099
+    },
+    {
+      "word": "ます",
+      "start": 14.14,
+      "end": 14.34,
+      "probability": 0.9950602650642395
+    },
+    {
+      "word": "か?",
+      "start": 14.34,
+      "end": 14.5,
+      "probability": 0.9972251653671265
+    },
+    {
+      "word": "ス",
+      "start": 15.36,
+      "end": 15.5,
+      "probability": 0.8823902606964111
+    },
+    {
+      "word": "タ",
+      "start": 15.5,
+      "end": 15.58,
+      "probability": 0.9946840405464172
+    },
+    {
+      "word": "ジ",
+      "start": 15.58,
+      "end": 15.8,
+      "probability": 0.9978360533714294
+    },
+    {
+      "word": "オ",
+      "start": 15.8,
+      "end": 15.88,
+      "probability": 0.9959575533866882
+    },
+    {
+      "word": "側",
+      "start": 15.88,
+      "end": 16.06,
+      "probability": 0.9893060326576233
+    },
+    {
+      "word": "は",
+      "start": 16.06,
+      "end": 16.3,
+      "probability": 0.9974156618118286
+    },
+    {
+      "word": "何",
+      "start": 16.3,
+      "end": 16.54,
+      "probability": 0.9843189120292664
+    },
+    {
+      "word": "を",
+      "start": 16.54,
+      "end": 16.78,
+      "probability": 0.9946656227111816
+    },
+    {
+      "word": "用",
+      "start": 16.78,
+      "end": 16.96,
+      "probability": 0.9965511560440063
+    },
+    {
+      "word": "意",
+      "start": 16.96,
+      "end": 17.08,
+      "probability": 0.9985623955726624
+    },
+    {
+      "word": "し",
+      "start": 17.08,
+      "end": 17.2,
+      "probability": 0.9988897442817688
+    },
+    {
+      "word": "な",
+      "start": 17.2,
+      "end": 17.32,
+      "probability": 0.9919122457504272
+    },
+    {
+      "word": "けれ",
+      "start": 17.32,
+      "end": 17.46,
+      "probability": 0.9996156692504883
+    },
+    {
+      "word": "ば",
+      "start": 17.46,
+      "end": 17.64,
+      "probability": 0.9975757002830505
+    },
+    {
+      "word": "な",
+      "start": 17.64,
+      "end": 17.8,
+      "probability": 0.9945637583732605
+    },
+    {
+      "word": "り",
+      "start": 17.8,
+      "end": 17.9,
+      "probability": 0.9962217807769775
+    },
+    {
+      "word": "ません",
+      "start": 17.9,
+      "end": 18.16,
+      "probability": 0.9973732233047485
+    },
+    {
+      "word": "か?",
+      "start": 18.16,
+      "end": 18.42,
+      "probability": 0.9976473450660706
+    },
+    {
+      "word": "箱",
+      "start": 19.24,
+      "end": 19.52,
+      "probability": 0.9212455153465271
+    },
+    {
+      "word": "の",
+      "start": 19.52,
+      "end": 19.68,
+      "probability": 0.9983828067779541
+    },
+    {
+      "word": "開",
+      "start": 19.68,
+      "end": 19.84,
+      "probability": 0.5580844283103943
+    },
+    {
+      "word": "け",
+      "start": 19.84,
+      "end": 19.98,
+      "probability": 0.9881365299224854
+    },
+    {
+      "word": "型",
+      "start": 19.98,
+      "end": 20.16,
+      "probability": 0.6137943267822266
+    },
+    {
+      "word": "が",
+      "start": 20.16,
+      "end": 20.36,
+      "probability": 0.9971972703933716
+    },
+    {
+      "word": "記",
+      "start": 20.36,
+      "end": 20.56,
+      "probability": 0.851392388343811
+    },
+    {
+      "word": "載",
+      "start": 20.56,
+      "end": 20.68,
+      "probability": 0.9993735253810883
+    },
+    {
+      "word": "さ",
+      "start": 20.68,
+      "end": 20.9,
+      "probability": 0.998874843120575
+    },
+    {
+      "word": "れて",
+      "start": 20.9,
+      "end": 21.02,
+      "probability": 0.998883068561554
+    },
+    {
+      "word": "いる",
+      "start": 21.02,
+      "end": 21.26,
+      "probability": 0.9967193007469177
+    },
+    {
+      "word": "から。",
+      "start": 21.26,
+      "end": 21.5,
+      "probability": 0.9933710098266602
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.56,
+      "text": "良いですがゲスト用にもう一客椅子が必要です。",
+      "avgLogprob": -0.14289817895929693,
+      "noSpeechProb": 0.03330310434103012
+    },
+    {
+      "start": 4.26,
+      "end": 7.82,
+      "text": "ゲストが3時に到着する前に一客運び入れます。",
+      "avgLogprob": -0.14289817895929693,
+      "noSpeechProb": 0.03330310434103012
+    },
+    {
+      "start": 8.64,
+      "end": 10.94,
+      "text": "2人目の和者は何を持ってきますか?",
+      "avgLogprob": -0.14289817895929693,
+      "noSpeechProb": 0.03330310434103012
+    },
+    {
+      "start": 11.86,
+      "end": 14.5,
+      "text": "何を目印にマーケットを見つけられますか?",
+      "avgLogprob": -0.14289817895929693,
+      "noSpeechProb": 0.03330310434103012
+    },
+    {
+      "start": 15.36,
+      "end": 18.42,
+      "text": "スタジオ側は何を用意しなければなりませんか?",
+      "avgLogprob": -0.14289817895929693,
+      "noSpeechProb": 0.03330310434103012
+    },
+    {
+      "start": 19.24,
+      "end": 21.5,
+      "text": "箱の開け型が記載されているから。",
+      "avgLogprob": -0.14289817895929693,
+      "noSpeechProb": 0.03330310434103012
+    }
+  ]
+}

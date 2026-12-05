@@ -5,28 +5,100 @@
   "records": {
     "p2-087/options/2/0": {
       "key": "p2-087/options/2/0",
-      "src": "./audio/generated/ja/jf_alpha/75ec60bb967aa738047e1ea1322b7a0e.m4a",
-      "sha256": "17eb716012eb95f75f3290a103e515600f901cb690c718f385c516438fd44406",
+      "src": "./audio/generated/ja/jf_alpha/6de4afd26a3c74d4b2d0b334537d39ab.m4a",
+      "sha256": "12c6041a8de68d059a513da5a11fc538d5ee0a83c6f15dbb3ac6dc3b8b35cc31",
       "voiceId": "jf_alpha",
-      "fingerprint": "4130e7ab9df26b5cb01d3efe5db6fe56edac7592fb4cc11acfd5023172944a0c",
-      "status": "matched",
+      "fingerprint": "fe1e8425e2f85377870a1dfde4651afc230f14f4a10f5466e8f0485433246318",
       "expected": "そのカードで開くのは正面のドアだけです。",
-      "spoken": "そのカードで開くのは正面のドアだけです。",
+      "spoken": "そのカードであくのは正面のドアだけです。",
       "recognized": "そのカードで開くのは正面のドアだけです。",
-      "metric": "CER",
-      "errorRate": 0.0,
-      "phonemeErrorRate": 0.0,
-      "differences": [],
       "segments": [
         {
-          "start": 0.0,
-          "end": 3.0,
-          "text": "そのカードで開くのは正面のドアだけです。",
-          "avgLogprob": -0.21290754361285102,
-          "noSpeechProb": 0.004046700894832611
+          "start": 0.05856250000000074,
+          "end": 0.29856250000000095,
+          "text": "その",
+          "probability": 0.9731247425079346
+        },
+        {
+          "start": 0.29856250000000095,
+          "end": 0.5585625000000007,
+          "text": "カ",
+          "probability": 0.9967120885848999
+        },
+        {
+          "start": 0.5585625000000007,
+          "end": 0.7585625,
+          "text": "ード",
+          "probability": 0.9976893663406372
+        },
+        {
+          "start": 0.7585625,
+          "end": 0.9385624999999997,
+          "text": "で",
+          "probability": 0.955708920955658
+        },
+        {
+          "start": 0.9385624999999997,
+          "end": 1.0185624999999998,
+          "text": "開",
+          "probability": 0.90873122215271
+        },
+        {
+          "start": 1.0185624999999998,
+          "end": 1.1185624999999995,
+          "text": "く",
+          "probability": 0.9993317723274231
+        },
+        {
+          "start": 1.1185624999999995,
+          "end": 1.3185625000000005,
+          "text": "のは",
+          "probability": 0.9761970639228821
+        },
+        {
+          "start": 1.3185625000000005,
+          "end": 1.5985624999999999,
+          "text": "正",
+          "probability": 0.9585584998130798
+        },
+        {
+          "start": 1.5985624999999999,
+          "end": 1.8585624999999997,
+          "text": "面",
+          "probability": 0.9992085099220276
+        },
+        {
+          "start": 1.8585624999999997,
+          "end": 1.9985625000000002,
+          "text": "の",
+          "probability": 0.9982388019561768
+        },
+        {
+          "start": 1.9985625000000002,
+          "end": 2.138562500000001,
+          "text": "ド",
+          "probability": 0.9900801777839661
+        },
+        {
+          "start": 2.138562500000001,
+          "end": 2.2385625000000005,
+          "text": "ア",
+          "probability": 0.9902875423431396
+        },
+        {
+          "start": 2.2385625000000005,
+          "end": 2.4385624999999997,
+          "text": "だけ",
+          "probability": 0.9866427183151245
+        },
+        {
+          "start": 2.4385624999999997,
+          "end": 2.6785625,
+          "text": "です。",
+          "probability": 0.9964667558670044
         }
       ],
-      "recognitionMethod": "individual-beam5",
+      "recognitionMethod": "batch-beam1",
       "recognitionGeneration": {
         "model": "whisper-small",
         "modelSha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
@@ -37,12 +109,201 @@
           "ctranslate2": "4.9.0",
           "av": "16.0.1"
         },
-        "beamSize": 5,
+        "beamSize": 1,
         "conditionOnPreviousText": false,
         "prompt": null,
-        "vadFilter": false
+        "vadFilter": false,
+        "wordTimestamps": true,
+        "batchSeconds": 24,
+        "leadingPadSeconds": 0.4,
+        "gapSeconds": 0.6,
+        "boundaryToleranceSeconds": 0.12,
+        "assignment": "word-midpoint-in-actual-file-offset; strict-exact-v1"
       },
-      "singleFileVerification": true
+      "singleFileVerification": false,
+      "recognitionAttempts": 1,
+      "screening": {
+        "batchId": "44764c49863a6d191bf6087f4bb681ee53fabd24567d21c179d156cf795ab4e0",
+        "evidence": "./data/audio/audit-batches/44764c49863a6d191bf6087f4bb681ee53fabd24567d21c179d156cf795ab4e0.json",
+        "offset": 11.5014375,
+        "end": 14.360125,
+        "boundaryStable": true,
+        "boundaryReasons": [],
+        "recognized": "そのカードで開くのは正面のドアだけです。",
+        "normalizedExact": true
+      },
+      "status": "matched",
+      "metric": "CER",
+      "errorRate": 0.0,
+      "phonemeErrorRate": null,
+      "differences": [],
+      "comparison": {
+        "equivalent": true,
+        "ruleVersion": "strict-audio-equivalence-1",
+        "language": "ja",
+        "expectedSpoken": "そのカードであくのは正面のドアだけです。",
+        "recognized": "そのカードで開くのは正面のドアだけです。",
+        "reasons": [
+          "author-number-and-input-normalization",
+          "exact-normalized-japanese-text"
+        ],
+        "normalizedExpected": "ソノカアドデアクノワショオメンノドアダケデス",
+        "normalizedRecognized": "ソノカアドデアクノワショオメンノドアダケデス",
+        "proofExpected": "written:そのカードであくのは正面のドアだけです",
+        "proofRecognized": "written:そのカードであくのは正面のドアだけです",
+        "provenance": {
+          "comparison": "exact transforms only; no edit-distance acceptance",
+          "cmudict": "1.1.3",
+          "fugashi": "1.5.2",
+          "unidic": "1.1.0",
+          "pykakasi": "2.3.0",
+          "normalizer": "normalize",
+          "phonemeOverride": false,
+          "articlePolicyEnabled": true,
+          "ruleFileSha256": "6ac8fe0766f5011bb9b6c38070e567530873afbc9e5fb0f5a180611ac7b71d11",
+          "normalizerFileSha256": "14cf1ff96a1aa15ce3bdf874cf18d8f50ba2d6fc946b12e66073f2ac82f2e3da",
+          "sourceTextSha256": "4910042f188a9762bf3a25c1fac92beb059cc1a184f101d5ac550c61ca8b2c86"
+        },
+        "readingTrace": {
+          "expected": [
+            {
+              "surface": "その",
+              "reading": "ソノ",
+              "normalized": "ソノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "カード",
+              "reading": "カード",
+              "normalized": "カアド",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "で",
+              "reading": "デ",
+              "normalized": "デ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "あく",
+              "reading": "アク",
+              "normalized": "アク",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "は",
+              "reading": "ワ",
+              "normalized": "ワ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "正面",
+              "reading": "ショーメン",
+              "normalized": "ショオメン",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ドア",
+              "reading": "ドア",
+              "normalized": "ドア",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "だけ",
+              "reading": "ダケ",
+              "normalized": "ダケ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "です",
+              "reading": "デス",
+              "normalized": "デス",
+              "method": "unidic-pron"
+            }
+          ],
+          "recognized": [
+            {
+              "surface": "その",
+              "reading": "ソノ",
+              "normalized": "ソノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "カード",
+              "reading": "カード",
+              "normalized": "カアド",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "で",
+              "reading": "デ",
+              "normalized": "デ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "あく",
+              "reading": "アク",
+              "normalized": "アク",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "は",
+              "reading": "ワ",
+              "normalized": "ワ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "正面",
+              "reading": "ショーメン",
+              "normalized": "ショオメン",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ドア",
+              "reading": "ドア",
+              "normalized": "ドア",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "だけ",
+              "reading": "ダケ",
+              "normalized": "ダケ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "です",
+              "reading": "デス",
+              "normalized": "デス",
+              "method": "unidic-pron"
+            }
+          ]
+        },
+        "audioSha256": "12c6041a8de68d059a513da5a11fc538d5ee0a83c6f15dbb3ac6dc3b8b35cc31"
+      }
     },
     "p2-118/options/1/0": {
       "key": "p2-118/options/1/0",
@@ -1493,103 +1754,103 @@
     },
     "p2-011/audio/0": {
       "key": "p2-011/audio/0",
-      "src": "./audio/generated/ja/jf_alpha/383a0e390e54a5ef5f6486ae7e159ef5.m4a",
-      "sha256": "45c4edecbaea55f8dd9b6dd6f901adad2d15315f1b1bb061b311b2940793eae4",
+      "src": "./audio/generated/ja/jf_alpha/d55bf3f4d5b7d8e48da1441dc4f034d2.m4a",
+      "sha256": "cbce41703540cfbb2a8d3a011a46c4c09e6a839987a12d7f47937ed7133abc2e",
       "voiceId": "jf_alpha",
-      "fingerprint": "52c0b17050fe710f870f3b0a78e381a72fc4594694d9d4f1dc861dc19420934f",
+      "fingerprint": "576eae556823c7b37c3c3235afd38d691a8f913b516d38851e9a59101d0b0445",
       "expected": "6時以降も開いているのはどの入り口ですか。",
-      "spoken": "ろくじ以降も開いているのはどの入り口ですか。",
-      "recognized": "6時以降も開いているのはどの入り口ですか。",
+      "spoken": "ろくじ以降もあいているのはどの入り口ですか。",
+      "recognized": "6時以降も開いているのはどの入り口ですか?",
       "segments": [
         {
-          "start": 0.09593750000000156,
-          "end": 0.2759375000000013,
+          "start": -0.010749999999998039,
+          "end": 0.2692500000000013,
           "text": "6",
-          "probability": 0.8555021286010742
+          "probability": 0.7375377416610718
         },
         {
-          "start": 0.2759375000000013,
-          "end": 0.5359375000000028,
+          "start": 0.2692500000000013,
+          "end": 0.5292500000000011,
           "text": "時",
-          "probability": 0.994806706905365
+          "probability": 0.9601311087608337
         },
         {
-          "start": 0.5359375000000028,
-          "end": 0.6759375000000016,
+          "start": 0.5292500000000011,
+          "end": 0.6692500000000017,
           "text": "以",
-          "probability": 0.9959612488746643
+          "probability": 0.9949108958244324
         },
         {
-          "start": 0.6759375000000016,
-          "end": 0.7959375000000026,
+          "start": 0.6692500000000017,
+          "end": 0.7892500000000009,
           "text": "降",
-          "probability": 0.9878082871437073
+          "probability": 0.9940940737724304
         },
         {
-          "start": 0.7959375000000026,
-          "end": 1.0159375000000015,
+          "start": 0.7892500000000009,
+          "end": 1.0092500000000015,
           "text": "も",
-          "probability": 0.9916029572486877
+          "probability": 0.9827675223350525
         },
         {
-          "start": 1.0159375000000015,
-          "end": 1.1759375000000016,
+          "start": 1.0092500000000015,
+          "end": 1.1692500000000017,
           "text": "開",
-          "probability": 0.9549022316932678
+          "probability": 0.6748074293136597
         },
         {
-          "start": 1.1759375000000016,
-          "end": 1.4559375000000028,
+          "start": 1.1692500000000017,
+          "end": 1.3292500000000018,
           "text": "いて",
-          "probability": 0.9986543655395508
+          "probability": 0.9992343187332153
         },
         {
-          "start": 1.4559375000000028,
-          "end": 1.655937500000002,
+          "start": 1.3292500000000018,
+          "end": 1.529250000000001,
           "text": "いる",
-          "probability": 0.9979089498519897
+          "probability": 0.9982557892799377
         },
         {
-          "start": 1.655937500000002,
-          "end": 1.9159375000000018,
+          "start": 1.529250000000001,
+          "end": 1.7692500000000013,
           "text": "のは",
-          "probability": 0.9952042102813721
+          "probability": 0.99204021692276
         },
         {
-          "start": 1.9159375000000018,
-          "end": 2.0959375000000016,
+          "start": 1.7692500000000013,
+          "end": 1.9292500000000015,
           "text": "ど",
-          "probability": 0.9783771634101868
+          "probability": 0.8901386857032776
         },
         {
-          "start": 2.0959375000000016,
-          "end": 2.2559375000000017,
+          "start": 1.9292500000000015,
+          "end": 2.109250000000001,
           "text": "の",
-          "probability": 0.9987621307373047
+          "probability": 0.9987624883651733
         },
         {
-          "start": 2.2559375000000017,
-          "end": 2.3759375000000027,
+          "start": 2.109250000000001,
+          "end": 2.209250000000001,
           "text": "入",
-          "probability": 0.9673891067504883
+          "probability": 0.9520965814590454
         },
         {
-          "start": 2.3759375000000027,
-          "end": 2.4359375000000014,
+          "start": 2.209250000000001,
+          "end": 2.2692500000000013,
           "text": "り",
-          "probability": 0.9428045153617859
+          "probability": 0.8797501921653748
         },
         {
-          "start": 2.4359375000000014,
-          "end": 2.575937500000002,
+          "start": 2.2692500000000013,
+          "end": 2.4292500000000015,
           "text": "口",
-          "probability": 0.9990459084510803
+          "probability": 0.9995136260986328
         },
         {
-          "start": 2.575937500000002,
-          "end": 2.9359375000000014,
-          "text": "ですか。",
-          "probability": 0.9879040122032166
+          "start": 2.4292500000000015,
+          "end": 2.8092500000000022,
+          "text": "ですか?",
+          "probability": 0.9828423857688904
         }
       ],
       "recognitionMethod": "batch-beam1",
@@ -1617,20 +1878,211 @@
       "singleFileVerification": false,
       "recognitionAttempts": 1,
       "screening": {
-        "batchId": "bfa6f529e22345a6236fc7e686742213023bbe65190e693efc4d8be3d7ff0b4f",
-        "evidence": "./data/audio/audit-batches/bfa6f529e22345a6236fc7e686742213023bbe65190e693efc4d8be3d7ff0b4f.json",
-        "offset": 13.424062499999998,
-        "end": 16.624062499999997,
+        "batchId": "b0e30a01a3868ee621a9bd11c8efa23a8caa53b47d4ae5f68cad49b60a113f37",
+        "evidence": "./data/audio/audit-batches/b0e30a01a3868ee621a9bd11c8efa23a8caa53b47d4ae5f68cad49b60a113f37.json",
+        "offset": 11.330749999999998,
+        "end": 14.402749999999997,
         "boundaryStable": true,
         "boundaryReasons": [],
-        "recognized": "6時以降も開いているのはどの入り口ですか。",
+        "recognized": "6時以降も開いているのはどの入り口ですか?",
         "normalizedExact": true
       },
       "status": "matched",
       "metric": "CER",
       "errorRate": 0.0,
       "phonemeErrorRate": null,
-      "differences": []
+      "differences": [],
+      "comparison": {
+        "equivalent": true,
+        "ruleVersion": "strict-audio-equivalence-1",
+        "language": "ja",
+        "expectedSpoken": "ろくじ以降もあいているのはどの入り口ですか。",
+        "recognized": "6時以降も開いているのはどの入り口ですか?",
+        "reasons": [
+          "author-number-and-input-normalization",
+          "exact-normalized-japanese-text"
+        ],
+        "normalizedExpected": "ロクジイコオモアイテイルノワドノイリグチデスカ",
+        "normalizedRecognized": "ロクジイコオモアイテイルノワドノイリグチデスカ",
+        "proofExpected": "written:ろくじ以降もあいているのはどの入り口ですか",
+        "proofRecognized": "written:ろくじ以降もあいているのはどの入り口ですか",
+        "provenance": {
+          "comparison": "exact transforms only; no edit-distance acceptance",
+          "cmudict": "1.1.3",
+          "fugashi": "1.5.2",
+          "unidic": "1.1.0",
+          "pykakasi": "2.3.0",
+          "normalizer": "normalize",
+          "phonemeOverride": false,
+          "articlePolicyEnabled": true,
+          "ruleFileSha256": "6ac8fe0766f5011bb9b6c38070e567530873afbc9e5fb0f5a180611ac7b71d11",
+          "normalizerFileSha256": "14cf1ff96a1aa15ce3bdf874cf18d8f50ba2d6fc946b12e66073f2ac82f2e3da",
+          "sourceTextSha256": "a9b3c1d0311d34c68855713cc5011e98d8759cc4b293a714c39766d2e7873460"
+        },
+        "readingTrace": {
+          "expected": [
+            {
+              "surface": "ろく",
+              "reading": "ロク",
+              "normalized": "ロク",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "じ",
+              "reading": "ジ",
+              "normalized": "ジ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "以降",
+              "reading": "イコー",
+              "normalized": "イコオ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "も",
+              "reading": "モ",
+              "normalized": "モ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "あい",
+              "reading": "アイ",
+              "normalized": "アイ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "て",
+              "reading": "テ",
+              "normalized": "テ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "いる",
+              "reading": "イル",
+              "normalized": "イル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "は",
+              "reading": "ワ",
+              "normalized": "ワ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "どの",
+              "reading": "ドノ",
+              "normalized": "ドノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "入り口",
+              "reading": "イリグチ",
+              "normalized": "イリグチ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "です",
+              "reading": "デス",
+              "normalized": "デス",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "か",
+              "reading": "カ",
+              "normalized": "カ",
+              "method": "unidic-pron"
+            }
+          ],
+          "recognized": [
+            {
+              "surface": "ろく",
+              "reading": "ロク",
+              "normalized": "ロク",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "じ",
+              "reading": "ジ",
+              "normalized": "ジ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "以降",
+              "reading": "イコー",
+              "normalized": "イコオ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "も",
+              "reading": "モ",
+              "normalized": "モ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "あい",
+              "reading": "アイ",
+              "normalized": "アイ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "て",
+              "reading": "テ",
+              "normalized": "テ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "いる",
+              "reading": "イル",
+              "normalized": "イル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "は",
+              "reading": "ワ",
+              "normalized": "ワ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "どの",
+              "reading": "ドノ",
+              "normalized": "ドノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "入り口",
+              "reading": "イリグチ",
+              "normalized": "イリグチ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "です",
+              "reading": "デス",
+              "normalized": "デス",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "か",
+              "reading": "カ",
+              "normalized": "カ",
+              "method": "unidic-pron"
+            }
+          ]
+        },
+        "audioSha256": "cbce41703540cfbb2a8d3a011a46c4c09e6a839987a12d7f47937ed7133abc2e"
+      }
     },
     "p2-012/audio/0": {
       "key": "p2-012/audio/0",
@@ -2735,23 +3187,58 @@
     },
     "p2-018/options/1/0": {
       "key": "p2-018/options/1/0",
-      "src": "./audio/generated/ja/jf_alpha/3574e3a02609cb41fe1820f88b67c2a8.m4a",
-      "sha256": "b780be837c4b924d5cad983eec0370c55a6b74a23cc9a0ab7d5545d749742959",
+      "src": "./audio/generated/ja/jf_alpha/9de5a0e1677d629f923e434965c0aa6a.m4a",
+      "sha256": "cf5eecf81540b42b931d10d229e9ecfb7529d82d1c29ae3ceca3fb131a649f07",
       "voiceId": "jf_alpha",
-      "fingerprint": "41945df9fa1f8b57c242c9f2aa39545e50e5f7958eb09b20335be9e48a089875",
+      "fingerprint": "4452aacf780a5d3ce6f4ef49e61958ac9a85c43f9d05b40df7047f04e11e1718",
       "expected": "期間は6か月です。",
-      "spoken": "期間は六か月です。",
-      "recognized": "期間は6ヶ月です",
+      "spoken": "期間はろっかげつです。",
+      "recognized": "期間は6か月です。",
       "segments": [
         {
-          "start": 0.0,
-          "end": 2.0,
-          "text": "期間は6ヶ月です",
-          "avgLogprob": -0.30766270377419214,
-          "noSpeechProb": 0.017062664031982422
+          "start": 0.07725000000000293,
+          "end": 0.19725000000000215,
+          "text": "期",
+          "probability": 0.7584277391433716
+        },
+        {
+          "start": 0.19725000000000215,
+          "end": 0.3972500000000032,
+          "text": "間",
+          "probability": 0.9977013468742371
+        },
+        {
+          "start": 0.3972500000000032,
+          "end": 0.5772500000000029,
+          "text": "は",
+          "probability": 0.6922681927680969
+        },
+        {
+          "start": 0.5772500000000029,
+          "end": 0.7172500000000035,
+          "text": "6",
+          "probability": 0.9350919723510742
+        },
+        {
+          "start": 0.7172500000000035,
+          "end": 0.8772500000000036,
+          "text": "か",
+          "probability": 0.48348987102508545
+        },
+        {
+          "start": 0.8772500000000036,
+          "end": 1.0772500000000012,
+          "text": "月",
+          "probability": 0.9999045133590698
+        },
+        {
+          "start": 1.0772500000000012,
+          "end": 1.3572500000000023,
+          "text": "です。",
+          "probability": 0.9986218214035034
         }
       ],
-      "recognitionMethod": "individual-beam5",
+      "recognitionMethod": "batch-beam1",
       "recognitionGeneration": {
         "model": "whisper-small",
         "modelSha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
@@ -2762,35 +3249,129 @@
           "ctranslate2": "4.9.0",
           "av": "16.0.1"
         },
-        "beamSize": 5,
+        "beamSize": 1,
         "conditionOnPreviousText": false,
         "prompt": null,
-        "vadFilter": false
+        "vadFilter": false,
+        "wordTimestamps": true,
+        "batchSeconds": 24,
+        "leadingPadSeconds": 0.4,
+        "gapSeconds": 0.6,
+        "boundaryToleranceSeconds": 0.12,
+        "assignment": "word-midpoint-in-actual-file-offset; strict-exact-v1"
       },
-      "singleFileVerification": true,
+      "singleFileVerification": false,
+      "recognitionAttempts": 1,
       "screening": {
-        "batchId": "a91e4c96ef14d9f91ebddca2b9507bc95040ae08861b1aa3b02c6207485a3003",
-        "evidence": "./data/audio/audit-batches/a91e4c96ef14d9f91ebddca2b9507bc95040ae08861b1aa3b02c6207485a3003.json",
-        "offset": 19.786812500000003,
-        "end": 21.408187500000004,
-        "boundaryStable": false,
-        "boundaryReasons": [
-          "word-in-padding"
-        ],
-        "recognized": "間は6ヶ月です",
-        "normalizedExact": false
+        "batchId": "b0e30a01a3868ee621a9bd11c8efa23a8caa53b47d4ae5f68cad49b60a113f37",
+        "evidence": "./data/audio/audit-batches/b0e30a01a3868ee621a9bd11c8efa23a8caa53b47d4ae5f68cad49b60a113f37.json",
+        "offset": 15.002749999999997,
+        "end": 16.581437499999996,
+        "boundaryStable": true,
+        "boundaryReasons": [],
+        "recognized": "期間は6か月です。",
+        "normalizedExact": true
       },
       "status": "matched",
       "metric": "CER",
-      "errorRate": 0.125,
-      "phonemeErrorRate": 0.0,
-      "differences": [
-        {
-          "operation": "replace",
-          "expected": "か",
-          "recognized": "ヶ"
-        }
-      ]
+      "errorRate": 0.0,
+      "phonemeErrorRate": null,
+      "differences": [],
+      "comparison": {
+        "equivalent": true,
+        "ruleVersion": "strict-audio-equivalence-1",
+        "language": "ja",
+        "expectedSpoken": "期間はろっかげつです。",
+        "recognized": "期間は6か月です。",
+        "reasons": [
+          "author-number-and-input-normalization",
+          "exact-normalized-japanese-text"
+        ],
+        "normalizedExpected": "キカンハロッカゲツデス",
+        "normalizedRecognized": "キカンハロッカゲツデス",
+        "proofExpected": "written:期間はろっかげつです",
+        "proofRecognized": "written:期間はろっかげつです",
+        "provenance": {
+          "comparison": "exact transforms only; no edit-distance acceptance",
+          "cmudict": "1.1.3",
+          "fugashi": "1.5.2",
+          "unidic": "1.1.0",
+          "pykakasi": "2.3.0",
+          "normalizer": "normalize",
+          "phonemeOverride": false,
+          "articlePolicyEnabled": true,
+          "ruleFileSha256": "6ac8fe0766f5011bb9b6c38070e567530873afbc9e5fb0f5a180611ac7b71d11",
+          "normalizerFileSha256": "14cf1ff96a1aa15ce3bdf874cf18d8f50ba2d6fc946b12e66073f2ac82f2e3da",
+          "sourceTextSha256": "5fc7f7a75dff5a441a1b24c3a922e2322bae9a470c4819796c8ea3254107e1e1"
+        },
+        "readingTrace": {
+          "expected": [
+            {
+              "surface": "期間",
+              "reading": "キカン",
+              "normalized": "キカン",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "はろっ",
+              "reading": "ハロッ",
+              "normalized": "ハロッ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "か",
+              "reading": "カ",
+              "normalized": "カ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "げつ",
+              "reading": "ゲツ",
+              "normalized": "ゲツ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "です",
+              "reading": "デス",
+              "normalized": "デス",
+              "method": "unidic-pron"
+            }
+          ],
+          "recognized": [
+            {
+              "surface": "期間",
+              "reading": "キカン",
+              "normalized": "キカン",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "はろっ",
+              "reading": "ハロッ",
+              "normalized": "ハロッ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "か",
+              "reading": "カ",
+              "normalized": "カ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "げつ",
+              "reading": "ゲツ",
+              "normalized": "ゲツ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "です",
+              "reading": "デス",
+              "normalized": "デス",
+              "method": "unidic-pron"
+            }
+          ]
+        },
+        "audioSha256": "cf5eecf81540b42b931d10d229e9ecfb7529d82d1c29ae3ceca3fb131a649f07"
+      }
     },
     "p2-019/audio/0": {
       "key": "p2-019/audio/0",
@@ -10979,145 +11560,145 @@
     },
     "p2-047/audio/0": {
       "key": "p2-047/audio/0",
-      "src": "./audio/generated/ja/jf_alpha/1473fe8d1cc675e1cd0ca189acac132f.m4a",
-      "sha256": "8bd98d639ce21a0ba379af5f1821487bb14ca15372e00456bb0cc6ebea0f1708",
+      "src": "./audio/generated/ja/jf_alpha/f64658bbf3e89f274c3e0896e1277de9.m4a",
+      "sha256": "2edd655866db2b22e32855027f78b7e4e8fc9f4c9b2d87cf77c12f045789f459",
       "voiceId": "jf_alpha",
-      "fingerprint": "6375bba34a431b00af6083bef6d994ec79cb8a627fa690debdb33e00f0e0bb5a",
+      "fingerprint": "a4bc17136d26703884feb87ee559c075dae12cec75b7307d6a9d0c97747e021f",
       "expected": "もう1週間あれば、発売日について本当に違いが出るのでしょうか。",
-      "spoken": "もう一週間あれば、発売日について本当に違いが出るのでしょうか。",
-      "recognized": "もう1週間あれば発売日について本当に違いが出るのでしょうか。",
+      "spoken": "もういっしゅうかんあれば、はつばいびについて本当に違いが出るのでしょうか。",
+      "recognized": "もう1週間あれば発売日について本当に違いが出るのでしょうか?",
       "segments": [
         {
-          "start": 0.05325000000000024,
-          "end": 0.2532500000000013,
+          "start": 0.05856250000000074,
+          "end": 0.2585625000000036,
           "text": "もう",
-          "probability": 0.9642934799194336
+          "probability": 0.9649460315704346
         },
         {
-          "start": 0.2532500000000013,
-          "end": 0.5332500000000007,
+          "start": 0.2585625000000036,
+          "end": 0.5185625000000016,
           "text": "1",
-          "probability": 0.8146960139274597
+          "probability": 0.6990395784378052
         },
         {
-          "start": 0.5332500000000007,
-          "end": 0.7532500000000013,
+          "start": 0.5185625000000016,
+          "end": 0.7185625000000009,
           "text": "週",
-          "probability": 0.9797807931900024
+          "probability": 0.9948699474334717
         },
         {
-          "start": 0.7532500000000013,
-          "end": 0.9932500000000015,
+          "start": 0.7185625000000009,
+          "end": 0.9385625000000033,
           "text": "間",
-          "probability": 0.9976715445518494
+          "probability": 0.9992237091064453
         },
         {
-          "start": 0.9932500000000015,
-          "end": 1.2132500000000004,
+          "start": 0.9385625000000033,
+          "end": 1.1585625000000022,
           "text": "あれ",
-          "probability": 0.9679820537567139
+          "probability": 0.9817700982093811
         },
         {
-          "start": 1.2132500000000004,
-          "end": 1.39325,
+          "start": 1.1585625000000022,
+          "end": 1.3385625000000019,
           "text": "ば",
-          "probability": 0.999292254447937
+          "probability": 0.9994440674781799
         },
         {
-          "start": 1.39325,
-          "end": 1.6132500000000007,
+          "start": 1.3385625000000019,
+          "end": 1.5585625000000007,
           "text": "発",
-          "probability": 0.9161145687103271
+          "probability": 0.9497154951095581
         },
         {
-          "start": 1.6132500000000007,
-          "end": 1.853250000000001,
+          "start": 1.5585625000000007,
+          "end": 1.7785625000000032,
           "text": "売",
-          "probability": 0.9982859194278717
+          "probability": 0.9963985681533813
         },
         {
-          "start": 1.853250000000001,
-          "end": 2.0332500000000007,
+          "start": 1.7785625000000032,
+          "end": 1.9585625000000029,
           "text": "日",
-          "probability": 0.7902414202690125
+          "probability": 0.9976563453674316
         },
         {
-          "start": 2.0332500000000007,
-          "end": 2.1532500000000017,
+          "start": 1.9585625000000029,
+          "end": 2.078562500000004,
           "text": "に",
-          "probability": 0.9981535077095032
+          "probability": 0.9965381622314453
         },
         {
-          "start": 2.1532500000000017,
-          "end": 2.353250000000001,
+          "start": 2.078562500000004,
+          "end": 2.2585625000000036,
           "text": "つ",
-          "probability": 0.9829519391059875
+          "probability": 0.9922662377357483
         },
         {
-          "start": 2.353250000000001,
-          "end": 2.5332500000000007,
+          "start": 2.2585625000000036,
+          "end": 2.4185625000000037,
           "text": "いて",
-          "probability": 0.9993641972541809
+          "probability": 0.999546229839325
         },
         {
-          "start": 2.5332500000000007,
-          "end": 2.7732500000000027,
+          "start": 2.4185625000000037,
+          "end": 2.6785625000000017,
           "text": "本当",
-          "probability": 0.8389408588409424
+          "probability": 0.847880482673645
         },
         {
-          "start": 2.7732500000000027,
-          "end": 3.07325,
+          "start": 2.6785625000000017,
+          "end": 2.958562500000003,
           "text": "に",
-          "probability": 0.9995286464691162
+          "probability": 0.9995761513710022
         },
         {
-          "start": 3.07325,
-          "end": 3.2732500000000027,
+          "start": 2.958562500000003,
+          "end": 3.158562500000002,
           "text": "違",
-          "probability": 0.9652270674705505
+          "probability": 0.9605847597122192
         },
         {
-          "start": 3.2732500000000027,
-          "end": 3.4332499999999992,
+          "start": 3.158562500000002,
+          "end": 3.338562500000002,
           "text": "い",
-          "probability": 0.9983623623847961
+          "probability": 0.9986577033996582
         },
         {
-          "start": 3.4332499999999992,
-          "end": 3.5532500000000002,
+          "start": 3.338562500000002,
+          "end": 3.458562500000003,
           "text": "が",
-          "probability": 0.9974693059921265
+          "probability": 0.9968216419219971
         },
         {
-          "start": 3.5532500000000002,
-          "end": 3.693250000000001,
+          "start": 3.458562500000003,
+          "end": 3.578562500000004,
           "text": "出",
-          "probability": 0.9557026028633118
+          "probability": 0.9540050029754639
         },
         {
-          "start": 3.693250000000001,
-          "end": 3.813250000000002,
+          "start": 3.578562500000004,
+          "end": 3.718562500000001,
           "text": "る",
-          "probability": 0.9997392296791077
+          "probability": 0.9996998310089111
         },
         {
-          "start": 3.813250000000002,
-          "end": 3.9932500000000015,
+          "start": 3.718562500000001,
+          "end": 3.8985625000000006,
           "text": "ので",
-          "probability": 0.9931788444519043
+          "probability": 0.9871885180473328
         },
         {
-          "start": 3.9932500000000015,
-          "end": 4.273250000000003,
+          "start": 3.8985625000000006,
+          "end": 4.158562500000002,
           "text": "しょう",
-          "probability": 0.9993649125099182
+          "probability": 0.9994601607322693
         },
         {
-          "start": 4.273250000000003,
-          "end": 4.473250000000002,
-          "text": "か。",
-          "probability": 0.9971464276313782
+          "start": 4.158562500000002,
+          "end": 4.3585625000000014,
+          "text": "か?",
+          "probability": 0.9973118305206299
         }
       ],
       "recognitionMethod": "batch-beam1",
@@ -11143,21 +11724,231 @@
         "assignment": "word-midpoint-in-actual-file-offset; strict-exact-v1"
       },
       "singleFileVerification": false,
+      "recognitionAttempts": 1,
       "screening": {
-        "batchId": "f54cb1c558b2cf7871a80089f9c9edc3af33764d00eccb565c9847de211be8a9",
-        "evidence": "./data/audio/audit-batches/f54cb1c558b2cf7871a80089f9c9edc3af33764d00eccb565c9847de211be8a9.json",
-        "offset": 14.146749999999999,
-        "end": 18.754749999999998,
+        "batchId": "b0e30a01a3868ee621a9bd11c8efa23a8caa53b47d4ae5f68cad49b60a113f37",
+        "evidence": "./data/audio/audit-batches/b0e30a01a3868ee621a9bd11c8efa23a8caa53b47d4ae5f68cad49b60a113f37.json",
+        "offset": 17.181437499999998,
+        "end": 21.704124999999998,
         "boundaryStable": true,
         "boundaryReasons": [],
-        "recognized": "もう1週間あれば発売日について本当に違いが出るのでしょうか。",
+        "recognized": "もう1週間あれば発売日について本当に違いが出るのでしょうか?",
         "normalizedExact": true
       },
       "status": "matched",
       "metric": "CER",
       "errorRate": 0.0,
       "phonemeErrorRate": null,
-      "differences": []
+      "differences": [],
+      "comparison": {
+        "equivalent": true,
+        "ruleVersion": "strict-audio-equivalence-1",
+        "language": "ja",
+        "expectedSpoken": "もういっしゅうかんあれば、はつばいびについて本当に違いが出るのでしょうか。",
+        "recognized": "もう1週間あれば発売日について本当に違いが出るのでしょうか?",
+        "reasons": [
+          "author-number-and-input-normalization",
+          "exact-normalized-japanese-text"
+        ],
+        "normalizedExpected": "モオイッシュウカンアレバハツバイビニツイテホントニチガイガデルノデショオカ",
+        "normalizedRecognized": "モオイッシュウカンアレバハツバイビニツイテホントニチガイガデルノデショオカ",
+        "proofExpected": "written:もういっしゅうかんあればはつばいびについて本当に違いが出るのでしょうか",
+        "proofRecognized": "written:もういっしゅうかんあればはつばいびについて本当に違いが出るのでしょうか",
+        "provenance": {
+          "comparison": "exact transforms only; no edit-distance acceptance",
+          "cmudict": "1.1.3",
+          "fugashi": "1.5.2",
+          "unidic": "1.1.0",
+          "pykakasi": "2.3.0",
+          "normalizer": "normalize",
+          "phonemeOverride": false,
+          "articlePolicyEnabled": true,
+          "ruleFileSha256": "6ac8fe0766f5011bb9b6c38070e567530873afbc9e5fb0f5a180611ac7b71d11",
+          "normalizerFileSha256": "14cf1ff96a1aa15ce3bdf874cf18d8f50ba2d6fc946b12e66073f2ac82f2e3da",
+          "sourceTextSha256": "5fdbb7f43089fbc25a13b0030f88f7632ed0aa0beaf8c1c39561c007a30672d8"
+        },
+        "readingTrace": {
+          "expected": [
+            {
+              "surface": "もう",
+              "reading": "モー",
+              "normalized": "モオ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "いっ",
+              "reading": "イッ",
+              "normalized": "イッ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "しゅうかん",
+              "reading": "シューカン",
+              "normalized": "シュウカン",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "あれ",
+              "reading": "アレ",
+              "normalized": "アレ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ば",
+              "reading": "バ",
+              "normalized": "バ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "はつばい",
+              "reading": "ハツバイ",
+              "normalized": "ハツバイ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "び",
+              "reading": "ビ",
+              "normalized": "ビ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "に",
+              "reading": "ニ",
+              "normalized": "ニ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "つい",
+              "reading": "ツイ",
+              "normalized": "ツイ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "て",
+              "reading": "テ",
+              "normalized": "テ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "本当",
+              "reading": "ホント",
+              "normalized": "ホント",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "に",
+              "reading": "ニ",
+              "normalized": "ニ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "違い",
+              "reading": "チガイ",
+              "normalized": "チガイ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "が",
+              "reading": "ガ",
+              "normalized": "ガ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "出る",
+              "reading": "デル",
+              "normalized": "デル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "でしょう",
+              "reading": "デショー",
+              "normalized": "デショオ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "か",
+              "reading": "カ",
+              "normalized": "カ",
+              "method": "unidic-pron"
+            }
+          ],
+          "recognized": [
+            {
+              "surface": "もう",
+              "reading": "モー",
+              "normalized": "モオ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "いっし",
+              "reading": "イッシ",
+              "normalized": "イッシ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ゅうかんあればはつばいびについて",
+              "reading": "ゅうかんあればはつばいびについて",
+              "normalized": "ュウカンアレバハツバイビニツイテ",
+              "method": "literal-kana"
+            },
+            {
+              "surface": "本当",
+              "reading": "ホント",
+              "normalized": "ホント",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "に",
+              "reading": "ニ",
+              "normalized": "ニ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "違い",
+              "reading": "チガイ",
+              "normalized": "チガイ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "が",
+              "reading": "ガ",
+              "normalized": "ガ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "出る",
+              "reading": "デル",
+              "normalized": "デル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "でしょう",
+              "reading": "デショー",
+              "normalized": "デショオ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "か",
+              "reading": "カ",
+              "normalized": "カ",
+              "method": "unidic-pron"
+            }
+          ]
+        },
+        "audioSha256": "2edd655866db2b22e32855027f78b7e4e8fc9f4c9b2d87cf77c12f045789f459"
+      }
     },
     "p2-047/options/0/0": {
       "key": "p2-047/options/0/0",
@@ -11218,20 +12009,20 @@
     },
     "p2-047/options/1/0": {
       "key": "p2-047/options/1/0",
-      "src": "./audio/generated/ja/jf_alpha/f36aa3058b6cce383dae2611973f5d92.m4a",
-      "sha256": "dae8f6d63e43097584b494738e63f25e0fcc7fdf8b895ae82dd932e10e24b1ae",
+      "src": "./audio/generated/ja/jf_alpha/bc6334308bbd2f986cb58e257c36d74b.m4a",
+      "sha256": "b1cb1d6c5b53743b471f59a67ff7843e239b24b4316d370fa7e0968fb328ce0f",
       "voiceId": "jf_alpha",
-      "fingerprint": "639c924acbcb5d5b310d5f4d19035b113c2bf22115d5566c8922f0e4d3fba6dc",
+      "fingerprint": "56d1f9e6eb682041b132e4e69dbe6dce0c554c7062fd059b76f086da0fa8e96f",
       "expected": "発売イベントは展示会場で丸1週間開催されました。",
-      "spoken": "発売イベントは展示会場で丸一週間開催されました。",
-      "recognized": "発売イベントは展示会場でまる1週間開催されました",
+      "spoken": "発売イベントは展示会場で丸いっしゅうかん開催されました。",
+      "recognized": "発売イベントは展示会場でまる一週間開催されました",
       "segments": [
         {
           "start": 0.0,
-          "end": 4.24,
-          "text": "発売イベントは展示会場でまる1週間開催されました",
-          "avgLogprob": -0.22382433884418929,
-          "noSpeechProb": 0.0021405129227787256
+          "end": 4.16,
+          "text": "発売イベントは展示会場でまる一週間開催されました",
+          "avgLogprob": -0.20299672793883544,
+          "noSpeechProb": 0.0024366211146116257
         }
       ],
       "recognitionMethod": "individual-beam5",
@@ -11251,29 +12042,233 @@
         "vadFilter": false
       },
       "singleFileVerification": true,
+      "recognitionAttempts": 1,
       "screening": {
-        "batchId": "7c6310df1184efd4822dec30b2cde9773db918138ff110d55af87acb2b7e8749",
-        "evidence": "./data/audio/audit-batches/7c6310df1184efd4822dec30b2cde9773db918138ff110d55af87acb2b7e8749.json",
+        "batchId": "44764c49863a6d191bf6087f4bb681ee53fabd24567d21c179d156cf795ab4e0",
+        "evidence": "./data/audio/audit-batches/44764c49863a6d191bf6087f4bb681ee53fabd24567d21c179d156cf795ab4e0.json",
         "offset": 0.4,
-        "end": 4.752000000000001,
+        "end": 4.7093750000000005,
         "boundaryStable": false,
         "boundaryReasons": [
           "word-in-padding"
         ],
-        "recognized": "売イベントは展示会場で丸一週間開催されました。",
+        "recognized": "売イベントは展示会場でまる一週間開催されました。",
         "normalizedExact": false
       },
       "status": "matched",
       "metric": "CER",
-      "errorRate": 0.087,
-      "phonemeErrorRate": 0.0,
+      "errorRate": 0.0741,
+      "phonemeErrorRate": 0.0179,
       "differences": [
         {
           "operation": "replace",
           "expected": "丸",
           "recognized": "ま る"
         }
-      ]
+      ],
+      "comparison": {
+        "equivalent": true,
+        "ruleVersion": "strict-audio-equivalence-1",
+        "language": "ja",
+        "expectedSpoken": "発売イベントは展示会場で丸いっしゅうかん開催されました。",
+        "recognized": "発売イベントは展示会場でまる一週間開催されました",
+        "reasons": [
+          "author-number-and-input-normalization",
+          "exact-japanese-reading"
+        ],
+        "normalizedExpected": "ハツバイイベントワテンジカイジョオデマルイッシュウカンカイサイサレマシタ",
+        "normalizedRecognized": "ハツバイイベントワテンジカイジョオデマルイッシュウカンカイサイサレマシタ",
+        "proofExpected": "ハツバイイベントワテンジカイジョオデマルイッシュウカンカイサイサレマシタ",
+        "proofRecognized": "ハツバイイベントワテンジカイジョオデマルイッシュウカンカイサイサレマシタ",
+        "provenance": {
+          "comparison": "exact transforms only; no edit-distance acceptance",
+          "cmudict": "1.1.3",
+          "fugashi": "1.5.2",
+          "unidic": "1.1.0",
+          "pykakasi": "2.3.0",
+          "normalizer": "normalize",
+          "phonemeOverride": false,
+          "articlePolicyEnabled": true,
+          "ruleFileSha256": "6ac8fe0766f5011bb9b6c38070e567530873afbc9e5fb0f5a180611ac7b71d11",
+          "normalizerFileSha256": "14cf1ff96a1aa15ce3bdf874cf18d8f50ba2d6fc946b12e66073f2ac82f2e3da",
+          "sourceTextSha256": "9da7200caf85390f5e4815317e2b96662e0039e560978966c031d64ea2148dcc"
+        },
+        "readingTrace": {
+          "expected": [
+            {
+              "surface": "発売",
+              "reading": "ハツバイ",
+              "normalized": "ハツバイ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "イベント",
+              "reading": "イベント",
+              "normalized": "イベント",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "は",
+              "reading": "ワ",
+              "normalized": "ワ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "展示",
+              "reading": "テンジ",
+              "normalized": "テンジ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "会場",
+              "reading": "カイジョー",
+              "normalized": "カイジョオ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "で",
+              "reading": "デ",
+              "normalized": "デ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "丸",
+              "reading": "マル",
+              "normalized": "マル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "いっ",
+              "reading": "イッ",
+              "normalized": "イッ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "しゅうかん",
+              "reading": "シューカン",
+              "normalized": "シュウカン",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "開催",
+              "reading": "カイサイ",
+              "normalized": "カイサイ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "さ",
+              "reading": "サ",
+              "normalized": "サ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "れ",
+              "reading": "レ",
+              "normalized": "レ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "まし",
+              "reading": "マシ",
+              "normalized": "マシ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "た",
+              "reading": "タ",
+              "normalized": "タ",
+              "method": "unidic-pron"
+            }
+          ],
+          "recognized": [
+            {
+              "surface": "発売",
+              "reading": "ハツバイ",
+              "normalized": "ハツバイ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "イベント",
+              "reading": "イベント",
+              "normalized": "イベント",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "は",
+              "reading": "ワ",
+              "normalized": "ワ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "展示",
+              "reading": "テンジ",
+              "normalized": "テンジ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "会場",
+              "reading": "カイジョー",
+              "normalized": "カイジョオ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "で",
+              "reading": "デ",
+              "normalized": "デ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "まるい",
+              "reading": "マルイ",
+              "normalized": "マルイ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "っ",
+              "reading": "っ",
+              "normalized": "ッ",
+              "method": "literal-kana"
+            },
+            {
+              "surface": "しゅうかん",
+              "reading": "シューカン",
+              "normalized": "シュウカン",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "開催",
+              "reading": "カイサイ",
+              "normalized": "カイサイ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "さ",
+              "reading": "サ",
+              "normalized": "サ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "れ",
+              "reading": "レ",
+              "normalized": "レ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "まし",
+              "reading": "マシ",
+              "normalized": "マシ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "た",
+              "reading": "タ",
+              "normalized": "タ",
+              "method": "unidic-pron"
+            }
+          ]
+        },
+        "audioSha256": "b1cb1d6c5b53743b471f59a67ff7843e239b24b4316d370fa7e0968fb328ce0f"
+      }
     },
     "p2-047/options/2/0": {
       "key": "p2-047/options/2/0",
@@ -14087,26 +15082,26 @@
     },
     "p2-056/options/1/0": {
       "key": "p2-056/options/1/0",
-      "src": "./audio/generated/ja/jf_alpha/0b59c093453204094c258de2417dfd62.m4a",
-      "sha256": "576f4bf780a67efd70b38fd56b852ea86e50c4cdd148dda8f5f82b257e37bf41",
+      "src": "./audio/generated/ja/jf_alpha/f1796550dad19b21eb97d766222e1d96.m4a",
+      "sha256": "0e16f1b750b86b0fc9416c3e9d3016988de6743de0f86c5f7cb3df41285b5bb4",
       "voiceId": "jf_alpha",
-      "fingerprint": "f806b826aafabd11adf888b506600654aeee73b6e67782cb6c36b33a28369b3f",
+      "fingerprint": "bda74c3de4a476e2b019cb47b4b61434112495e6541c8658b2c41df29b890a1f",
       "expected": "部屋には椅子が6脚あります。",
-      "spoken": "部屋には椅子が六脚あります。",
-      "recognized": "部屋には椅子が6客あります",
+      "spoken": "部屋には椅子がろっきゃくあります。",
+      "recognized": "部屋には椅子が6脚あります。",
       "segments": [
         {
           "start": 0.0,
-          "end": 2.0,
-          "text": "部屋には椅子が6客あります",
-          "avgLogprob": -0.24980286615235464,
-          "noSpeechProb": 0.00564256077632308
+          "end": 1.82,
+          "text": "部屋には椅子が6脚あります。",
+          "avgLogprob": -0.16211239155381918,
+          "noSpeechProb": 3.437420270299696e-12
         }
       ],
       "recognitionMethod": "individual-beam5",
       "recognitionGeneration": {
-        "model": "whisper-small",
-        "modelSha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+        "model": "whisper-large-v3-turbo",
+        "modelSha256": "e76620f83d5f5b69efd3d87e3dc180c1bd21df9fbebacfd4335e5e1efcc018da",
         "device": "cpu",
         "computeType": "int8",
         "packages": {
@@ -14120,27 +15115,155 @@
         "vadFilter": false
       },
       "singleFileVerification": true,
-      "screening": {
-        "batchId": "198cd207b74d9cb8151fe352e20f134fc282ebeb542ba67dc0bbf50352b49fd0",
-        "evidence": "./data/audio/audit-batches/198cd207b74d9cb8151fe352e20f134fc282ebeb542ba67dc0bbf50352b49fd0.json",
-        "offset": 4.032062499999999,
-        "end": 6.1654374999999995,
-        "boundaryStable": true,
-        "boundaryReasons": [],
-        "recognized": "部屋には椅子が6客あります。",
-        "normalizedExact": false
-      },
+      "recognitionAttempts": 1,
       "status": "matched",
       "metric": "CER",
-      "errorRate": 0.0769,
+      "errorRate": 0.0,
       "phonemeErrorRate": 0.0,
-      "differences": [
-        {
-          "operation": "replace",
-          "expected": "脚",
-          "recognized": "客"
-        }
-      ]
+      "differences": [],
+      "comparison": {
+        "equivalent": true,
+        "ruleVersion": "strict-audio-equivalence-1",
+        "language": "ja",
+        "expectedSpoken": "部屋には椅子がろっきゃくあります。",
+        "recognized": "部屋には椅子が6脚あります。",
+        "reasons": [
+          "author-number-and-input-normalization",
+          "exact-normalized-japanese-text"
+        ],
+        "normalizedExpected": "ヘヤニワイスガロッキャクアリマス",
+        "normalizedRecognized": "ヘヤニワイスガロッキャクアリマス",
+        "proofExpected": "written:部屋には椅子がろっきゃくあります",
+        "proofRecognized": "written:部屋には椅子がろっきゃくあります",
+        "provenance": {
+          "comparison": "exact transforms only; no edit-distance acceptance",
+          "cmudict": "1.1.3",
+          "fugashi": "1.5.2",
+          "unidic": "1.1.0",
+          "pykakasi": "2.3.0",
+          "normalizer": "normalize",
+          "phonemeOverride": false,
+          "articlePolicyEnabled": true,
+          "ruleFileSha256": "6ac8fe0766f5011bb9b6c38070e567530873afbc9e5fb0f5a180611ac7b71d11",
+          "normalizerFileSha256": "14cf1ff96a1aa15ce3bdf874cf18d8f50ba2d6fc946b12e66073f2ac82f2e3da",
+          "sourceTextSha256": "a75cb2e88e3b2ab049efd8fc17dca3974a0f34389240fe3b81d481c34d35357b"
+        },
+        "readingTrace": {
+          "expected": [
+            {
+              "surface": "部屋",
+              "reading": "ヘヤ",
+              "normalized": "ヘヤ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "に",
+              "reading": "ニ",
+              "normalized": "ニ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "は",
+              "reading": "ワ",
+              "normalized": "ワ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "椅子",
+              "reading": "イス",
+              "normalized": "イス",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "が",
+              "reading": "ガ",
+              "normalized": "ガ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ろっ",
+              "reading": "ロッ",
+              "normalized": "ロッ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "きゃく",
+              "reading": "キャク",
+              "normalized": "キャク",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "あり",
+              "reading": "アリ",
+              "normalized": "アリ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ます",
+              "reading": "マス",
+              "normalized": "マス",
+              "method": "unidic-pron"
+            }
+          ],
+          "recognized": [
+            {
+              "surface": "部屋",
+              "reading": "ヘヤ",
+              "normalized": "ヘヤ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "に",
+              "reading": "ニ",
+              "normalized": "ニ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "は",
+              "reading": "ワ",
+              "normalized": "ワ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "椅子",
+              "reading": "イス",
+              "normalized": "イス",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "が",
+              "reading": "ガ",
+              "normalized": "ガ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ろっ",
+              "reading": "ロッ",
+              "normalized": "ロッ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "きゃく",
+              "reading": "キャク",
+              "normalized": "キャク",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "あり",
+              "reading": "アリ",
+              "normalized": "アリ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ます",
+              "reading": "マス",
+              "normalized": "マス",
+              "method": "unidic-pron"
+            }
+          ]
+        },
+        "audioSha256": "0e16f1b750b86b0fc9416c3e9d3016988de6743de0f86c5f7cb3df41285b5bb4"
+      }
     },
     "p2-056/options/2/0": {
       "key": "p2-056/options/2/0",
@@ -15862,20 +16985,20 @@
     },
     "p2-062/options/1/0": {
       "key": "p2-062/options/1/0",
-      "src": "./audio/generated/ja/jf_alpha/33f70adc665dc0064952527c5f94a555.m4a",
-      "sha256": "cb2ca9dc01b45b033a9dad1a3b3247bf260750da15a979c71e5065659953b293",
+      "src": "./audio/generated/ja/jf_alpha/06722b392d7931adb905ea2e1d7c562c.m4a",
+      "sha256": "01d1b4c151bf4e16dcde42853748b159ad016c23fab39ac4089ca03cfee1dc3b",
       "voiceId": "jf_alpha",
-      "fingerprint": "b788a855dde9b05519615d8e577aad1ba74a9656cf0f7f86861c9c66fae3f838",
+      "fingerprint": "4811509355ac6093b2bc5e8f2be89ad74b7ced6bc1433988c8d757d7db70a83c",
       "expected": "領収書に購入日が記載されています。",
-      "spoken": "領収書に購入日が記載されています。",
-      "recognized": "領収書に購入費が記載されています",
+      "spoken": "領収書にこうにゅうびが記載されています。",
+      "recognized": "領収書に購入日が記載されています",
       "segments": [
         {
           "start": 0.0,
           "end": 4.5600000000000005,
-          "text": "領収書に購入費が記載されています",
-          "avgLogprob": -0.2275056354701519,
-          "noSpeechProb": 0.0157997515052557
+          "text": "領収書に購入日が記載されています",
+          "avgLogprob": -0.24404501765966416,
+          "noSpeechProb": 0.028288790956139565
         }
       ],
       "recognitionMethod": "individual-beam5",
@@ -15895,27 +17018,213 @@
         "vadFilter": false
       },
       "singleFileVerification": true,
+      "recognitionAttempts": 1,
       "screening": {
-        "batchId": "c1cd7d6a31dbbd39b1459ac969e41255a840c54812f475163cf928ae98c3d6af",
-        "evidence": "./data/audio/audit-batches/c1cd7d6a31dbbd39b1459ac969e41255a840c54812f475163cf928ae98c3d6af.json",
-        "offset": 8.813374999999999,
-        "end": 11.6720625,
+        "batchId": "44764c49863a6d191bf6087f4bb681ee53fabd24567d21c179d156cf795ab4e0",
+        "evidence": "./data/audio/audit-batches/44764c49863a6d191bf6087f4bb681ee53fabd24567d21c179d156cf795ab4e0.json",
+        "offset": 8.04275,
+        "end": 10.9014375,
         "boundaryStable": true,
         "boundaryReasons": [],
-        "recognized": "両収書に購入費が記載されています。",
+        "recognized": "両収書に購入日が記載されています。",
         "normalizedExact": false
       },
       "status": "matched",
       "metric": "CER",
-      "errorRate": 0.0625,
+      "errorRate": 0.0,
       "phonemeErrorRate": 0.0,
-      "differences": [
-        {
-          "operation": "replace",
-          "expected": "日",
-          "recognized": "費"
-        }
-      ]
+      "differences": [],
+      "comparison": {
+        "equivalent": true,
+        "ruleVersion": "strict-audio-equivalence-1",
+        "language": "ja",
+        "expectedSpoken": "領収書にこうにゅうびが記載されています。",
+        "recognized": "領収書に購入日が記載されています",
+        "reasons": [
+          "author-number-and-input-normalization",
+          "exact-normalized-japanese-text"
+        ],
+        "normalizedExpected": "リョオシュウショニコオニュウビガキサイサレテイマス",
+        "normalizedRecognized": "リョオシュウショニコオニュウビガキサイサレテイマス",
+        "proofExpected": "written:領収書にこうにゅうびが記載されています",
+        "proofRecognized": "written:領収書にこうにゅうびが記載されています",
+        "provenance": {
+          "comparison": "exact transforms only; no edit-distance acceptance",
+          "cmudict": "1.1.3",
+          "fugashi": "1.5.2",
+          "unidic": "1.1.0",
+          "pykakasi": "2.3.0",
+          "normalizer": "normalize",
+          "phonemeOverride": false,
+          "articlePolicyEnabled": true,
+          "ruleFileSha256": "6ac8fe0766f5011bb9b6c38070e567530873afbc9e5fb0f5a180611ac7b71d11",
+          "normalizerFileSha256": "14cf1ff96a1aa15ce3bdf874cf18d8f50ba2d6fc946b12e66073f2ac82f2e3da",
+          "sourceTextSha256": "3e43efb3d390b9bea36e0184315c079ec208af76b3347e5a20b4a819a71319c3"
+        },
+        "readingTrace": {
+          "expected": [
+            {
+              "surface": "領収",
+              "reading": "リョーシュー",
+              "normalized": "リョオシュウ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "書",
+              "reading": "ショ",
+              "normalized": "ショ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "に",
+              "reading": "ニ",
+              "normalized": "ニ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "こう",
+              "reading": "コー",
+              "normalized": "コオ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "にゅう",
+              "reading": "ニュー",
+              "normalized": "ニュウ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "び",
+              "reading": "ビ",
+              "normalized": "ビ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "が",
+              "reading": "ガ",
+              "normalized": "ガ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "記載",
+              "reading": "キサイ",
+              "normalized": "キサイ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "さ",
+              "reading": "サ",
+              "normalized": "サ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "れ",
+              "reading": "レ",
+              "normalized": "レ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "て",
+              "reading": "テ",
+              "normalized": "テ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "い",
+              "reading": "イ",
+              "normalized": "イ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ます",
+              "reading": "マス",
+              "normalized": "マス",
+              "method": "unidic-pron"
+            }
+          ],
+          "recognized": [
+            {
+              "surface": "領収",
+              "reading": "リョーシュー",
+              "normalized": "リョオシュウ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "書",
+              "reading": "ショ",
+              "normalized": "ショ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "に",
+              "reading": "ニ",
+              "normalized": "ニ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "こう",
+              "reading": "コー",
+              "normalized": "コオ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "にゅう",
+              "reading": "ニュー",
+              "normalized": "ニュウ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "び",
+              "reading": "ビ",
+              "normalized": "ビ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "が",
+              "reading": "ガ",
+              "normalized": "ガ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "記載",
+              "reading": "キサイ",
+              "normalized": "キサイ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "さ",
+              "reading": "サ",
+              "normalized": "サ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "れ",
+              "reading": "レ",
+              "normalized": "レ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "て",
+              "reading": "テ",
+              "normalized": "テ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "い",
+              "reading": "イ",
+              "normalized": "イ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ます",
+              "reading": "マス",
+              "normalized": "マス",
+              "method": "unidic-pron"
+            }
+          ]
+        },
+        "audioSha256": "01d1b4c151bf4e16dcde42853748b159ad016c23fab39ac4089ca03cfee1dc3b"
+      }
     },
     "p2-063/audio/0": {
       "key": "p2-063/audio/0",
@@ -27554,23 +28863,118 @@
     },
     "p2-102/options/0/0": {
       "key": "p2-102/options/0/0",
-      "src": "./audio/generated/ja/jf_alpha/1901cc475ab843fb83178ef4b69060da.m4a",
-      "sha256": "d7ef1c6c7f612f827c43ca650b0968e6a2ad8cc93ec12279ae0fe7b85af2e318",
+      "src": "./audio/generated/ja/jf_alpha/071566a717ad5c660250affcb5763f16.m4a",
+      "sha256": "4a112a67a47bb25dd1fee58c7cbcd000e1520a9bee2a1038096654e292584473",
       "voiceId": "jf_alpha",
-      "fingerprint": "579e862b46e99b2c794d6197d90a63e49b6306d705594505efc46b00ba22bd0a",
+      "fingerprint": "6914b16a0f9a2c8fa0923136e6c6df4b73534c8d68a301d73c440d1c7c025b95",
       "expected": "そのパン屋では誕生日用のろうそくを売っています。",
-      "spoken": "そのパン屋では誕生日用のろうそくを売っています。",
-      "recognized": "そのパン屋では誕生日用のろうそくを売っています",
+      "spoken": "そのパン屋ではたんじょうび用のろうそくを売っています。",
+      "recognized": "そのパン屋では、誕生日用のろうそくを売っています。",
       "segments": [
         {
-          "start": 0.0,
-          "end": 5.42,
-          "text": "そのパン屋では誕生日用のろうそくを売っています",
-          "avgLogprob": -0.2308954998202946,
-          "noSpeechProb": 0.004625510424375534
+          "start": 0.03987500000000033,
+          "end": 0.2998750000000001,
+          "text": "その",
+          "probability": 0.9740272164344788
+        },
+        {
+          "start": 0.2998750000000001,
+          "end": 0.5398750000000003,
+          "text": "パ",
+          "probability": 0.9465904831886292
+        },
+        {
+          "start": 0.5398750000000003,
+          "end": 0.639875,
+          "text": "ン",
+          "probability": 0.9629241228103638
+        },
+        {
+          "start": 0.639875,
+          "end": 0.7398749999999996,
+          "text": "屋",
+          "probability": 0.9892451167106628
+        },
+        {
+          "start": 0.7398749999999996,
+          "end": 0.9798749999999998,
+          "text": "では、",
+          "probability": 0.9884597063064575
+        },
+        {
+          "start": 1.3198750000000015,
+          "end": 1.4798750000000016,
+          "text": "誕",
+          "probability": 0.9656662344932556
+        },
+        {
+          "start": 1.4798750000000016,
+          "end": 1.6998750000000005,
+          "text": "生",
+          "probability": 0.9879773259162903
+        },
+        {
+          "start": 1.6998750000000005,
+          "end": 1.8798750000000002,
+          "text": "日",
+          "probability": 0.9961601495742798
+        },
+        {
+          "start": 1.8798750000000002,
+          "end": 2.059875,
+          "text": "用",
+          "probability": 0.9746403694152832
+        },
+        {
+          "start": 2.059875,
+          "end": 2.1998750000000005,
+          "text": "の",
+          "probability": 0.998111367225647
+        },
+        {
+          "start": 2.1998750000000005,
+          "end": 2.379875,
+          "text": "ろう",
+          "probability": 0.4452000558376312
+        },
+        {
+          "start": 2.379875,
+          "end": 2.5798749999999995,
+          "text": "そ",
+          "probability": 0.859103262424469
+        },
+        {
+          "start": 2.5798749999999995,
+          "end": 2.719875,
+          "text": "く",
+          "probability": 0.9629865884780884
+        },
+        {
+          "start": 2.719875,
+          "end": 2.839875000000001,
+          "text": "を",
+          "probability": 0.9972456693649292
+        },
+        {
+          "start": 2.839875000000001,
+          "end": 2.9198749999999993,
+          "text": "売",
+          "probability": 0.9368103742599487
+        },
+        {
+          "start": 2.9198749999999993,
+          "end": 3.099874999999999,
+          "text": "って",
+          "probability": 0.997413694858551
+        },
+        {
+          "start": 3.099874999999999,
+          "end": 3.3598750000000006,
+          "text": "います。",
+          "probability": 0.9890860319137573
         }
       ],
-      "recognitionMethod": "individual-beam5",
+      "recognitionMethod": "batch-beam1",
       "recognitionGeneration": {
         "model": "whisper-small",
         "modelSha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
@@ -27581,28 +28985,249 @@
           "ctranslate2": "4.9.0",
           "av": "16.0.1"
         },
-        "beamSize": 5,
+        "beamSize": 1,
         "conditionOnPreviousText": false,
         "prompt": null,
-        "vadFilter": false
+        "vadFilter": false,
+        "wordTimestamps": true,
+        "batchSeconds": 24,
+        "leadingPadSeconds": 0.4,
+        "gapSeconds": 0.6,
+        "boundaryToleranceSeconds": 0.12,
+        "assignment": "word-midpoint-in-actual-file-offset; strict-exact-v1"
       },
-      "singleFileVerification": true,
+      "singleFileVerification": false,
       "recognitionAttempts": 1,
       "screening": {
-        "batchId": "6c8c0091eadffd7cae20d017e74984a69e060e5a18604d33e8dfbc0f59e7ca80",
-        "evidence": "./data/audio/audit-batches/6c8c0091eadffd7cae20d017e74984a69e060e5a18604d33e8dfbc0f59e7ca80.json",
-        "offset": 17.1388125,
-        "end": 20.8935,
+        "batchId": "44764c49863a6d191bf6087f4bb681ee53fabd24567d21c179d156cf795ab4e0",
+        "evidence": "./data/audio/audit-batches/44764c49863a6d191bf6087f4bb681ee53fabd24567d21c179d156cf795ab4e0.json",
+        "offset": 14.960125,
+        "end": 18.5868125,
         "boundaryStable": true,
         "boundaryReasons": [],
-        "recognized": "そのパン屋では、単上日用のろうそくを売っています。",
-        "normalizedExact": false
+        "recognized": "そのパン屋では、誕生日用のろうそくを売っています。",
+        "normalizedExact": true
       },
       "status": "matched",
       "metric": "CER",
       "errorRate": 0.0,
-      "phonemeErrorRate": 0.0,
-      "differences": []
+      "phonemeErrorRate": null,
+      "differences": [],
+      "comparison": {
+        "equivalent": true,
+        "ruleVersion": "strict-audio-equivalence-1",
+        "language": "ja",
+        "expectedSpoken": "そのパン屋ではたんじょうび用のろうそくを売っています。",
+        "recognized": "そのパン屋では、誕生日用のろうそくを売っています。",
+        "reasons": [
+          "author-number-and-input-normalization",
+          "exact-normalized-japanese-text"
+        ],
+        "normalizedExpected": "ソノパンヤデワタンジョオビヨオノロオソクオウッテイマス",
+        "normalizedRecognized": "ソノパンヤデワタンジョオビヨオノロオソクオウッテイマス",
+        "proofExpected": "written:そのパン屋ではたんじょうび用のろうそくを売っています",
+        "proofRecognized": "written:そのパン屋ではたんじょうび用のろうそくを売っています",
+        "provenance": {
+          "comparison": "exact transforms only; no edit-distance acceptance",
+          "cmudict": "1.1.3",
+          "fugashi": "1.5.2",
+          "unidic": "1.1.0",
+          "pykakasi": "2.3.0",
+          "normalizer": "normalize",
+          "phonemeOverride": false,
+          "articlePolicyEnabled": true,
+          "ruleFileSha256": "6ac8fe0766f5011bb9b6c38070e567530873afbc9e5fb0f5a180611ac7b71d11",
+          "normalizerFileSha256": "14cf1ff96a1aa15ce3bdf874cf18d8f50ba2d6fc946b12e66073f2ac82f2e3da",
+          "sourceTextSha256": "dcddbc51e3b82a35db09c5b59bb5c866048bceb778bccc7ab526ec8e33140705"
+        },
+        "readingTrace": {
+          "expected": [
+            {
+              "surface": "その",
+              "reading": "ソノ",
+              "normalized": "ソノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "パン",
+              "reading": "パン",
+              "normalized": "パン",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "屋",
+              "reading": "ヤ",
+              "normalized": "ヤ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "で",
+              "reading": "デ",
+              "normalized": "デ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "は",
+              "reading": "ワ",
+              "normalized": "ワ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "たんじょう",
+              "reading": "タンジョー",
+              "normalized": "タンジョオ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "び",
+              "reading": "ビ",
+              "normalized": "ビ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "用",
+              "reading": "ヨー",
+              "normalized": "ヨオ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ろうそく",
+              "reading": "ローソク",
+              "normalized": "ロオソク",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "を",
+              "reading": "オ",
+              "normalized": "オ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "売っ",
+              "reading": "ウッ",
+              "normalized": "ウッ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "て",
+              "reading": "テ",
+              "normalized": "テ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "い",
+              "reading": "イ",
+              "normalized": "イ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ます",
+              "reading": "マス",
+              "normalized": "マス",
+              "method": "unidic-pron"
+            }
+          ],
+          "recognized": [
+            {
+              "surface": "その",
+              "reading": "ソノ",
+              "normalized": "ソノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "パン",
+              "reading": "パン",
+              "normalized": "パン",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "屋",
+              "reading": "ヤ",
+              "normalized": "ヤ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "で",
+              "reading": "デ",
+              "normalized": "デ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "は",
+              "reading": "ワ",
+              "normalized": "ワ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "たんじょう",
+              "reading": "タンジョー",
+              "normalized": "タンジョオ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "び",
+              "reading": "ビ",
+              "normalized": "ビ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "用",
+              "reading": "ヨー",
+              "normalized": "ヨオ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ろうそく",
+              "reading": "ローソク",
+              "normalized": "ロオソク",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "を",
+              "reading": "オ",
+              "normalized": "オ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "売っ",
+              "reading": "ウッ",
+              "normalized": "ウッ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "て",
+              "reading": "テ",
+              "normalized": "テ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "い",
+              "reading": "イ",
+              "normalized": "イ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ます",
+              "reading": "マス",
+              "normalized": "マス",
+              "method": "unidic-pron"
+            }
+          ]
+        },
+        "audioSha256": "4a112a67a47bb25dd1fee58c7cbcd000e1520a9bee2a1038096654e292584473"
+      }
     },
     "p2-102/options/1/0": {
       "key": "p2-102/options/1/0",
@@ -30853,7 +32478,7 @@
       "voiceId": "jf_alpha",
       "fingerprint": "a5b9bc2506f8f055f4089a59789ff4257787ec4c05ff42a0e448ee90351fb67c",
       "expected": "今のところ、一度も紙を裏返す必要がありませんでした。",
-      "spoken": "今のところ、一度も紙を裏返す必要がありませんでした。",
+      "spoken": "今のところ、いちども紙を裏返す必要がありませんでした。",
       "recognized": "今のところ一度も神を裏返す必要がありませんでした",
       "segments": [
         {
@@ -30882,19 +32507,9 @@
       },
       "singleFileVerification": true,
       "recognitionAttempts": 1,
-      "screening": {
-        "batchId": "192570f9cc9a7f3576694ba40106b3f8b4be9924e2d810e9260bda599ec2d35f",
-        "evidence": "./data/audio/audit-batches/192570f9cc9a7f3576694ba40106b3f8b4be9924e2d810e9260bda599ec2d35f.json",
-        "offset": 3.7306875,
-        "end": 7.6986875,
-        "boundaryStable": true,
-        "boundaryReasons": [],
-        "recognized": "今のところ一度も神を裏返す必要がありませんでした。",
-        "normalizedExact": false
-      },
       "status": "matched",
       "metric": "CER",
-      "errorRate": 0.0417,
+      "errorRate": 0.04,
       "phonemeErrorRate": 0.0,
       "differences": [
         {
@@ -30902,7 +32517,234 @@
           "expected": "紙",
           "recognized": "神"
         }
-      ]
+      ],
+      "comparison": {
+        "equivalent": true,
+        "ruleVersion": "strict-audio-equivalence-1",
+        "language": "ja",
+        "expectedSpoken": "今のところ、いちども紙を裏返す必要がありませんでした。",
+        "recognized": "今のところ一度も神を裏返す必要がありませんでした",
+        "reasons": [
+          "author-number-and-input-normalization",
+          "exact-japanese-reading"
+        ],
+        "normalizedExpected": "イマノトコロイチドモカミオウラガエスヒツヨオガアリマセンデシタ",
+        "normalizedRecognized": "イマノトコロイチドモカミオウラガエスヒツヨオガアリマセンデシタ",
+        "proofExpected": "イマノトコロイチドモカミオウラガエスヒツヨオガアリマセンデシタ",
+        "proofRecognized": "イマノトコロイチドモカミオウラガエスヒツヨオガアリマセンデシタ",
+        "provenance": {
+          "comparison": "exact transforms only; no edit-distance acceptance",
+          "cmudict": "1.1.3",
+          "fugashi": "1.5.2",
+          "unidic": "1.1.0",
+          "pykakasi": "2.3.0",
+          "normalizer": "normalize",
+          "phonemeOverride": false,
+          "articlePolicyEnabled": true,
+          "ruleFileSha256": "6ac8fe0766f5011bb9b6c38070e567530873afbc9e5fb0f5a180611ac7b71d11",
+          "normalizerFileSha256": "14cf1ff96a1aa15ce3bdf874cf18d8f50ba2d6fc946b12e66073f2ac82f2e3da",
+          "sourceTextSha256": "fa60559d735e589dc5aeff56a02463e11108e86a7ca5d7b6d13192e742679b43"
+        },
+        "readingTrace": {
+          "expected": [
+            {
+              "surface": "今",
+              "reading": "イマ",
+              "normalized": "イマ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ところ",
+              "reading": "トコロ",
+              "normalized": "トコロ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "いち",
+              "reading": "イチ",
+              "normalized": "イチ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ど",
+              "reading": "ド",
+              "normalized": "ド",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "も",
+              "reading": "モ",
+              "normalized": "モ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "紙",
+              "reading": "カミ",
+              "normalized": "カミ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "を",
+              "reading": "オ",
+              "normalized": "オ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "裏返す",
+              "reading": "ウラガエス",
+              "normalized": "ウラガエス",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "必要",
+              "reading": "ヒツヨー",
+              "normalized": "ヒツヨオ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "が",
+              "reading": "ガ",
+              "normalized": "ガ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "あり",
+              "reading": "アリ",
+              "normalized": "アリ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ませ",
+              "reading": "マセ",
+              "normalized": "マセ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ん",
+              "reading": "ン",
+              "normalized": "ン",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "でし",
+              "reading": "デシ",
+              "normalized": "デシ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "た",
+              "reading": "タ",
+              "normalized": "タ",
+              "method": "unidic-pron"
+            }
+          ],
+          "recognized": [
+            {
+              "surface": "今",
+              "reading": "イマ",
+              "normalized": "イマ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ところ",
+              "reading": "トコロ",
+              "normalized": "トコロ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "いち",
+              "reading": "イチ",
+              "normalized": "イチ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ど",
+              "reading": "ド",
+              "normalized": "ド",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "も",
+              "reading": "モ",
+              "normalized": "モ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "神",
+              "reading": "カミ",
+              "normalized": "カミ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "を",
+              "reading": "オ",
+              "normalized": "オ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "裏返す",
+              "reading": "ウラガエス",
+              "normalized": "ウラガエス",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "必要",
+              "reading": "ヒツヨー",
+              "normalized": "ヒツヨオ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "が",
+              "reading": "ガ",
+              "normalized": "ガ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "あり",
+              "reading": "アリ",
+              "normalized": "アリ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ませ",
+              "reading": "マセ",
+              "normalized": "マセ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ん",
+              "reading": "ン",
+              "normalized": "ン",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "でし",
+              "reading": "デシ",
+              "normalized": "デシ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "た",
+              "reading": "タ",
+              "normalized": "タ",
+              "method": "unidic-pron"
+            }
+          ]
+        },
+        "audioSha256": "acce8bab98b008e6d043756726a402366da0a6b77e7beb7283baebd670c13baa"
+      }
     },
     "p2-115/options/0/0": {
       "key": "p2-115/options/0/0",
@@ -33014,20 +34856,20 @@
     },
     "p2-124/audio/0": {
       "key": "p2-124/audio/0",
-      "src": "./audio/generated/ja/jf_alpha/d3f000d051b1bdd3700a4687579f4df6.m4a",
-      "sha256": "5c1f8721ddf87884c9930a1e0c24db1403d55e2334194d4c7adcf69d57ee6dab",
+      "src": "./audio/generated/ja/jf_alpha/f16eccad3e2115eb919432acd6497433.m4a",
+      "sha256": "e5a1a8d1f91e3b7eabfd7bfd89f08e79fe31f1f37b580195274f4e5af01e6dbb",
       "voiceId": "jf_alpha",
-      "fingerprint": "b133e521ac0149935c7b8e9024410ea22137047558e3be945aa97c434de81495",
+      "fingerprint": "03e3b4666c6cf1bb0b19791e83478d47604e104c4c02c897015f2e7c195dd1e9",
       "expected": "照会番号の欄には何を入力すればよいですか。",
-      "spoken": "照会番号の欄には何を入力すればよいですか。",
+      "spoken": "照会番号の欄にはなにを入力すればよいですか。",
       "recognized": "紹介番号の欄には何を入力すればよいですか",
       "segments": [
         {
           "start": 0.0,
-          "end": 5.44,
+          "end": 5.5,
           "text": "紹介番号の欄には何を入力すればよいですか",
-          "avgLogprob": -0.28044345833006357,
-          "noSpeechProb": 0.0008823099196888506
+          "avgLogprob": -0.2570030235108875,
+          "noSpeechProb": 0.0014984570443630219
         }
       ],
       "recognitionMethod": "individual-beam5",
@@ -33049,18 +34891,18 @@
       "singleFileVerification": true,
       "recognitionAttempts": 1,
       "screening": {
-        "batchId": "fdbb30051a869e7a8677b7c4de047623f091ec378b08bb7c0c5592f34c6e78af",
-        "evidence": "./data/audio/audit-batches/fdbb30051a869e7a8677b7c4de047623f091ec378b08bb7c0c5592f34c6e78af.json",
-        "offset": 15.685437499999999,
-        "end": 19.482812499999998,
+        "batchId": "44764c49863a6d191bf6087f4bb681ee53fabd24567d21c179d156cf795ab4e0",
+        "evidence": "./data/audio/audit-batches/44764c49863a6d191bf6087f4bb681ee53fabd24567d21c179d156cf795ab4e0.json",
+        "offset": 19.186812500000002,
+        "end": 22.9841875,
         "boundaryStable": true,
         "boundaryReasons": [],
-        "recognized": "紹介番号の欄には何を入力すればよいですか。",
+        "recognized": "紹介番号の欄には、何を入力すればよいですか。",
         "normalizedExact": false
       },
       "status": "matched",
       "metric": "CER",
-      "errorRate": 0.1,
+      "errorRate": 0.0952,
       "phonemeErrorRate": 0.0,
       "differences": [
         {
@@ -33068,7 +34910,210 @@
           "expected": "照 会",
           "recognized": "紹 介"
         }
-      ]
+      ],
+      "comparison": {
+        "equivalent": true,
+        "ruleVersion": "strict-audio-equivalence-1",
+        "language": "ja",
+        "expectedSpoken": "照会番号の欄にはなにを入力すればよいですか。",
+        "recognized": "紹介番号の欄には何を入力すればよいですか",
+        "reasons": [
+          "author-number-and-input-normalization",
+          "exact-japanese-reading"
+        ],
+        "normalizedExpected": "ショオカイバンゴオノランニワナニオニュウリョクスレバヨイデスカ",
+        "normalizedRecognized": "ショオカイバンゴオノランニワナニオニュウリョクスレバヨイデスカ",
+        "proofExpected": "ショオカイバンゴオノランニワナニオニュウリョクスレバヨイデスカ",
+        "proofRecognized": "ショオカイバンゴオノランニワナニオニュウリョクスレバヨイデスカ",
+        "provenance": {
+          "comparison": "exact transforms only; no edit-distance acceptance",
+          "cmudict": "1.1.3",
+          "fugashi": "1.5.2",
+          "unidic": "1.1.0",
+          "pykakasi": "2.3.0",
+          "normalizer": "normalize",
+          "phonemeOverride": false,
+          "articlePolicyEnabled": true,
+          "ruleFileSha256": "6ac8fe0766f5011bb9b6c38070e567530873afbc9e5fb0f5a180611ac7b71d11",
+          "normalizerFileSha256": "14cf1ff96a1aa15ce3bdf874cf18d8f50ba2d6fc946b12e66073f2ac82f2e3da",
+          "sourceTextSha256": "33c11dae19c04b25b32c0d607261d29f7114b722e69e97aa0591deafb9efbcce"
+        },
+        "readingTrace": {
+          "expected": [
+            {
+              "surface": "照会",
+              "reading": "ショーカイ",
+              "normalized": "ショオカイ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "番号",
+              "reading": "バンゴー",
+              "normalized": "バンゴオ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "欄",
+              "reading": "ラン",
+              "normalized": "ラン",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "に",
+              "reading": "ニ",
+              "normalized": "ニ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "は",
+              "reading": "ワ",
+              "normalized": "ワ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "なに",
+              "reading": "ナニ",
+              "normalized": "ナニ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "を",
+              "reading": "オ",
+              "normalized": "オ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "入力",
+              "reading": "ニューリョク",
+              "normalized": "ニュウリョク",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "すれ",
+              "reading": "スレ",
+              "normalized": "スレ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ば",
+              "reading": "バ",
+              "normalized": "バ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "よい",
+              "reading": "ヨイ",
+              "normalized": "ヨイ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "です",
+              "reading": "デス",
+              "normalized": "デス",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "か",
+              "reading": "カ",
+              "normalized": "カ",
+              "method": "unidic-pron"
+            }
+          ],
+          "recognized": [
+            {
+              "surface": "紹介",
+              "reading": "ショーカイ",
+              "normalized": "ショオカイ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "番号",
+              "reading": "バンゴー",
+              "normalized": "バンゴオ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "欄",
+              "reading": "ラン",
+              "normalized": "ラン",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "に",
+              "reading": "ニ",
+              "normalized": "ニ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "は",
+              "reading": "ワ",
+              "normalized": "ワ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "なに",
+              "reading": "ナニ",
+              "normalized": "ナニ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "を",
+              "reading": "オ",
+              "normalized": "オ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "入力",
+              "reading": "ニューリョク",
+              "normalized": "ニュウリョク",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "すれ",
+              "reading": "スレ",
+              "normalized": "スレ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ば",
+              "reading": "バ",
+              "normalized": "バ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "よい",
+              "reading": "ヨイ",
+              "normalized": "ヨイ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "です",
+              "reading": "デス",
+              "normalized": "デス",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "か",
+              "reading": "カ",
+              "normalized": "カ",
+              "method": "unidic-pron"
+            }
+          ]
+        },
+        "audioSha256": "e5a1a8d1f91e3b7eabfd7bfd89f08e79fe31f1f37b580195274f4e5af01e6dbb"
+      }
     },
     "p2-124/options/0/0": {
       "key": "p2-124/options/0/0",
@@ -39399,20 +41444,20 @@
     },
     "p2-147/options/0/0": {
       "key": "p2-147/options/0/0",
-      "src": "./audio/generated/ja/jf_alpha/398b249c1870ef73ae09fd8b12ee8e48.m4a",
-      "sha256": "a896b5a37d7ce66d9261c7a9f314adc83a7953e10ec5fdfc7d1eb4c55284795c",
+      "src": "./audio/generated/ja/jf_alpha/9122e4821615339ad5a6186d5dffc948.m4a",
+      "sha256": "5679a5cd4d76f64dbd4aa2df8fb661d63e084797793fe0b9211378e3710176f9",
       "voiceId": "jf_alpha",
-      "fingerprint": "28f07ddba5f6e0eb6c016f63f80685a2b3194756bf16d2c5510438ecb22a3659",
+      "fingerprint": "0f22c562a1dd27884927e2957143fa3148df843b4c7a7f0d5f0aa4aa47240b49",
       "expected": "元の画面は角の近くにひびが入りました。",
-      "spoken": "元の画面は角の近くにひびが入りました。",
+      "spoken": "元の画面はかどの近くにひびが入りました。",
       "recognized": "元の画面は角の近くに日々が入りました。",
       "segments": [
         {
           "start": 0.0,
-          "end": 5.0,
+          "end": 3.4,
           "text": "元の画面は角の近くに日々が入りました。",
-          "avgLogprob": -0.30915375446018417,
-          "noSpeechProb": 0.0036077830009162426
+          "avgLogprob": -0.2735820444006669,
+          "noSpeechProb": 0.00489207124337554
         }
       ],
       "recognitionMethod": "individual-beam5",
@@ -39434,18 +41479,20 @@
       "singleFileVerification": true,
       "recognitionAttempts": 1,
       "screening": {
-        "batchId": "614a9e2b20e199153e669e7b5c9e076cd2acba8dffead75b95b1bdfafb48a64a",
-        "evidence": "./data/audio/audit-batches/614a9e2b20e199153e669e7b5c9e076cd2acba8dffead75b95b1bdfafb48a64a.json",
-        "offset": 9.2800625,
-        "end": 12.608062499999999,
-        "boundaryStable": true,
-        "boundaryReasons": [],
-        "recognized": "元の画面は各の近くに日々が入りました。",
+        "batchId": "5e772f622b74e0adfc0f98982e412c30b82c0a0f3bab75bf44d842b9b06f0f2d",
+        "evidence": "./data/audio/audit-batches/5e772f622b74e0adfc0f98982e412c30b82c0a0f3bab75bf44d842b9b06f0f2d.json",
+        "offset": 0.4,
+        "end": 3.7706874999999997,
+        "boundaryStable": false,
+        "boundaryReasons": [
+          "word-in-padding"
+        ],
+        "recognized": "の画面は角の近くに日々が入りました。",
         "normalizedExact": false
       },
       "status": "matched",
       "metric": "CER",
-      "errorRate": 0.1111,
+      "errorRate": 0.1053,
       "phonemeErrorRate": 0.0,
       "differences": [
         {
@@ -39453,7 +41500,198 @@
           "expected": "ひ び",
           "recognized": "日 々"
         }
-      ]
+      ],
+      "comparison": {
+        "equivalent": true,
+        "ruleVersion": "strict-audio-equivalence-1",
+        "language": "ja",
+        "expectedSpoken": "元の画面はかどの近くにひびが入りました。",
+        "recognized": "元の画面は角の近くに日々が入りました。",
+        "reasons": [
+          "author-number-and-input-normalization",
+          "exact-japanese-reading"
+        ],
+        "normalizedExpected": "モトノガメンワカドノチカクニヒビガハイリマシタ",
+        "normalizedRecognized": "モトノガメンワカドノチカクニヒビガハイリマシタ",
+        "proofExpected": "モトノガメンワカドノチカクニヒビガハイリマシタ",
+        "proofRecognized": "モトノガメンワカドノチカクニヒビガハイリマシタ",
+        "provenance": {
+          "comparison": "exact transforms only; no edit-distance acceptance",
+          "cmudict": "1.1.3",
+          "fugashi": "1.5.2",
+          "unidic": "1.1.0",
+          "pykakasi": "2.3.0",
+          "normalizer": "normalize",
+          "phonemeOverride": false,
+          "articlePolicyEnabled": true,
+          "ruleFileSha256": "6ac8fe0766f5011bb9b6c38070e567530873afbc9e5fb0f5a180611ac7b71d11",
+          "normalizerFileSha256": "14cf1ff96a1aa15ce3bdf874cf18d8f50ba2d6fc946b12e66073f2ac82f2e3da",
+          "sourceTextSha256": "79871b1e10bf87497b0ae44e0819fc76fe448100fe93f5aca8f2e994e758c50a"
+        },
+        "readingTrace": {
+          "expected": [
+            {
+              "surface": "元",
+              "reading": "モト",
+              "normalized": "モト",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "画面",
+              "reading": "ガメン",
+              "normalized": "ガメン",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "は",
+              "reading": "ワ",
+              "normalized": "ワ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "かど",
+              "reading": "カド",
+              "normalized": "カド",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "近く",
+              "reading": "チカク",
+              "normalized": "チカク",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "に",
+              "reading": "ニ",
+              "normalized": "ニ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ひび",
+              "reading": "ヒビ",
+              "normalized": "ヒビ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "が",
+              "reading": "ガ",
+              "normalized": "ガ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "入り",
+              "reading": "ハイリ",
+              "normalized": "ハイリ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "まし",
+              "reading": "マシ",
+              "normalized": "マシ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "た",
+              "reading": "タ",
+              "normalized": "タ",
+              "method": "unidic-pron"
+            }
+          ],
+          "recognized": [
+            {
+              "surface": "元",
+              "reading": "モト",
+              "normalized": "モト",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "画面",
+              "reading": "ガメン",
+              "normalized": "ガメン",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "は",
+              "reading": "ワ",
+              "normalized": "ワ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "かど",
+              "reading": "カド",
+              "normalized": "カド",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "近く",
+              "reading": "チカク",
+              "normalized": "チカク",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "に",
+              "reading": "ニ",
+              "normalized": "ニ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "日々",
+              "reading": "ヒビ",
+              "normalized": "ヒビ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "が",
+              "reading": "ガ",
+              "normalized": "ガ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "入り",
+              "reading": "ハイリ",
+              "normalized": "ハイリ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "まし",
+              "reading": "マシ",
+              "normalized": "マシ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "た",
+              "reading": "タ",
+              "normalized": "タ",
+              "method": "unidic-pron"
+            }
+          ]
+        },
+        "audioSha256": "5679a5cd4d76f64dbd4aa2df8fb661d63e084797793fe0b9211378e3710176f9"
+      }
     },
     "p2-147/options/1/0": {
       "key": "p2-147/options/1/0",
@@ -47086,20 +49324,20 @@
     },
     "p2-176/audio/0": {
       "key": "p2-176/audio/0",
-      "src": "./audio/generated/ja/jf_alpha/348952792c2e272b54aee588785e3ec6.m4a",
-      "sha256": "7f7e747bffc0d06001719d6f42ef139a66ecf3b26cfaa0ef613f59702d146cbb",
+      "src": "./audio/generated/ja/jf_alpha/eae0449ad7cd3882596aa7dda549cc33.m4a",
+      "sha256": "e3bbc71b8fc8b5144a4073f5ac842e58cc9bd8b54c27275f4e2a91286959b482",
       "voiceId": "jf_alpha",
-      "fingerprint": "a27f17a494770c005a2d7456ef1960b8f9e676929040a189d957cd491fd2b4d1",
+      "fingerprint": "db30b9aa411bb7d49dc731f08f93b3db42afc83ab83c3e0ad97c76e865b1aba0",
       "expected": "稼働率の数値が再び丸1か月分になるのはいつですか。",
-      "spoken": "稼働率の数値が再び丸一か月分になるのはいつですか。",
-      "recognized": "稼働率の数値が再びまる1ヶ月分になるのはいつですか",
+      "spoken": "稼働率の数値が再び丸いっかげつ分になるのはいつですか。",
+      "recognized": "稼働率の数値が再び丸いっか月分になるのはいつですか",
       "segments": [
         {
           "start": 0.0,
-          "end": 6.0,
-          "text": "稼働率の数値が再びまる1ヶ月分になるのはいつですか",
-          "avgLogprob": -0.23985421436804313,
-          "noSpeechProb": 0.002548182848840952
+          "end": 6.1000000000000005,
+          "text": "稼働率の数値が再び丸いっか月分になるのはいつですか",
+          "avgLogprob": -0.25773116173567595,
+          "noSpeechProb": 0.0031825327314436436
         }
       ],
       "recognitionMethod": "individual-beam5",
@@ -47120,92 +49358,502 @@
       },
       "singleFileVerification": true,
       "recognitionAttempts": 1,
-      "screening": {
-        "batchId": "82d995bc2f515ae6b26f8140cf902353f84b7bb86352963606d21ccabfddc574",
-        "evidence": "./data/audio/audit-batches/82d995bc2f515ae6b26f8140cf902353f84b7bb86352963606d21ccabfddc574.json",
-        "offset": 0.4,
-        "end": 4.752000000000001,
-        "boundaryStable": false,
-        "boundaryReasons": [
-          "word-in-padding"
-        ],
-        "recognized": "働率の数値が再びまる1ヶ月分になるのはいつですか?",
-        "normalizedExact": false
-      },
       "status": "matched",
       "metric": "CER",
-      "errorRate": 0.125,
+      "errorRate": 0.0769,
+      "phonemeErrorRate": 0.0,
+      "differences": [
+        {
+          "operation": "replace",
+          "expected": "げ つ",
+          "recognized": "月"
+        }
+      ],
+      "comparison": {
+        "equivalent": true,
+        "ruleVersion": "strict-audio-equivalence-1",
+        "language": "ja",
+        "expectedSpoken": "稼働率の数値が再び丸いっかげつ分になるのはいつですか。",
+        "recognized": "稼働率の数値が再び丸いっか月分になるのはいつですか",
+        "reasons": [
+          "exact-japanese-reading"
+        ],
+        "normalizedExpected": "カドオリツノスウチガフタタビマルイッカゲツブンニナルノワイツデスカ",
+        "normalizedRecognized": "カドオリツノスウチガフタタビマルイッカゲツブンニナルノワイツデスカ",
+        "proofExpected": "カドオリツノスウチガフタタビマルイッカゲツブンニナルノワイツデスカ",
+        "proofRecognized": "カドオリツノスウチガフタタビマルイッカゲツブンニナルノワイツデスカ",
+        "provenance": {
+          "comparison": "exact transforms only; no edit-distance acceptance",
+          "cmudict": "1.1.3",
+          "fugashi": "1.5.2",
+          "unidic": "1.1.0",
+          "pykakasi": "2.3.0",
+          "normalizer": "normalize",
+          "phonemeOverride": false,
+          "articlePolicyEnabled": true,
+          "ruleFileSha256": "6ac8fe0766f5011bb9b6c38070e567530873afbc9e5fb0f5a180611ac7b71d11",
+          "normalizerFileSha256": "14cf1ff96a1aa15ce3bdf874cf18d8f50ba2d6fc946b12e66073f2ac82f2e3da",
+          "sourceTextSha256": "d3ec31f5ad1b58bf7c0a3d62f21d53f0969038e132a81473e548964c4502d232"
+        },
+        "readingTrace": {
+          "expected": [
+            {
+              "surface": "稼働",
+              "reading": "カドー",
+              "normalized": "カドオ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "率",
+              "reading": "リツ",
+              "normalized": "リツ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "数値",
+              "reading": "スーチ",
+              "normalized": "スウチ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "が",
+              "reading": "ガ",
+              "normalized": "ガ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "再び",
+              "reading": "フタタビ",
+              "normalized": "フタタビ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "丸",
+              "reading": "マル",
+              "normalized": "マル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "いっ",
+              "reading": "イッ",
+              "normalized": "イッ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "か",
+              "reading": "カ",
+              "normalized": "カ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "げつ",
+              "reading": "ゲツ",
+              "normalized": "ゲツ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "分",
+              "reading": "ブン",
+              "normalized": "ブン",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "に",
+              "reading": "ニ",
+              "normalized": "ニ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "なる",
+              "reading": "ナル",
+              "normalized": "ナル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "は",
+              "reading": "ワ",
+              "normalized": "ワ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "いつ",
+              "reading": "イツ",
+              "normalized": "イツ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "です",
+              "reading": "デス",
+              "normalized": "デス",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "か",
+              "reading": "カ",
+              "normalized": "カ",
+              "method": "unidic-pron"
+            }
+          ],
+          "recognized": [
+            {
+              "surface": "稼働",
+              "reading": "カドー",
+              "normalized": "カドオ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "率",
+              "reading": "リツ",
+              "normalized": "リツ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "数値",
+              "reading": "スーチ",
+              "normalized": "スウチ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "が",
+              "reading": "ガ",
+              "normalized": "ガ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "再び",
+              "reading": "フタタビ",
+              "normalized": "フタタビ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "丸",
+              "reading": "マル",
+              "normalized": "マル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "いっ",
+              "reading": "イッ",
+              "normalized": "イッ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "か月",
+              "reading": "カゲツ",
+              "normalized": "カゲツ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "分",
+              "reading": "ブン",
+              "normalized": "ブン",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "に",
+              "reading": "ニ",
+              "normalized": "ニ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "なる",
+              "reading": "ナル",
+              "normalized": "ナル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "は",
+              "reading": "ワ",
+              "normalized": "ワ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "いつ",
+              "reading": "イツ",
+              "normalized": "イツ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "です",
+              "reading": "デス",
+              "normalized": "デス",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "か",
+              "reading": "カ",
+              "normalized": "カ",
+              "method": "unidic-pron"
+            }
+          ]
+        },
+        "audioSha256": "e3bbc71b8fc8b5144a4073f5ac842e58cc9bd8b54c27275f4e2a91286959b482"
+      },
+      "retryEvidence": "./data/audio/retries.json#ja:part2:p2-176/audio/0"
+    },
+    "p2-176/options/0/0": {
+      "key": "p2-176/options/0/0",
+      "src": "./audio/generated/ja/jf_alpha/5311c8c821e8681ab76b569184a52a3f.m4a",
+      "sha256": "9b4cd3a49c094072acc8c99d0a3ac5fdb4c69f1b9e252f8f8bb8ed340bc8ecea",
+      "voiceId": "jf_alpha",
+      "fingerprint": "375529fa7ef1e23aace8b5c8dd2cdf64ed5ad4461bdd5e1e1926db9da224769a",
+      "expected": "来月が再開後初めての丸1か月になります。",
+      "spoken": "来月が再開後初めての丸いっかげつになります。",
+      "recognized": "来月が再開後初めてのまる1か月になります",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 5.42,
+          "text": "来月が再開後初めてのまる1か月になります",
+          "avgLogprob": -0.3666770019029316,
+          "noSpeechProb": 0.004129298962652683
+        }
+      ],
+      "recognitionMethod": "individual-beam5",
+      "recognitionGeneration": {
+        "model": "whisper-small",
+        "modelSha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+        "device": "cpu",
+        "computeType": "int8",
+        "packages": {
+          "faster-whisper": "1.2.1",
+          "ctranslate2": "4.9.0",
+          "av": "16.0.1"
+        },
+        "beamSize": 5,
+        "conditionOnPreviousText": false,
+        "prompt": null,
+        "vadFilter": false
+      },
+      "singleFileVerification": true,
+      "recognitionAttempts": 1,
+      "status": "matched",
+      "metric": "CER",
+      "errorRate": 0.0952,
       "phonemeErrorRate": 0.0,
       "differences": [
         {
           "operation": "replace",
           "expected": "丸",
           "recognized": "ま る"
-        },
-        {
-          "operation": "replace",
-          "expected": "か",
-          "recognized": "ヶ"
-        }
-      ]
-    },
-    "p2-176/options/0/0": {
-      "key": "p2-176/options/0/0",
-      "src": "./audio/generated/ja/jf_alpha/dcc6266f3630c5df568a99640bde1cc5.m4a",
-      "sha256": "d4c6ec27f3dfaa811f156907488e7f8fbf1db0863146ceac5aaa2c2d9a1605be",
-      "voiceId": "jf_alpha",
-      "fingerprint": "da559e8d7b87065993dcef7b047d48aa80cf68e536197d95d9c87c6ab13dc827",
-      "expected": "来月が再開後初めての丸1か月になります。",
-      "spoken": "来月が再開後初めての丸一か月になります。",
-      "recognized": "来月が再開後初めての丸1カ月になります。",
-      "segments": [
-        {
-          "start": 0.0,
-          "end": 3.6,
-          "text": "来月が再開後初めての丸1カ月になります。",
-          "avgLogprob": -0.40082417130470277,
-          "noSpeechProb": 0.0035057147033512592
         }
       ],
-      "recognitionMethod": "individual-beam5",
-      "recognitionGeneration": {
-        "model": "whisper-small",
-        "modelSha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
-        "device": "cpu",
-        "computeType": "int8",
-        "packages": {
-          "faster-whisper": "1.2.1",
-          "ctranslate2": "4.9.0",
-          "av": "16.0.1"
+      "comparison": {
+        "equivalent": true,
+        "ruleVersion": "strict-audio-equivalence-1",
+        "language": "ja",
+        "expectedSpoken": "来月が再開後初めての丸いっかげつになります。",
+        "recognized": "来月が再開後初めてのまる1か月になります",
+        "reasons": [
+          "author-number-and-input-normalization",
+          "exact-japanese-reading"
+        ],
+        "normalizedExpected": "ライゲツガサイカイゴハジメテノマルイッカゲツニナリマス",
+        "normalizedRecognized": "ライゲツガサイカイゴハジメテノマルイッカゲツニナリマス",
+        "proofExpected": "ライゲツガサイカイゴハジメテノマルイッカゲツニナリマス",
+        "proofRecognized": "ライゲツガサイカイゴハジメテノマルイッカゲツニナリマス",
+        "provenance": {
+          "comparison": "exact transforms only; no edit-distance acceptance",
+          "cmudict": "1.1.3",
+          "fugashi": "1.5.2",
+          "unidic": "1.1.0",
+          "pykakasi": "2.3.0",
+          "normalizer": "normalize",
+          "phonemeOverride": false,
+          "articlePolicyEnabled": true,
+          "ruleFileSha256": "6ac8fe0766f5011bb9b6c38070e567530873afbc9e5fb0f5a180611ac7b71d11",
+          "normalizerFileSha256": "14cf1ff96a1aa15ce3bdf874cf18d8f50ba2d6fc946b12e66073f2ac82f2e3da",
+          "sourceTextSha256": "5b68e2b7eef10f7b25b2880bcb7d48f2b99de475182fa1cf1f11eef79752f727"
         },
-        "beamSize": 5,
-        "conditionOnPreviousText": false,
-        "prompt": null,
-        "vadFilter": false
+        "readingTrace": {
+          "expected": [
+            {
+              "surface": "来月",
+              "reading": "ライゲツ",
+              "normalized": "ライゲツ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "が",
+              "reading": "ガ",
+              "normalized": "ガ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "再開",
+              "reading": "サイカイ",
+              "normalized": "サイカイ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "後",
+              "reading": "ゴ",
+              "normalized": "ゴ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "初めて",
+              "reading": "ハジメテ",
+              "normalized": "ハジメテ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "丸",
+              "reading": "マル",
+              "normalized": "マル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "いっ",
+              "reading": "イッ",
+              "normalized": "イッ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "か",
+              "reading": "カ",
+              "normalized": "カ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "げつ",
+              "reading": "ゲツ",
+              "normalized": "ゲツ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "に",
+              "reading": "ニ",
+              "normalized": "ニ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "なり",
+              "reading": "ナリ",
+              "normalized": "ナリ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ます",
+              "reading": "マス",
+              "normalized": "マス",
+              "method": "unidic-pron"
+            }
+          ],
+          "recognized": [
+            {
+              "surface": "来月",
+              "reading": "ライゲツ",
+              "normalized": "ライゲツ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "が",
+              "reading": "ガ",
+              "normalized": "ガ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "再開",
+              "reading": "サイカイ",
+              "normalized": "サイカイ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "後",
+              "reading": "ゴ",
+              "normalized": "ゴ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "初めて",
+              "reading": "ハジメテ",
+              "normalized": "ハジメテ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "まる",
+              "reading": "マル",
+              "normalized": "マル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "いっ",
+              "reading": "イッ",
+              "normalized": "イッ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "か",
+              "reading": "カ",
+              "normalized": "カ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "げつ",
+              "reading": "ゲツ",
+              "normalized": "ゲツ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "に",
+              "reading": "ニ",
+              "normalized": "ニ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "なり",
+              "reading": "ナリ",
+              "normalized": "ナリ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ます",
+              "reading": "マス",
+              "normalized": "マス",
+              "method": "unidic-pron"
+            }
+          ]
+        },
+        "audioSha256": "9b4cd3a49c094072acc8c99d0a3ac5fdb4c69f1b9e252f8f8bb8ed340bc8ecea"
       },
-      "singleFileVerification": true,
-      "recognitionAttempts": 1,
-      "screening": {
-        "batchId": "82d995bc2f515ae6b26f8140cf902353f84b7bb86352963606d21ccabfddc574",
-        "evidence": "./data/audio/audit-batches/82d995bc2f515ae6b26f8140cf902353f84b7bb86352963606d21ccabfddc574.json",
-        "offset": 5.352,
-        "end": 8.893375,
-        "boundaryStable": true,
-        "boundaryReasons": [],
-        "recognized": "来月が再開後初めてのまる1ヶ月になります。",
-        "normalizedExact": false
-      },
-      "status": "matched",
-      "metric": "CER",
-      "errorRate": 0.0526,
-      "phonemeErrorRate": 0.0,
-      "differences": [
-        {
-          "operation": "replace",
-          "expected": "か",
-          "recognized": "カ"
-        }
-      ]
+      "retryEvidence": "./data/audio/retries.json#ja:part2:p2-176/options/0/0"
     },
     "p2-176/options/1/0": {
       "key": "p2-176/options/1/0",
@@ -73962,7 +76610,7 @@
       "voiceId": "jf_alpha",
       "fingerprint": "44752a8e8fd38f4fb59032acb0b6eb621a71d2f71b38bb900ae4a4c1e4c3caf0",
       "expected": "バンには2個の荷物を一度に積めます。",
-      "spoken": "バンにはにこの荷物を一度に積めます。",
+      "spoken": "バンにはにこの荷物をいちどに積めます。",
       "recognized": "番庭にこの荷物を一度に詰めます。",
       "segments": [
         {
@@ -73993,7 +76641,7 @@
       "recognitionAttempts": 1,
       "status": "matched",
       "metric": "CER",
-      "errorRate": 0.2941,
+      "errorRate": 0.2778,
       "phonemeErrorRate": 0.0,
       "differences": [
         {
@@ -74011,9 +76659,10 @@
         "equivalent": true,
         "ruleVersion": "strict-audio-equivalence-1",
         "language": "ja",
-        "expectedSpoken": "バンにはにこの荷物を一度に積めます。",
+        "expectedSpoken": "バンにはにこの荷物をいちどに積めます。",
         "recognized": "番庭にこの荷物を一度に詰めます。",
         "reasons": [
+          "author-number-and-input-normalization",
           "exact-japanese-reading"
         ],
         "normalizedExpected": "バンニワニコノニモツオイチドニツメマス",
@@ -74028,8 +76677,9 @@
           "pykakasi": "2.3.0",
           "normalizer": "normalize",
           "phonemeOverride": false,
-          "ruleFileSha256": "bc19657c385d81e87fa03b1ade0fcc2d0e053ed8e85b0e3d80ac48136a84e54e",
-          "normalizerFileSha256": "972cdd07cc5151a3816ba86ddfc4bffc7900f1da978ea472a28adc7f64e2f66b",
+          "articlePolicyEnabled": true,
+          "ruleFileSha256": "6ac8fe0766f5011bb9b6c38070e567530873afbc9e5fb0f5a180611ac7b71d11",
+          "normalizerFileSha256": "14cf1ff96a1aa15ce3bdf874cf18d8f50ba2d6fc946b12e66073f2ac82f2e3da",
           "sourceTextSha256": "43c1b05b3e1dd7a76d12d4d2fbe7f03de5e5693776d0d9c9dfeac95e4f9d005c"
         },
         "readingTrace": {
@@ -74077,13 +76727,13 @@
               "method": "unidic-pron"
             },
             {
-              "surface": "一",
+              "surface": "いち",
               "reading": "イチ",
               "normalized": "イチ",
               "method": "unidic-pron"
             },
             {
-              "surface": "度",
+              "surface": "ど",
               "reading": "ド",
               "normalized": "ド",
               "method": "unidic-pron"
@@ -74145,13 +76795,13 @@
               "method": "unidic-pron"
             },
             {
-              "surface": "一",
+              "surface": "いち",
               "reading": "イチ",
               "normalized": "イチ",
               "method": "unidic-pron"
             },
             {
-              "surface": "度",
+              "surface": "ど",
               "reading": "ド",
               "normalized": "ド",
               "method": "unidic-pron"
@@ -81187,20 +83837,20 @@
     },
     "p2-172/options/1/0": {
       "key": "p2-172/options/1/0",
-      "src": "./audio/generated/ja/jf_alpha/da6a54bd8077e7e72eba3599b5f47e64.m4a",
-      "sha256": "cdf6f10ab5ce084553b40ee698b7db41f89aa908e8346fe942db51533ca99288",
+      "src": "./audio/generated/ja/jf_alpha/7b6e7584adf04bb3a6a7b4ad163500fd.m4a",
+      "sha256": "7676096f733a0cfd4693b7ebfbca593f78dee621db289c916e2b7330dd671445",
       "voiceId": "jf_alpha",
-      "fingerprint": "f95f7342a87d32e3eccfbc893ef9e1d46efcaca34b5af2e62c4c5b8d27a06e44",
+      "fingerprint": "8650774f65204c1f1f8876a43effdc838b423b212b27f2cea1be223d7ecef3da",
       "expected": "一方の支店は営業日数がもう一方の2倍でした。",
-      "spoken": "一方の支店は営業日数がもう一方の二倍でした。",
-      "recognized": "一方の視点は営業日数がもう一方の2倍でした。",
+      "spoken": "一方の支店はえいぎょうにっすうがもう一方の二倍でした。",
+      "recognized": "一方の視点は異形二数がもう一方の二倍でした。",
       "segments": [
         {
           "start": 0.0,
-          "end": 3.8000000000000003,
-          "text": "一方の視点は営業日数がもう一方の2倍でした。",
-          "avgLogprob": -0.0920369936072308,
-          "noSpeechProb": 5.1697491773583515e-12
+          "end": 3.64,
+          "text": "一方の視点は異形二数がもう一方の二倍でした。",
+          "avgLogprob": -0.17669644433519113,
+          "noSpeechProb": 7.513177580076302e-12
         }
       ],
       "recognitionMethod": "individual-beam5",
@@ -81221,31 +83871,35 @@
       },
       "singleFileVerification": true,
       "recognitionAttempts": 1,
-      "status": "matched",
+      "status": "review",
       "metric": "CER",
-      "errorRate": 0.0952,
-      "phonemeErrorRate": 0.0,
+      "errorRate": 0.4231,
+      "phonemeErrorRate": 0.0208,
       "differences": [
         {
           "operation": "replace",
           "expected": "支 店",
           "recognized": "視 点"
+        },
+        {
+          "operation": "replace",
+          "expected": "え い ぎ ょ う に っ す う",
+          "recognized": "異 形 二 数"
         }
       ],
       "comparison": {
-        "equivalent": true,
+        "equivalent": false,
         "ruleVersion": "strict-audio-equivalence-1",
         "language": "ja",
-        "expectedSpoken": "一方の支店は営業日数がもう一方の二倍でした。",
-        "recognized": "一方の視点は営業日数がもう一方の2倍でした。",
+        "expectedSpoken": "一方の支店はえいぎょうにっすうがもう一方の二倍でした。",
+        "recognized": "一方の視点は異形二数がもう一方の二倍でした。",
         "reasons": [
-          "author-number-and-input-normalization",
-          "exact-japanese-reading"
+          "non-equivalent-morae-remain"
         ],
-        "normalizedExpected": "イッポオノシテンワエエギョオニッスウガモオイッポオノニバイデシタ",
-        "normalizedRecognized": "イッポオノシテンワエエギョオニッスウガモオイッポオノニバイデシタ",
-        "proofExpected": "イッポオノシテンワエエギョオニッスウガモオイッポオノニバイデシタ",
-        "proofRecognized": "イッポオノシテンワエエギョオニッスウガモオイッポオノニバイデシタ",
+        "normalizedExpected": "イッポオノシテンワエイギョオニッスウガモオイッポオノニバイデシタ",
+        "normalizedRecognized": "イッポオノシテンワイギョオニスウガモオイッポオノニバイデシタ",
+        "proofExpected": null,
+        "proofRecognized": null,
         "provenance": {
           "comparison": "exact transforms only; no edit-distance acceptance",
           "cmudict": "1.1.3",
@@ -81254,8 +83908,9 @@
           "pykakasi": "2.3.0",
           "normalizer": "normalize",
           "phonemeOverride": false,
-          "ruleFileSha256": "bc19657c385d81e87fa03b1ade0fcc2d0e053ed8e85b0e3d80ac48136a84e54e",
-          "normalizerFileSha256": "972cdd07cc5151a3816ba86ddfc4bffc7900f1da978ea472a28adc7f64e2f66b",
+          "articlePolicyEnabled": true,
+          "ruleFileSha256": "6ac8fe0766f5011bb9b6c38070e567530873afbc9e5fb0f5a180611ac7b71d11",
+          "normalizerFileSha256": "14cf1ff96a1aa15ce3bdf874cf18d8f50ba2d6fc946b12e66073f2ac82f2e3da",
           "sourceTextSha256": "2f92a2f21bd56eca2a998734196c459189b76384b867ccf8309f152c84f9272f"
         },
         "readingTrace": {
@@ -81285,15 +83940,39 @@
               "method": "unidic-pron"
             },
             {
-              "surface": "営業",
-              "reading": "エーギョー",
-              "normalized": "エエギョオ",
+              "surface": "え",
+              "reading": "エ",
+              "normalized": "エ",
               "method": "unidic-pron"
             },
             {
-              "surface": "日数",
-              "reading": "ニッスー",
-              "normalized": "ニッスウ",
+              "surface": "い",
+              "reading": "イ",
+              "normalized": "イ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ぎょう",
+              "reading": "ギョー",
+              "normalized": "ギョオ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "に",
+              "reading": "ニ",
+              "normalized": "ニ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "っ",
+              "reading": "っ",
+              "normalized": "ッ",
+              "method": "literal-kana"
+            },
+            {
+              "surface": "すう",
+              "reading": "スー",
+              "normalized": "スウ",
               "method": "unidic-pron"
             },
             {
@@ -81371,15 +84050,21 @@
               "method": "unidic-pron"
             },
             {
-              "surface": "営業",
-              "reading": "エーギョー",
-              "normalized": "エエギョオ",
+              "surface": "異形",
+              "reading": "イギョー",
+              "normalized": "イギョオ",
               "method": "unidic-pron"
             },
             {
-              "surface": "日数",
-              "reading": "ニッスー",
-              "normalized": "ニッスウ",
+              "surface": "二",
+              "reading": "ニ",
+              "normalized": "ニ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "数",
+              "reading": "スー",
+              "normalized": "スウ",
               "method": "unidic-pron"
             },
             {
@@ -81432,7 +84117,7 @@
             }
           ]
         },
-        "audioSha256": "cdf6f10ab5ce084553b40ee698b7db41f89aa908e8346fe942db51533ca99288"
+        "audioSha256": "7676096f733a0cfd4693b7ebfbca593f78dee621db289c916e2b7330dd671445"
       }
     },
     "p2-172/options/2/0": {
@@ -88406,8 +91091,8 @@
   },
   "generation": {
     "individual": {
-      "model": "whisper-small",
-      "modelSha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+      "model": "whisper-large-v3-turbo",
+      "modelSha256": "e76620f83d5f5b69efd3d87e3dc180c1bd21df9fbebacfd4335e5e1efcc018da",
       "device": "cpu",
       "computeType": "int8",
       "packages": {

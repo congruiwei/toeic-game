@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "id": "02c28f3d17908f154c0aec41affb9a518ba9af3dc17809cc47fc7171171893c5",
+  "language": "ja",
+  "generation": {
+    "model": "whisper-small",
+    "modelSha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+    "device": "cpu",
+    "computeType": "int8",
+    "packages": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1"
+    },
+    "beamSize": 1,
+    "conditionOnPreviousText": false,
+    "prompt": null,
+    "vadFilter": false,
+    "wordTimestamps": true,
+    "batchSeconds": 24,
+    "leadingPadSeconds": 0.4,
+    "gapSeconds": 0.6,
+    "boundaryToleranceSeconds": 0.12,
+    "assignment": "word-midpoint-in-actual-file-offset; strict-exact-v1"
+  },
+  "duration": 3.176,
+  "elapsedSeconds": 2.203,
+  "inputs": [
+    {
+      "offset": 0.4,
+      "end": 2.576,
+      "sha256": "c39a8221e3987954794999860a1a5c0431b3080647a2c9b332d7623cd6bed712",
+      "src": "./audio/generated/ja/jf_alpha/17e9ba235b3a1c392f44e3d5bdf481eb.m4a"
+    }
+  ],
+  "words": [
+    {
+      "word": "購",
+      "start": 0.0,
+      "end": 0.68,
+      "probability": 0.9687695503234863
+    },
+    {
+      "word": "入",
+      "start": 0.68,
+      "end": 0.86,
+      "probability": 0.9993402361869812
+    },
+    {
+      "word": "日",
+      "start": 0.86,
+      "end": 1.06,
+      "probability": 0.7979446649551392
+    },
+    {
+      "word": "が",
+      "start": 1.06,
+      "end": 1.2,
+      "probability": 0.9912667870521545
+    },
+    {
+      "word": "記",
+      "start": 1.2,
+      "end": 1.36,
+      "probability": 0.7639419436454773
+    },
+    {
+      "word": "載",
+      "start": 1.36,
+      "end": 1.52,
+      "probability": 0.9995425641536713
+    },
+    {
+      "word": "さ",
+      "start": 1.52,
+      "end": 1.72,
+      "probability": 0.9975529313087463
+    },
+    {
+      "word": "れて",
+      "start": 1.72,
+      "end": 1.88,
+      "probability": 0.9951737523078918
+    },
+    {
+      "word": "い",
+      "start": 1.88,
+      "end": 2.0,
+      "probability": 0.9947039484977722
+    },
+    {
+      "word": "ません",
+      "start": 2.0,
+      "end": 2.18,
+      "probability": 0.9884722232818604
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.18,
+      "text": "購入日が記載されていません",
+      "avgLogprob": -0.24794234037399293,
+      "noSpeechProb": 0.03618533909320831
+    }
+  ]
+}

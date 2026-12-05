@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "id": "6c28c46237f9025557453e81768c9c2856404003d9d31184dc887669a0d23616",
+  "language": "ja",
+  "generation": {
+    "model": "whisper-small",
+    "modelSha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+    "device": "cpu",
+    "computeType": "int8",
+    "packages": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1"
+    },
+    "beamSize": 1,
+    "conditionOnPreviousText": false,
+    "prompt": null,
+    "vadFilter": false,
+    "wordTimestamps": true,
+    "batchSeconds": 24,
+    "leadingPadSeconds": 0.4,
+    "gapSeconds": 0.6,
+    "boundaryToleranceSeconds": 0.12,
+    "assignment": "word-midpoint-in-actual-file-offset; strict-exact-v1"
+  },
+  "duration": 3.8586875,
+  "elapsedSeconds": 1.875,
+  "inputs": [
+    {
+      "offset": 0.4,
+      "end": 3.2586874999999997,
+      "sha256": "9e7121bfd5b1b205192e1f427436149496618591c4c76d277ce95ce6d998bd1f",
+      "src": "./audio/generated/ja/jf_alpha/983fe14624b02f76aa9150d51d14adce.m4a"
+    }
+  ],
+  "words": [
+    {
+      "word": "3",
+      "start": 0.0,
+      "end": 0.7,
+      "probability": 0.9280002117156982
+    },
+    {
+      "word": "人",
+      "start": 0.7,
+      "end": 0.94,
+      "probability": 0.9575081467628479
+    },
+    {
+      "word": "目",
+      "start": 0.94,
+      "end": 1.14,
+      "probability": 0.9973136782646179
+    },
+    {
+      "word": "の",
+      "start": 1.14,
+      "end": 1.26,
+      "probability": 0.9832599759101868
+    },
+    {
+      "word": "和",
+      "start": 1.26,
+      "end": 1.4,
+      "probability": 0.7556859254837036
+    },
+    {
+      "word": "者",
+      "start": 1.4,
+      "end": 1.54,
+      "probability": 0.5805662274360657
+    },
+    {
+      "word": "は",
+      "start": 1.54,
+      "end": 1.68,
+      "probability": 0.9955514073371887
+    },
+    {
+      "word": "何",
+      "start": 1.68,
+      "end": 1.88,
+      "probability": 0.9284816384315491
+    },
+    {
+      "word": "を",
+      "start": 1.88,
+      "end": 2.12,
+      "probability": 0.9989252686500549
+    },
+    {
+      "word": "変",
+      "start": 2.12,
+      "end": 2.3,
+      "probability": 0.9929516911506653
+    },
+    {
+      "word": "更",
+      "start": 2.3,
+      "end": 2.52,
+      "probability": 0.9953020811080933
+    },
+    {
+      "word": "します",
+      "start": 2.52,
+      "end": 2.74,
+      "probability": 0.9873399138450623
+    },
+    {
+      "word": "か?",
+      "start": 2.74,
+      "end": 3.04,
+      "probability": 0.9985226988792419
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.04,
+      "text": "3人目の和者は何を変更しますか?",
+      "avgLogprob": -0.3056786761564367,
+      "noSpeechProb": 0.025917230173945427
+    }
+  ]
+}

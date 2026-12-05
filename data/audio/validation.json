@@ -5724,8 +5724,27 @@
       "originalIndividualASRMatched": false
     }
   ],
-  "unresolved": 399,
+  "unresolved": 429,
   "unresolvedItems": [
+    {
+      "token": "ja:part2:p2-172/options/1/0",
+      "asrStatus": "review",
+      "text": "一方の支店は営業日数がもう一方の2倍でした。",
+      "spoken": "一方の支店はえいぎょうにっすうがもう一方の二倍でした。",
+      "recognized": "一方の視点は異形二数がもう一方の二倍でした。",
+      "src": "./audio/generated/ja/jf_alpha/7b6e7584adf04bb3a6a7b4ad163500fd.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "一方の視点は異業に数がもう一方の2倍でした",
+      "retrySha256": "e89c661b807657526d1665d1348bf0e5103da7b06fd469fbdf4e11fa96617927",
+      "retryPublished": false
+    },
     {
       "token": "en:listening:p4-g01-q3/options/0/0",
       "humanReview": {
@@ -5752,6 +5771,25 @@
       "retrySha256": "ec91a703ef30d762140b241eecb4f6f78f793d74a121e7869325a0d9babed5cc",
       "retryPublished": true,
       "retrySrc": "./audio/generated/en/af_heart/ebeaf2504d78e1ee9be8d30d7ee77366.m4a"
+    },
+    {
+      "token": "ja:listening:p3-g06-q3/options/3/0",
+      "asrStatus": "review",
+      "text": "進捗報告を1か月延期する",
+      "spoken": "進捗報告をいっかげつ延期する",
+      "recognized": "新職報告を1ヶ月延期する。",
+      "src": "./audio/generated/ja/jf_alpha/db36cc898081d0a52ff8d51d8fa4b6aa.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "新職報告を1ヶ月延期する",
+      "retrySha256": "3faf555d8a04faa287c4bbcf771c29398aeba3664cfab108e6a3e25abc09e7b9",
+      "retryPublished": false
     },
     {
       "token": "en:listening:p4-g26-q1/options/2/0",
@@ -5806,6 +5844,82 @@
       "retrySha256": "184a0c1e55c8bc8cf26e3b131d31350f3c34ef83dfddcaaccd0f622ae5789932",
       "retryPublished": true,
       "retrySrc": "./audio/generated/en/af_heart/51dfcf5506acc3d529fd6b57967d3e7a.m4a"
+    },
+    {
+      "token": "ja:vocab:v-installment-plan/example/0",
+      "asrStatus": "review",
+      "text": "当社の分割払いプランなら、コピー機代を6か月に分けて支払えます。",
+      "spoken": "当社の分割払いプランなら、コピー機代をろっかげつに分けて支払えます。",
+      "recognized": "当社の分割払いプランならコピー機代を6ヶ月に分けて支払えます。",
+      "src": "./audio/generated/ja/jf_alpha/1ca0a387e5a27981f71f0e8e0cdb99ee.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "当社の分割払いプランなら、コピー期待を6ヶ月に分けて支払えます。",
+      "retrySha256": "ea69a90481b407d76401d76d587f9a62d8660316b84d233ab5bd329b4d80c1ca",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-startup/example/0",
+      "asrStatus": "review",
+      "text": "その新興企業は設立6か月で最初の製品を開発中で、シード資金を得たばかりです。",
+      "spoken": "その新興企業は設立ろっかげつで最初の製品を開発中で、シード資金を得たばかりです。",
+      "recognized": "その振興企業は、設立6ヶ月で最初の製品を開発中でシード資金を得たばかりです。",
+      "src": "./audio/generated/ja/jf_alpha/b3246fe7174880df517f43f689618577.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "その進行企業は、設立6ヶ月で最初の製品を開発中でシード資金を得たばかりです。",
+      "retrySha256": "15818ec2084a2bb41a6c1fff177f2cf818e7d05e69f484bdd1f1d59415bdd8b2",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-initially/example/0",
+      "asrStatus": "review",
+      "text": "当初、このプロジェクトには事務担当者2人だけが参加していましたが、最初の試行期間1か月の後に3人が加わりました。",
+      "spoken": "当初、このプロジェクトには事務担当者ふたりだけが参加していましたが、最初の試行期間いっかげつの後にさんにんが加わりました。",
+      "recognized": "当初このプロジェクトには事務担当者2人だけが参加していましたが、最初の試行期間1ヶ月の後に3人が加わりました。",
+      "src": "./audio/generated/ja/jf_alpha/6e88e3cdbc56510164a97a4c10d8f724.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "当初このプロジェクトには、事務担当者2人だけが参加していましたが、最初の試行期間1ヶ月の後に3人が加わりました。",
+      "retrySha256": "ca570122d0143bc9ea5adb3f09472c0c9e59bd4529fc0b566b856f48ced279ae",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-productivity/example/0",
+      "asrStatus": "review",
+      "text": "賃金と総支出は変わらなくても、1人1時間当たりの組立数が2倍になり、労働生産性は倍増しました。",
+      "spoken": "賃金と総支出は変わらなくても、ひとりいちじかん当たりのくみたてすうが二倍になり、労働生産性は倍増しました。",
+      "recognized": "賃金と総支出は、変わらなくても1人1時間あたりの組み立て数が2倍になり、労働生産性は倍増しました。",
+      "src": "./audio/generated/ja/jf_alpha/b8049c83c0df338a079d7ce9aeb18f9f.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "審議員と創始室は、変わらなくても1人1時間あたりの組み立て数が2倍になり、労働生産性は倍増しました。",
+      "retrySha256": "fd8addb1fa5de51a79fa2b1c360ac4d95cb2e53aafb5717f70f5a6bc9b16576b",
+      "retryPublished": false
     },
     {
       "token": "en:vocab:v-assess/meaning",
@@ -6570,6 +6684,25 @@
       "retrySha256": "64048cc896bb266aeb6967690b5e58abe0e321635c47df11ed0d9d601f29f2a4",
       "retryPublished": true,
       "retrySrc": "./audio/generated/ja/jf_alpha/90e5dd2bb7893bbfca231bd24ab6768d.m4a"
+    },
+    {
+      "token": "ja:vocab:v-fulfill/example/0",
+      "asrStatus": "review",
+      "text": "倉庫はほとんどのネット注文を二十四時間以内に処理できます。",
+      "spoken": "倉庫はほとんどのネット注文をにじゅうよじかん以内に処理できます。",
+      "recognized": "倉庫はほとんどのネット注文を24時間以内に処理できます。",
+      "src": "./audio/generated/ja/jf_alpha/d3982e77255f06183209c2a065e317ee.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "倉庫はほとんどのネット注文を24時間以内に処理できます",
+      "retrySha256": "c3ca174d87871390d0fde9213f6f09079360a2d78d0909c853e35f6874a38740",
+      "retryPublished": false
     },
     {
       "token": "en:vocab:v-identify/paraphrase/0",
@@ -7733,6 +7866,139 @@
       "retryPublished": false
     },
     {
+      "token": "ja:reading:read-bikes-03/options/2/0",
+      "asrStatus": "review",
+      "text": "ウェブサイトは1か月後に再開します。",
+      "spoken": "ウェブサイトはいっかげつ後に再開します。",
+      "recognized": "ウェブサイトは1ヶ月後に再開します。",
+      "src": "./audio/generated/ja/jf_alpha/b2387f3e55502b1bcd0f364fddaca10a.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "ウェブサイトは1ヶ月後に再開します。",
+      "retrySha256": "87dd7e1e10cc9a3449239fdde8d880b2791e6f8790677308c03636d17432d0ef",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:reading:read-coat-04/prompt/0",
+      "asrStatus": "review",
+      "text": "次の文を入れるのに、4か所のうち最も適切な位置はどこですか。",
+      "spoken": "次の文を入れるのに、よんかしょのうち最も適切な位置はどこですか。",
+      "recognized": "次の分を入れるのに、4箇所のうち最も適切な位置はどこですか?",
+      "src": "./audio/generated/ja/jf_alpha/1be0d7cb56bdbf3cb590339a42626ad7.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "次の文を入れるのに、4箇所のうち最も適切な位置はどこですか。",
+      "retrySha256": "0cae39f478f56cae868dbe4c094247ea383766f5a0434e4de7bf1cc78eb80e82",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:reading:read-water-01/prompt/0",
+      "asrStatus": "review",
+      "text": "職員は10時までに何をすべきですか。",
+      "spoken": "職員はじゅうじまでになにをすべきですか。",
+      "recognized": "職員恥宇治までに何をすべきですか",
+      "src": "./audio/generated/ja/jf_alpha/42ddb221d40d8d0499d7ab1f1aa12d1d.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "職員はじうじまでに何をすべきですか",
+      "retrySha256": "e72add99e459df2618d44cec6b5674b4a1d8ccec05dfc302b3ed489a32239481",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:reading:read-bags-04/prompt/0",
+      "asrStatus": "review",
+      "text": "次の文を入れるのに、4か所のうち最も適切な位置はどこですか。",
+      "spoken": "次の文を入れるのに、よんかしょのうち最も適切な位置はどこですか。",
+      "recognized": "次の分を入れるのに、4箇所のうち最も適切な位置はどこですか?",
+      "src": "./audio/generated/ja/jf_alpha/1be0d7cb56bdbf3cb590339a42626ad7.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "次の文を入れるのに、4箇所のうち最も適切な位置はどこですか。",
+      "retrySha256": "0cae39f478f56cae868dbe4c094247ea383766f5a0434e4de7bf1cc78eb80e82",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:reading:read-flowers-04/prompt/0",
+      "asrStatus": "review",
+      "text": "次の文を入れるのに、4か所のうち最も適切な位置はどこですか。",
+      "spoken": "次の文を入れるのに、よんかしょのうち最も適切な位置はどこですか。",
+      "recognized": "次の分を入れるのに、4箇所のうち最も適切な位置はどこですか?",
+      "src": "./audio/generated/ja/jf_alpha/1be0d7cb56bdbf3cb590339a42626ad7.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "次の文を入れるのに、4箇所のうち最も適切な位置はどこですか。",
+      "retrySha256": "0cae39f478f56cae868dbe4c094247ea383766f5a0434e4de7bf1cc78eb80e82",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:reading:read-mixer-03/prompt/0",
+      "asrStatus": "review",
+      "text": "次の文を入れるのに、4か所のうち最も適切な位置はどこですか。",
+      "spoken": "次の文を入れるのに、よんかしょのうち最も適切な位置はどこですか。",
+      "recognized": "次の分を入れるのに、4箇所のうち最も適切な位置はどこですか?",
+      "src": "./audio/generated/ja/jf_alpha/1be0d7cb56bdbf3cb590339a42626ad7.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "次の文を入れるのに、4箇所のうち最も適切な位置はどこですか。",
+      "retrySha256": "0cae39f478f56cae868dbe4c094247ea383766f5a0434e4de7bf1cc78eb80e82",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:reading:read-uniforms-04/prompt/0",
+      "asrStatus": "review",
+      "text": "次の文を入れるのに、4か所のうち最も適切な位置はどこですか。",
+      "spoken": "次の文を入れるのに、よんかしょのうち最も適切な位置はどこですか。",
+      "recognized": "次の分を入れるのに、4箇所のうち最も適切な位置はどこですか?",
+      "src": "./audio/generated/ja/jf_alpha/1be0d7cb56bdbf3cb590339a42626ad7.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "次の文を入れるのに、4箇所のうち最も適切な位置はどこですか。",
+      "retrySha256": "0cae39f478f56cae868dbe4c094247ea383766f5a0434e4de7bf1cc78eb80e82",
+      "retryPublished": false
+    },
+    {
       "token": "en:reading:read-sound-check/documents/0/text/0",
       "humanReview": {
         "status": "required",
@@ -7760,6 +8026,158 @@
       "retrySrc": "./audio/generated/en/af_heart/048809deb176e173ca1d8ce0aefc90bd.m4a"
     },
     {
+      "token": "ja:reading:read-bins-04/prompt/0",
+      "asrStatus": "review",
+      "text": "次の文を入れるのに、4か所のうち最も適切な位置はどこですか。",
+      "spoken": "次の文を入れるのに、よんかしょのうち最も適切な位置はどこですか。",
+      "recognized": "次の分を入れるのに、4箇所のうち最も適切な位置はどこですか?",
+      "src": "./audio/generated/ja/jf_alpha/1be0d7cb56bdbf3cb590339a42626ad7.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "次の文を入れるのに、4箇所のうち最も適切な位置はどこですか。",
+      "retrySha256": "0cae39f478f56cae868dbe4c094247ea383766f5a0434e4de7bf1cc78eb80e82",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:reading:read-calendar-03/prompt/0",
+      "asrStatus": "review",
+      "text": "次の文を入れるのに、4か所のうち最も適切な位置はどこですか。",
+      "spoken": "次の文を入れるのに、よんかしょのうち最も適切な位置はどこですか。",
+      "recognized": "次の分を入れるのに、4箇所のうち最も適切な位置はどこですか?",
+      "src": "./audio/generated/ja/jf_alpha/1be0d7cb56bdbf3cb590339a42626ad7.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "次の文を入れるのに、4箇所のうち最も適切な位置はどこですか。",
+      "retrySha256": "0cae39f478f56cae868dbe4c094247ea383766f5a0434e4de7bf1cc78eb80e82",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:reading:read-blade-03/prompt/0",
+      "asrStatus": "review",
+      "text": "次の文を入れるのに、4か所のうち最も適切な位置はどこですか。",
+      "spoken": "次の文を入れるのに、よんかしょのうち最も適切な位置はどこですか。",
+      "recognized": "次の分を入れるのに、4箇所のうち最も適切な位置はどこですか?",
+      "src": "./audio/generated/ja/jf_alpha/1be0d7cb56bdbf3cb590339a42626ad7.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "次の文を入れるのに、4箇所のうち最も適切な位置はどこですか。",
+      "retrySha256": "0cae39f478f56cae868dbe4c094247ea383766f5a0434e4de7bf1cc78eb80e82",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:reading:read-grant-04/prompt/0",
+      "asrStatus": "review",
+      "text": "次の文を入れるのに、4か所のうち最も適切な位置はどこですか。",
+      "spoken": "次の文を入れるのに、よんかしょのうち最も適切な位置はどこですか。",
+      "recognized": "次の分を入れるのに、4箇所のうち最も適切な位置はどこですか?",
+      "src": "./audio/generated/ja/jf_alpha/1be0d7cb56bdbf3cb590339a42626ad7.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "次の文を入れるのに、4箇所のうち最も適切な位置はどこですか。",
+      "retrySha256": "0cae39f478f56cae868dbe4c094247ea383766f5a0434e4de7bf1cc78eb80e82",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:reading:read-archive-04/prompt/0",
+      "asrStatus": "review",
+      "text": "次の文を入れるのに、4か所のうち最も適切な位置はどこですか。",
+      "spoken": "次の文を入れるのに、よんかしょのうち最も適切な位置はどこですか。",
+      "recognized": "次の分を入れるのに、4箇所のうち最も適切な位置はどこですか?",
+      "src": "./audio/generated/ja/jf_alpha/1be0d7cb56bdbf3cb590339a42626ad7.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "次の文を入れるのに、4箇所のうち最も適切な位置はどこですか。",
+      "retrySha256": "0cae39f478f56cae868dbe4c094247ea383766f5a0434e4de7bf1cc78eb80e82",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:reading:read-market-04/prompt/0",
+      "asrStatus": "review",
+      "text": "次の文を入れるのに、4か所のうち最も適切な位置はどこですか。",
+      "spoken": "次の文を入れるのに、よんかしょのうち最も適切な位置はどこですか。",
+      "recognized": "次の分を入れるのに、4箇所のうち最も適切な位置はどこですか?",
+      "src": "./audio/generated/ja/jf_alpha/1be0d7cb56bdbf3cb590339a42626ad7.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "次の文を入れるのに、4箇所のうち最も適切な位置はどこですか。",
+      "retrySha256": "0cae39f478f56cae868dbe4c094247ea383766f5a0434e4de7bf1cc78eb80e82",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:reading:read-fabric/documents/2/text/1",
+      "asrStatus": "review",
+      "text": "本日午前中に、2巻を 15 メートル1巻と無料で交換できます。",
+      "spoken": "本日午前中に、二巻を 十五 メートルいっかんと無料で交換できます。",
+      "recognized": "本日午前中に2巻を15m1巻と無料で交換できます。",
+      "src": "./audio/generated/ja/jf_alpha/5646ec62127dbf9ca09c3ce889418669.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "本日午前中に日間を15メートル一間と無料で交換できます",
+      "retrySha256": "d3ee1d82a8d1c112757e12c0006a3abfcfe54e16106d727259f799335d11307c",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:reading:read-guestbook-01/options/3/0",
+      "asrStatus": "review",
+      "text": "投稿の送信日順",
+      "spoken": "投稿のそうしんび順",
+      "recognized": "投稿の送信備受",
+      "src": "./audio/generated/ja/jf_alpha/8b4cf789970cbce8621197aebfb33008.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "投稿の送信美術",
+      "retrySha256": "a9470a2632dae670d7b0387959a227647ac4b8b00ec264eed3c51b5312351ab0",
+      "retryPublished": false
+    },
+    {
       "token": "en:reading:read-sound-bag/documents/2/text/6",
       "humanReview": {
         "status": "required",
@@ -7785,6 +8203,44 @@
       "retrySha256": "61ad52b78ecfaa08973036544e28c97ac9a5bdad08439758ed637b627ec935a7",
       "retryPublished": true,
       "retrySrc": "./audio/generated/en/af_heart/ea5963d82fcdac5dabe2a1f4c0073c02.m4a"
+    },
+    {
+      "token": "ja:grammar:gram-time-13/sentence/0",
+      "asrStatus": "review",
+      "text": "町が 2018 年に最初の許可証を発行した際、有効期間はわずか6か月でした。",
+      "spoken": "町が 二千十八 年に最初の許可証を発行した際、有効期間はわずかろっかげつでした。",
+      "recognized": "町が2018年に最初の許可証を発行した最有効期間はわずか6ヶ月でした。",
+      "src": "./audio/generated/ja/jf_alpha/12b95156722192b3706a787b171acd1c.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "町が2018年に最初の許可賞を発行した最有効期間はわずか6ヶ月でした",
+      "retrySha256": "2fb74023db30cdb3616dacf7ef9216136e7e662a49c649b225cbd2e290733be9",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:grammar:gram-lexis-27/sentence/0",
+      "asrStatus": "review",
+      "text": "現在の通行証が切れる前に窓口へ電話し、有効期間をさらに1か月延長してください。",
+      "spoken": "現在の通行証が切れる前に窓口へ電話し、有効期間をさらにいっかげつ延長してください。",
+      "recognized": "現在の通行証が切れる前に窓口へ電話し、有効期間をさらに1ヶ月延長してください。",
+      "src": "./audio/generated/ja/jf_alpha/5db00db808ea5af015e6afe15b55a251.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "現在の通行証が切れる前に窓口へ電話し、有効期間をさらに1ヶ月延長してください。",
+      "retrySha256": "b46114168eb3181d2b383b946eb89146bfbbe68a48093a4b68a60cc3936cf25f",
+      "retryPublished": false
     },
     {
       "token": "en:vocab:lex-4d87d824/meaning",
@@ -10145,6 +10601,25 @@
       "retryPublished": false
     },
     {
+      "token": "ja:vocab:v-regional/humor/0",
+      "asrStatus": "review",
+      "text": "地域統括マネージャーは六つの拠点を回り、なぜか六か所すべてで傘をなくします。",
+      "spoken": "地域統括マネージャーは六つの拠点を回り、なぜかろっかしょすべてで傘をなくします。",
+      "recognized": "地域統括マネージャーは6つの拠点を回りなぜか6カ所すべてで傘をなくします。",
+      "src": "./audio/generated/ja/jf_alpha/60feaaafe3ec26436c36c949cfcdee00.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "地域統括マネージャーは、6つの拠点を周りなぜか6箇所すべてで傘を無くします。",
+      "retrySha256": "3e22bcd7d6428fc184bc7c152a66cf84ca0bfbcfb733e8faede5925b59bd0678",
+      "retryPublished": false
+    },
+    {
       "token": "ja:vocab:v-optional/humor/0",
       "asrStatus": "review",
       "text": "参加は任意ですが、なぜか会議の招待には至急のリマインダーが三件付いています。",
@@ -10180,6 +10655,25 @@
       "asrAttemptCount": 2,
       "retryRecognized": "時間通りに来たコンサルタントは、受付係が食べにくいサンドイッチにかぶりつく瞬間に到着しました。",
       "retrySha256": "f9a9b4cc2453505fc3a722fc55ce998dbb97edf7f68850e31ad4224f93755b8c",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-gradual/humor/0",
+      "asrStatus": "review",
+      "text": "オフィス改装は着実にゆっくり進み、天井板がない場所は一か所から二か所に増えました。",
+      "spoken": "オフィス改装は着実にゆっくり進み、天井板がない場所はいっかしょから二か所に増えました。",
+      "recognized": "オフィス階層は着実にゆっくり進み、天井板がない場所は一箇所から二箇所に増えました。",
+      "src": "./audio/generated/ja/jf_alpha/b2c1b540f5479d56d4adf61dbd19a3cb.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "オーフィス回送は、着実にゆっくり進み、天井版が無い場所は1箇所から2箇所に増えました。",
+      "retrySha256": "fa0de7acbdde6b5cbf37980ac4b536e5aa2784290d73e0d42d4983b48f784d38",
       "retryPublished": false
     },
     {
@@ -10370,6 +10864,25 @@
       "asrAttemptCount": 2,
       "retryRecognized": "贈答品の詰め合わせには、取引先の好物意識と賛否の分かれる香りのキャンドルが入っていました。",
       "retrySha256": "06e24e9ca442931e8e40802d6f7eb3e1d7a29a9a3a26a371fa038726b7bcabdf",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-alteration/humor/0",
+      "asrStatus": "review",
+      "text": "ジャケットのお直しは一か所だけなのに、三回の試着と委員会の話合いが必要になりました。",
+      "spoken": "ジャケットのお直しはいっかしょだけなのに、三回の試着と委員会の話合いが必要になりました。",
+      "recognized": "ジャケットのお直しは一箇所だけ、なのに3回の試着と委員会の話し合いが必要になりました。",
+      "src": "./audio/generated/ja/jf_alpha/cbae8c784e921f0faa915d2ecdc7da18.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "ジャケット脳を治しは1箇所だけ、なのに3回の試着とイーン回の話し合いが必要になりました。",
+      "retrySha256": "f323226bed320c44c553cac2ccea00ceb3bff2936b8afddb83218f65cd3ce730",
       "retryPublished": false
     },
     {
@@ -10677,6 +11190,25 @@
       "retryPublished": false
     },
     {
+      "token": "ja:vocab:v-commute/humor/0",
+      "asrStatus": "review",
+      "text": "新しい通勤路は十歩。途中、冷蔵庫に寄ってつい食べ過ぎる分も込みだ。",
+      "spoken": "新しい通勤路はじゅっぽ。途中、冷蔵庫に寄ってつい食べ過ぎる分も込みだ。",
+      "recognized": "新しい通勤路は、ちゅっぽ途中冷蔵庫に寄ってついたべすぎる分も込みだ。",
+      "src": "./audio/generated/ja/jf_alpha/533c065eacc0fe540d3be707f7893aaa.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "新しい通勤路は、出歩途中冷蔵庫に寄ってついたべすぎる分も込みだ",
+      "retrySha256": "cce01d66e254742108b3869748c7b15cdb59ac70cdc2d194328e815e5b0631d6",
+      "retryPublished": false
+    },
+    {
       "token": "ja:vocab:v-roster/humor/0",
       "asrStatus": "review",
       "text": "金曜の当番表では昼食係が三人。皿洗いに名乗り出る勇者はまだいません。",
@@ -10946,9 +11478,9 @@
       "token": "ja:vocab:v-offload/humor/0",
       "asrStatus": "review",
       "text": "箱一つを降ろすのに六人頼んだ。中身は折りたたみ椅子六脚だった。",
-      "spoken": "箱一つを降ろすのに六人頼んだ。中身は折りたたみ椅子六脚だった。",
-      "recognized": "箱一つを下ろすのに、6人頼んだ中身は折りたたみ椅子6脚だった。",
-      "src": "./audio/generated/ja/jf_alpha/de28ca240daec337d0cdca62c490936f.m4a",
+      "spoken": "箱一つを降ろすのに六人頼んだ。中身は折りたたみ椅子ろっきゃくだった。",
+      "recognized": "箱一つを下ろすのに6人頼んだ中身は折りたたみ椅子6脚だった。",
+      "src": "./audio/generated/ja/jf_alpha/76ccc7af09045f7875126445a4ddcc42.m4a",
       "triage": {
         "category": "meaning-tense-or-omission",
         "priority": "normal",
@@ -10957,8 +11489,8 @@
       "retried": true,
       "synthesisAttemptCount": 2,
       "asrAttemptCount": 2,
-      "retryRecognized": "箱一つを下ろすのに6人頼んだ中身は折りたたみ椅子6脚だった",
-      "retrySha256": "df8daf745edb662ed7379652d4cb656882c9c5618d4c20e53081e5fd9a408349",
+      "retryRecognized": "箱1つを下ろすのに6人頼んだ中身は折り畳す6客だった",
+      "retrySha256": "3f08320abfa4c255a550b8d43231da72ee0ca5a6532ff030a6940bbc0be5f508",
       "retryPublished": false
     },
     {
@@ -11513,6 +12045,25 @@
       "retryPublished": false
     },
     {
+      "token": "ja:vocab:v-plant/humor/0",
+      "asrStatus": "review",
+      "text": "うちの傘工場は一か所だけ雨漏りします。ちょうど都合よく試験場の真上です。",
+      "spoken": "うちの傘工場はいっかしょだけ雨漏りします。ちょうど都合よく試験場の真上です。",
+      "recognized": "うちの傘工場は一箇所だけ雨漏りします。 ちょうど都合よく試験場の真上です。",
+      "src": "./audio/generated/ja/jf_alpha/175f8794a3ef0f58a797aacfe6712e9c.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "うちの傘工場は1箇所だけ余りします ちょうど都合よく試験上の真上です",
+      "retrySha256": "7226fa91dd1f08e2489f5928d4e37997fda0a7c4e314650e98584a09928be002",
+      "retryPublished": false
+    },
+    {
       "token": "ja:vocab:v-analysis/humor/0",
       "asrStatus": "review",
       "text": "一週間かけて分析した結果、たいてい木曜日の次は金曜日だと分かりました。",
@@ -11757,6 +12308,25 @@
       "asrAttemptCount": 2,
       "retryRecognized": "出張費の生産申請にはバスの乗車券1枚とその1枚の正当性を訴える説明3枚を付けました",
       "retrySha256": "d70fee92cba984bb7fe57e993c5be224e65e7521f34e9c2773438acaac63c001",
+      "retryPublished": false
+    },
+    {
+      "token": "ja:vocab:v-claim-collect/humor/0",
+      "asrStatus": "review",
+      "text": "受付が傘屋を開けるようになる前に、ご自分の傘をお引き取りください。",
+      "spoken": "受付が傘屋をあけるようになる前に、ご自分の傘をお引き取りください。",
+      "recognized": "受付が傘屋を開けるようになる前にご、自分の傘を引き取りください。",
+      "src": "./audio/generated/ja/jf_alpha/47ff104a55b800b8ca2c903ffb70fd74.m4a",
+      "triage": {
+        "category": "meaning-tense-or-omission",
+        "priority": "normal",
+        "note": "Check words, tense, numbers and omissions against the audio; the transcript alone cannot identify the cause."
+      },
+      "retried": true,
+      "synthesisAttemptCount": 2,
+      "asrAttemptCount": 2,
+      "retryRecognized": "受付が火災屋を開けるようになる前にご自分の火災を引き取りください",
+      "retrySha256": "f95b391e026b75d69abfc8aadfb22f9b419a381da9227100ea65c7472d88578f",
       "retryPublished": false
     },
     {
@@ -13796,9 +14366,15 @@
     }
   ],
   "warnings": [
+    "WARN: remaining review after 2 actual ASR attempts ja:part2:p2-172/options/1/0",
     "WARN: remaining review after 2 actual ASR attempts en:listening:p4-g01-q3/options/0/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:listening:p3-g06-q3/options/3/0",
     "WARN: remaining review after 2 actual ASR attempts en:listening:p4-g26-q1/options/2/0",
     "WARN: remaining review after 2 actual ASR attempts en:vocab:v-aisle/meaning",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-installment-plan/example/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-startup/example/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-initially/example/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-productivity/example/0",
     "WARN: remaining review after 2 actual ASR attempts en:vocab:v-assess/meaning",
     "WARN: remaining review after 2 actual ASR attempts en:vocab:v-excess/meaning",
     "WARN: remaining review after 2 actual ASR attempts en:vocab:v-excess/collocation/0",
@@ -13839,6 +14415,7 @@
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-eager/meaning",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-encourage/paraphrase/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-eventually/example/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-fulfill/example/0",
     "WARN: remaining review after 2 actual ASR attempts en:vocab:v-identify/paraphrase/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-investigate/example/0",
     "WARN: remaining review after 2 actual ASR attempts en:vocab:v-involve/meaning",
@@ -13900,8 +14477,25 @@
     "WARN: remaining review after 2 actual ASR attempts en:vocab:v-undergo/clozeDistractors/0/0",
     "WARN: remaining review after 2 actual ASR attempts en:vocab:v-undergo/clozeDistractors/1/0",
     "WARN: remaining review after 2 actual ASR attempts en:vocab:v-utilize/clozeDistractors/2/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:reading:read-bikes-03/options/2/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:reading:read-coat-04/prompt/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:reading:read-water-01/prompt/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:reading:read-bags-04/prompt/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:reading:read-flowers-04/prompt/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:reading:read-mixer-03/prompt/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:reading:read-uniforms-04/prompt/0",
     "WARN: remaining review after 2 actual ASR attempts en:reading:read-sound-check/documents/0/text/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:reading:read-bins-04/prompt/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:reading:read-calendar-03/prompt/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:reading:read-blade-03/prompt/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:reading:read-grant-04/prompt/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:reading:read-archive-04/prompt/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:reading:read-market-04/prompt/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:reading:read-fabric/documents/2/text/1",
+    "WARN: remaining review after 2 actual ASR attempts ja:reading:read-guestbook-01/options/3/0",
     "WARN: remaining review after 2 actual ASR attempts en:reading:read-sound-bag/documents/2/text/6",
+    "WARN: remaining review after 2 actual ASR attempts ja:grammar:gram-time-13/sentence/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:grammar:gram-lexis-27/sentence/0",
     "WARN: remaining review after 2 actual ASR attempts en:vocab:lex-4d87d824/meaning",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:lex-882dcd4c/meaning",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:cg-available-valuable/difference/0",
@@ -14026,8 +14620,10 @@
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-insufficient/humor/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-adequate/humor/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-internal/humor/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-regional/humor/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-optional/humor/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-punctual/humor/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-gradual/humor/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-feasible/humor/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-caterer/humor/0",
     "WARN: remaining review after 2 actual ASR attempts en:vocab:v-ingredient/humor/0",
@@ -14038,6 +14634,7 @@
     "WARN: remaining review after 2 actual ASR attempts en:vocab:v-jet-lag/humor/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-coupon/humor/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-assortment/humor/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-alteration/humor/0",
     "WARN: remaining review after 2 actual ASR attempts en:vocab:v-seam/humor/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-washable/humor/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-premiere/humor/0",
@@ -14054,6 +14651,7 @@
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-coordinator/humor/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-recruiter/humor/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-commission/humor/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-commute/humor/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-roster/humor/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-renewal/humor/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-dismissal/humor/0",
@@ -14098,6 +14696,7 @@
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-subscribe/humor/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-client/humor/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-mechanic/humor/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-plant/humor/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-analysis/humor/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-conclude/humor/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-transportation/humor/0",
@@ -14111,6 +14710,7 @@
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-run-series/humor/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-fine-penalty/humor/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-claim-request/humor/0",
+    "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-claim-collect/humor/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-file-document/humor/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-interest-finance/humor/0",
     "WARN: remaining review after 2 actual ASR attempts ja:vocab:v-excess-extra/humor/0",
@@ -14197,11 +14797,11 @@
     "WARN: remaining review after 2 actual ASR attempts en:labels:labels/af_bella/A"
   ],
   "uniqueFiles": 17598,
-  "historicalFiles": 5363,
+  "historicalFiles": 5494,
   "orphanFiles": [],
   "unexpectedMetadataFiles": [],
   "pendingInputCorrections": [],
-  "audioBytes": 384546977,
+  "audioBytes": 384554719,
   "allowIncomplete": false,
   "strictQuality": false
 }

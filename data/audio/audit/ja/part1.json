@@ -389,20 +389,9 @@
       "sha256": "1b47292f37f2ec2c89041332993fb4de7ef2011187a372959cdcccc168fd21a0",
       "voiceId": "jf_alpha",
       "fingerprint": "2aa15eaa2a1358612972676e1b106e893fd2b2251cae0940127f53d1a9bb0db4",
-      "status": "matched",
       "expected": "テーブルの下の引き出しを閉めている人がいます。",
-      "spoken": "テーブルの下の引き出しを閉めている人がいます。",
+      "spoken": "テーブルのしたの引き出しを閉めている人がいます。",
       "recognized": "テーブルの下の引き出しを締めている人がいます",
-      "metric": "CER",
-      "errorRate": 0.0455,
-      "phonemeErrorRate": 0.0,
-      "differences": [
-        {
-          "operation": "replace",
-          "expected": "閉",
-          "recognized": "締"
-        }
-      ],
       "segments": [
         {
           "start": 0.0,
@@ -428,7 +417,210 @@
         "prompt": null,
         "vadFilter": false
       },
-      "singleFileVerification": true
+      "singleFileVerification": true,
+      "recognitionAttempts": 1,
+      "status": "matched",
+      "metric": "CER",
+      "errorRate": 0.0435,
+      "phonemeErrorRate": 0.0,
+      "differences": [
+        {
+          "operation": "replace",
+          "expected": "閉",
+          "recognized": "締"
+        }
+      ],
+      "comparison": {
+        "equivalent": true,
+        "ruleVersion": "strict-audio-equivalence-1",
+        "language": "ja",
+        "expectedSpoken": "テーブルのしたの引き出しを閉めている人がいます。",
+        "recognized": "テーブルの下の引き出しを締めている人がいます",
+        "reasons": [
+          "author-number-and-input-normalization",
+          "exact-japanese-reading"
+        ],
+        "normalizedExpected": "テエブルノシタノヒキダシオシメテイルヒトガイマス",
+        "normalizedRecognized": "テエブルノシタノヒキダシオシメテイルヒトガイマス",
+        "proofExpected": "テエブルノシタノヒキダシオシメテイルヒトガイマス",
+        "proofRecognized": "テエブルノシタノヒキダシオシメテイルヒトガイマス",
+        "provenance": {
+          "comparison": "exact transforms only; no edit-distance acceptance",
+          "cmudict": "1.1.3",
+          "fugashi": "1.5.2",
+          "unidic": "1.1.0",
+          "pykakasi": "2.3.0",
+          "normalizer": "normalize",
+          "phonemeOverride": false,
+          "articlePolicyEnabled": true,
+          "ruleFileSha256": "6ac8fe0766f5011bb9b6c38070e567530873afbc9e5fb0f5a180611ac7b71d11",
+          "normalizerFileSha256": "14cf1ff96a1aa15ce3bdf874cf18d8f50ba2d6fc946b12e66073f2ac82f2e3da",
+          "sourceTextSha256": "ce0da8ff6caf2087419396d138626da2ad6f4c30051975cc22b6ab8e1eee4173"
+        },
+        "readingTrace": {
+          "expected": [
+            {
+              "surface": "テーブル",
+              "reading": "テーブル",
+              "normalized": "テエブル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "した",
+              "reading": "シタ",
+              "normalized": "シタ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "引き出し",
+              "reading": "ヒキダシ",
+              "normalized": "ヒキダシ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "を",
+              "reading": "オ",
+              "normalized": "オ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "閉め",
+              "reading": "シメ",
+              "normalized": "シメ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "て",
+              "reading": "テ",
+              "normalized": "テ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "いる",
+              "reading": "イル",
+              "normalized": "イル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "人",
+              "reading": "ヒト",
+              "normalized": "ヒト",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "が",
+              "reading": "ガ",
+              "normalized": "ガ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "い",
+              "reading": "イ",
+              "normalized": "イ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ます",
+              "reading": "マス",
+              "normalized": "マス",
+              "method": "unidic-pron"
+            }
+          ],
+          "recognized": [
+            {
+              "surface": "テーブル",
+              "reading": "テーブル",
+              "normalized": "テエブル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "した",
+              "reading": "シタ",
+              "normalized": "シタ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "引き出し",
+              "reading": "ヒキダシ",
+              "normalized": "ヒキダシ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "を",
+              "reading": "オ",
+              "normalized": "オ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "締め",
+              "reading": "シメ",
+              "normalized": "シメ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "て",
+              "reading": "テ",
+              "normalized": "テ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "いる",
+              "reading": "イル",
+              "normalized": "イル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "人",
+              "reading": "ヒト",
+              "normalized": "ヒト",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "が",
+              "reading": "ガ",
+              "normalized": "ガ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "い",
+              "reading": "イ",
+              "normalized": "イ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ます",
+              "reading": "マス",
+              "normalized": "マス",
+              "method": "unidic-pron"
+            }
+          ]
+        },
+        "audioSha256": "1b47292f37f2ec2c89041332993fb4de7ef2011187a372959cdcccc168fd21a0"
+      }
     },
     "p1-002/options/2/0": {
       "key": "p1-002/options/2/0",
@@ -2612,14 +2804,9 @@
       "sha256": "53b881074585f5f49a51ca4ff70f74e459a6ed577cba3136ca5df6de3dc72f69",
       "voiceId": "jf_alpha",
       "fingerprint": "9d059f6795e17e21077eb7674e8a0f21eb0452536611e8dbfb2b1ec79d788799",
-      "status": "matched",
       "expected": "ティーポットがテーブルの下に置かれています。",
-      "spoken": "ティーポットがテーブルの下に置かれています。",
+      "spoken": "ティーポットがテーブルのしたに置かれています。",
       "recognized": "ティーポットがテーブルの下に置かれています",
-      "metric": "CER",
-      "errorRate": 0.0,
-      "phonemeErrorRate": 0.0,
-      "differences": [],
       "segments": [
         {
           "start": 0.0,
@@ -2645,7 +2832,180 @@
         "prompt": null,
         "vadFilter": false
       },
-      "singleFileVerification": true
+      "singleFileVerification": true,
+      "recognitionAttempts": 1,
+      "status": "matched",
+      "metric": "CER",
+      "errorRate": 0.0,
+      "phonemeErrorRate": 0.0,
+      "differences": [],
+      "comparison": {
+        "equivalent": true,
+        "ruleVersion": "strict-audio-equivalence-1",
+        "language": "ja",
+        "expectedSpoken": "ティーポットがテーブルのしたに置かれています。",
+        "recognized": "ティーポットがテーブルの下に置かれています",
+        "reasons": [
+          "author-number-and-input-normalization",
+          "exact-normalized-japanese-text"
+        ],
+        "normalizedExpected": "ティイポットガテエブルノシタニオカレテイマス",
+        "normalizedRecognized": "ティイポットガテエブルノシタニオカレテイマス",
+        "proofExpected": "written:ティーポットがテーブルのしたに置かれています",
+        "proofRecognized": "written:ティーポットがテーブルのしたに置かれています",
+        "provenance": {
+          "comparison": "exact transforms only; no edit-distance acceptance",
+          "cmudict": "1.1.3",
+          "fugashi": "1.5.2",
+          "unidic": "1.1.0",
+          "pykakasi": "2.3.0",
+          "normalizer": "normalize",
+          "phonemeOverride": false,
+          "articlePolicyEnabled": true,
+          "ruleFileSha256": "6ac8fe0766f5011bb9b6c38070e567530873afbc9e5fb0f5a180611ac7b71d11",
+          "normalizerFileSha256": "14cf1ff96a1aa15ce3bdf874cf18d8f50ba2d6fc946b12e66073f2ac82f2e3da",
+          "sourceTextSha256": "0e19b5e79982fa08df399404ea5356e56da89326b610a1477ee57c3628e2aaf7"
+        },
+        "readingTrace": {
+          "expected": [
+            {
+              "surface": "ティーポット",
+              "reading": "ティーポット",
+              "normalized": "ティイポット",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "が",
+              "reading": "ガ",
+              "normalized": "ガ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "テーブル",
+              "reading": "テーブル",
+              "normalized": "テエブル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "した",
+              "reading": "シタ",
+              "normalized": "シタ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "に",
+              "reading": "ニ",
+              "normalized": "ニ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "置か",
+              "reading": "オカ",
+              "normalized": "オカ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "れ",
+              "reading": "レ",
+              "normalized": "レ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "て",
+              "reading": "テ",
+              "normalized": "テ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "い",
+              "reading": "イ",
+              "normalized": "イ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ます",
+              "reading": "マス",
+              "normalized": "マス",
+              "method": "unidic-pron"
+            }
+          ],
+          "recognized": [
+            {
+              "surface": "ティーポット",
+              "reading": "ティーポット",
+              "normalized": "ティイポット",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "が",
+              "reading": "ガ",
+              "normalized": "ガ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "テーブル",
+              "reading": "テーブル",
+              "normalized": "テエブル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "した",
+              "reading": "シタ",
+              "normalized": "シタ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "に",
+              "reading": "ニ",
+              "normalized": "ニ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "置か",
+              "reading": "オカ",
+              "normalized": "オカ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "れ",
+              "reading": "レ",
+              "normalized": "レ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "て",
+              "reading": "テ",
+              "normalized": "テ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "い",
+              "reading": "イ",
+              "normalized": "イ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ます",
+              "reading": "マス",
+              "normalized": "マス",
+              "method": "unidic-pron"
+            }
+          ]
+        },
+        "audioSha256": "53b881074585f5f49a51ca4ff70f74e459a6ed577cba3136ca5df6de3dc72f69"
+      }
     },
     "p1-011/options/3/0": {
       "key": "p1-011/options/3/0",
@@ -3203,36 +3563,20 @@
     },
     "p1-014/options/0/0": {
       "key": "p1-014/options/0/0",
-      "src": "./audio/generated/ja/jf_alpha/ba281babfa2eaf2793146675b960d7fb.m4a",
-      "sha256": "cbf29897b34c6a853a597944e7c6a988907d2c064577795374cd09aa58e78f00",
+      "src": "./audio/generated/ja/jf_alpha/f953f6d9a3efe7597564521eb9d7d293.m4a",
+      "sha256": "b7a137a61115dabac07671dda7670a3539458754d19ae3f15b45eb0cff6edf90",
       "voiceId": "jf_alpha",
-      "fingerprint": "25cfa4c1577e5e270795363efc4e1fec26c2d364cbcf69867619b8e281f42cec",
-      "status": "matched",
+      "fingerprint": "4bfb306a023b5291735aa7179f93f0d8df75fcb62e556077d914e0f2c188bf78",
       "expected": "開いた箱の横でひざをついている人がいます。",
-      "spoken": "開いた箱の横でひざをついている人がいます。",
-      "recognized": "開いた箱の横で膝を付いている人がいます",
-      "metric": "CER",
-      "errorRate": 0.15,
-      "phonemeErrorRate": 0.0,
-      "differences": [
-        {
-          "operation": "replace",
-          "expected": "ひ ざ",
-          "recognized": "膝"
-        },
-        {
-          "operation": "replace",
-          "expected": "つ",
-          "recognized": "付"
-        }
-      ],
+      "spoken": "あいた箱の横でひざをついている人がいます。",
+      "recognized": "空いた箱の横で膝を付いている人がいます",
       "segments": [
         {
           "start": 0.0,
-          "end": 5.0,
-          "text": "開いた箱の横で膝を付いている人がいます",
-          "avgLogprob": -0.21424370259046555,
-          "noSpeechProb": 0.008315309882164001
+          "end": 3.0,
+          "text": "空いた箱の横で膝を付いている人がいます",
+          "avgLogprob": -0.23253876715898514,
+          "noSpeechProb": 0.005371654871851206
         }
       ],
       "recognitionMethod": "individual-beam5",
@@ -3251,7 +3595,255 @@
         "prompt": null,
         "vadFilter": false
       },
-      "singleFileVerification": true
+      "singleFileVerification": true,
+      "recognitionAttempts": 1,
+      "screening": {
+        "batchId": "b0e30a01a3868ee621a9bd11c8efa23a8caa53b47d4ae5f68cad49b60a113f37",
+        "evidence": "./data/audio/audit-batches/b0e30a01a3868ee621a9bd11c8efa23a8caa53b47d4ae5f68cad49b60a113f37.json",
+        "offset": 0.4,
+        "end": 3.5146875,
+        "boundaryStable": false,
+        "boundaryReasons": [
+          "word-in-padding"
+        ],
+        "recognized": "いた箱の横で膝をついている人がいます。",
+        "normalizedExact": false
+      },
+      "status": "matched",
+      "metric": "CER",
+      "errorRate": 0.2,
+      "phonemeErrorRate": 0.0,
+      "differences": [
+        {
+          "operation": "replace",
+          "expected": "あ",
+          "recognized": "空"
+        },
+        {
+          "operation": "replace",
+          "expected": "ひ ざ",
+          "recognized": "膝"
+        },
+        {
+          "operation": "replace",
+          "expected": "つ",
+          "recognized": "付"
+        }
+      ],
+      "comparison": {
+        "equivalent": true,
+        "ruleVersion": "strict-audio-equivalence-1",
+        "language": "ja",
+        "expectedSpoken": "あいた箱の横でひざをついている人がいます。",
+        "recognized": "空いた箱の横で膝を付いている人がいます",
+        "reasons": [
+          "exact-japanese-reading"
+        ],
+        "normalizedExpected": "アイタハコノヨコデヒザオツイテイルヒトガイマス",
+        "normalizedRecognized": "アイタハコノヨコデヒザオツイテイルヒトガイマス",
+        "proofExpected": "アイタハコノヨコデヒザオツイテイルヒトガイマス",
+        "proofRecognized": "アイタハコノヨコデヒザオツイテイルヒトガイマス",
+        "provenance": {
+          "comparison": "exact transforms only; no edit-distance acceptance",
+          "cmudict": "1.1.3",
+          "fugashi": "1.5.2",
+          "unidic": "1.1.0",
+          "pykakasi": "2.3.0",
+          "normalizer": "normalize",
+          "phonemeOverride": false,
+          "articlePolicyEnabled": true,
+          "ruleFileSha256": "6ac8fe0766f5011bb9b6c38070e567530873afbc9e5fb0f5a180611ac7b71d11",
+          "normalizerFileSha256": "14cf1ff96a1aa15ce3bdf874cf18d8f50ba2d6fc946b12e66073f2ac82f2e3da",
+          "sourceTextSha256": "0fc95267b2ad73ccef96c1d9b142c850452d8c3730e1c50d132839a6a2254601"
+        },
+        "readingTrace": {
+          "expected": [
+            {
+              "surface": "あい",
+              "reading": "アイ",
+              "normalized": "アイ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "た",
+              "reading": "タ",
+              "normalized": "タ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "箱",
+              "reading": "ハコ",
+              "normalized": "ハコ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "横",
+              "reading": "ヨコ",
+              "normalized": "ヨコ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "で",
+              "reading": "デ",
+              "normalized": "デ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ひざ",
+              "reading": "ヒザ",
+              "normalized": "ヒザ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "を",
+              "reading": "オ",
+              "normalized": "オ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "つい",
+              "reading": "ツイ",
+              "normalized": "ツイ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "て",
+              "reading": "テ",
+              "normalized": "テ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "いる",
+              "reading": "イル",
+              "normalized": "イル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "人",
+              "reading": "ヒト",
+              "normalized": "ヒト",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "が",
+              "reading": "ガ",
+              "normalized": "ガ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "い",
+              "reading": "イ",
+              "normalized": "イ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ます",
+              "reading": "マス",
+              "normalized": "マス",
+              "method": "unidic-pron"
+            }
+          ],
+          "recognized": [
+            {
+              "surface": "空い",
+              "reading": "アイ",
+              "normalized": "アイ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "た",
+              "reading": "タ",
+              "normalized": "タ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "箱",
+              "reading": "ハコ",
+              "normalized": "ハコ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "横",
+              "reading": "ヨコ",
+              "normalized": "ヨコ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "で",
+              "reading": "デ",
+              "normalized": "デ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "膝",
+              "reading": "ヒザ",
+              "normalized": "ヒザ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "を",
+              "reading": "オ",
+              "normalized": "オ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "付い",
+              "reading": "ツイ",
+              "normalized": "ツイ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "て",
+              "reading": "テ",
+              "normalized": "テ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "いる",
+              "reading": "イル",
+              "normalized": "イル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "人",
+              "reading": "ヒト",
+              "normalized": "ヒト",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "が",
+              "reading": "ガ",
+              "normalized": "ガ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "い",
+              "reading": "イ",
+              "normalized": "イ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ます",
+              "reading": "マス",
+              "normalized": "マス",
+              "method": "unidic-pron"
+            }
+          ]
+        },
+        "audioSha256": "b7a137a61115dabac07671dda7670a3539458754d19ae3f15b45eb0cff6edf90"
+      }
     },
     "p1-014/options/1/0": {
       "key": "p1-014/options/1/0",
@@ -3850,14 +4442,9 @@
       "sha256": "b82bf723e800bd189f48a95ac798787ae8f0ab94179d21c5b82a1a3afae662a1",
       "voiceId": "jf_alpha",
       "fingerprint": "b9bb86d2dae6a7c6996bd53aaad0854ba4dc3862bb0564eda318f6f6cad8b9de",
-      "status": "matched",
       "expected": "木の下に座っている人がいます。",
-      "spoken": "木の下に座っている人がいます。",
+      "spoken": "木のしたに座っている人がいます。",
       "recognized": "木の下に座っている人がいます",
-      "metric": "CER",
-      "errorRate": 0.0,
-      "phonemeErrorRate": 0.0,
-      "differences": [],
       "segments": [
         {
           "start": 0.0,
@@ -3883,7 +4470,180 @@
         "prompt": null,
         "vadFilter": false
       },
-      "singleFileVerification": true
+      "singleFileVerification": true,
+      "recognitionAttempts": 1,
+      "status": "matched",
+      "metric": "CER",
+      "errorRate": 0.0,
+      "phonemeErrorRate": 0.0,
+      "differences": [],
+      "comparison": {
+        "equivalent": true,
+        "ruleVersion": "strict-audio-equivalence-1",
+        "language": "ja",
+        "expectedSpoken": "木のしたに座っている人がいます。",
+        "recognized": "木の下に座っている人がいます",
+        "reasons": [
+          "author-number-and-input-normalization",
+          "exact-normalized-japanese-text"
+        ],
+        "normalizedExpected": "キノシタニスワッテイルヒトガイマス",
+        "normalizedRecognized": "キノシタニスワッテイルヒトガイマス",
+        "proofExpected": "written:木のしたに座っている人がいます",
+        "proofRecognized": "written:木のしたに座っている人がいます",
+        "provenance": {
+          "comparison": "exact transforms only; no edit-distance acceptance",
+          "cmudict": "1.1.3",
+          "fugashi": "1.5.2",
+          "unidic": "1.1.0",
+          "pykakasi": "2.3.0",
+          "normalizer": "normalize",
+          "phonemeOverride": false,
+          "articlePolicyEnabled": true,
+          "ruleFileSha256": "6ac8fe0766f5011bb9b6c38070e567530873afbc9e5fb0f5a180611ac7b71d11",
+          "normalizerFileSha256": "14cf1ff96a1aa15ce3bdf874cf18d8f50ba2d6fc946b12e66073f2ac82f2e3da",
+          "sourceTextSha256": "ff7fdde8180d14b15b8aae968337dcf9f02c78d58f983894e177430e7cdba869"
+        },
+        "readingTrace": {
+          "expected": [
+            {
+              "surface": "木",
+              "reading": "キ",
+              "normalized": "キ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "した",
+              "reading": "シタ",
+              "normalized": "シタ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "に",
+              "reading": "ニ",
+              "normalized": "ニ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "座っ",
+              "reading": "スワッ",
+              "normalized": "スワッ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "て",
+              "reading": "テ",
+              "normalized": "テ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "いる",
+              "reading": "イル",
+              "normalized": "イル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "人",
+              "reading": "ヒト",
+              "normalized": "ヒト",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "が",
+              "reading": "ガ",
+              "normalized": "ガ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "い",
+              "reading": "イ",
+              "normalized": "イ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ます",
+              "reading": "マス",
+              "normalized": "マス",
+              "method": "unidic-pron"
+            }
+          ],
+          "recognized": [
+            {
+              "surface": "木",
+              "reading": "キ",
+              "normalized": "キ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "した",
+              "reading": "シタ",
+              "normalized": "シタ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "に",
+              "reading": "ニ",
+              "normalized": "ニ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "座っ",
+              "reading": "スワッ",
+              "normalized": "スワッ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "て",
+              "reading": "テ",
+              "normalized": "テ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "いる",
+              "reading": "イル",
+              "normalized": "イル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "人",
+              "reading": "ヒト",
+              "normalized": "ヒト",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "が",
+              "reading": "ガ",
+              "normalized": "ガ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "い",
+              "reading": "イ",
+              "normalized": "イ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ます",
+              "reading": "マス",
+              "normalized": "マス",
+              "method": "unidic-pron"
+            }
+          ]
+        },
+        "audioSha256": "b82bf723e800bd189f48a95ac798787ae8f0ab94179d21c5b82a1a3afae662a1"
+      }
     },
     "p1-017/options/0/0": {
       "key": "p1-017/options/0/0",
@@ -6148,31 +6908,20 @@
     },
     "p1-026/options/2/0": {
       "key": "p1-026/options/2/0",
-      "src": "./audio/generated/ja/jf_alpha/e7f7be69c66873a93a38df86372a37cc.m4a",
-      "sha256": "82092296a9a56d0764bb047aaa6c2ba4de52a7ea7d4dce2d6bbd7e04e6a9f140",
+      "src": "./audio/generated/ja/jf_alpha/7e0b52766537a2c70bb9156eedd460ae.m4a",
+      "sha256": "89f1978f1ac420f7b4a4609821aeb2756d2e8cd4c356332f74c1106b580f7523",
       "voiceId": "jf_alpha",
-      "fingerprint": "ad0b692edaed1c00ba6f10a9d3b1f39ad1cb246e2cb652bbb5708ff43ef5bdc7",
-      "status": "matched",
+      "fingerprint": "327a12a89ab7dc9a8b6c6c18ae772f5bc6ab1ad152aafcaef8024ab678f5471d",
       "expected": "カップがテーブルの下で逆さに置かれています。",
-      "spoken": "カップがテーブルの下で逆さに置かれています。",
-      "recognized": "カップがテーブルのもとで逆さに置かれています",
-      "metric": "CER",
-      "errorRate": 0.0952,
-      "phonemeErrorRate": 0.0,
-      "differences": [
-        {
-          "operation": "replace",
-          "expected": "下",
-          "recognized": "も と"
-        }
-      ],
+      "spoken": "カップがテーブルのしたで逆さに置かれています。",
+      "recognized": "カップがテーブルの下で逆さに置かれています",
       "segments": [
         {
           "start": 0.0,
           "end": 5.0,
-          "text": "カップがテーブルのもとで逆さに置かれています",
-          "avgLogprob": -0.18378093229098755,
-          "noSpeechProb": 0.0014585605822503567
+          "text": "カップがテーブルの下で逆さに置かれています",
+          "avgLogprob": -0.1933534230504717,
+          "noSpeechProb": 0.004104049876332283
         }
       ],
       "recognitionMethod": "individual-beam5",
@@ -6191,7 +6940,216 @@
         "prompt": null,
         "vadFilter": false
       },
-      "singleFileVerification": true
+      "singleFileVerification": true,
+      "recognitionAttempts": 1,
+      "screening": {
+        "batchId": "b0e30a01a3868ee621a9bd11c8efa23a8caa53b47d4ae5f68cad49b60a113f37",
+        "evidence": "./data/audio/audit-batches/b0e30a01a3868ee621a9bd11c8efa23a8caa53b47d4ae5f68cad49b60a113f37.json",
+        "offset": 4.1146875,
+        "end": 7.2720625,
+        "boundaryStable": false,
+        "boundaryReasons": [
+          "word-crosses-file-boundary"
+        ],
+        "recognized": "カップがテーブルの下で逆さに置かれています。",
+        "normalizedExact": true
+      },
+      "status": "matched",
+      "metric": "CER",
+      "errorRate": 0.0,
+      "phonemeErrorRate": 0.0,
+      "differences": [],
+      "comparison": {
+        "equivalent": true,
+        "ruleVersion": "strict-audio-equivalence-1",
+        "language": "ja",
+        "expectedSpoken": "カップがテーブルのしたで逆さに置かれています。",
+        "recognized": "カップがテーブルの下で逆さに置かれています",
+        "reasons": [
+          "author-number-and-input-normalization",
+          "exact-normalized-japanese-text"
+        ],
+        "normalizedExpected": "カップガテエブルノシタデサカサニオカレテイマス",
+        "normalizedRecognized": "カップガテエブルノシタデサカサニオカレテイマス",
+        "proofExpected": "written:カップがテーブルのしたで逆さに置かれています",
+        "proofRecognized": "written:カップがテーブルのしたで逆さに置かれています",
+        "provenance": {
+          "comparison": "exact transforms only; no edit-distance acceptance",
+          "cmudict": "1.1.3",
+          "fugashi": "1.5.2",
+          "unidic": "1.1.0",
+          "pykakasi": "2.3.0",
+          "normalizer": "normalize",
+          "phonemeOverride": false,
+          "articlePolicyEnabled": true,
+          "ruleFileSha256": "6ac8fe0766f5011bb9b6c38070e567530873afbc9e5fb0f5a180611ac7b71d11",
+          "normalizerFileSha256": "14cf1ff96a1aa15ce3bdf874cf18d8f50ba2d6fc946b12e66073f2ac82f2e3da",
+          "sourceTextSha256": "fa13ec879044988bc94879a1f761d7010476bce3a90f7c47cb9c7aaa0b11f532"
+        },
+        "readingTrace": {
+          "expected": [
+            {
+              "surface": "カップ",
+              "reading": "カップ",
+              "normalized": "カップ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "が",
+              "reading": "ガ",
+              "normalized": "ガ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "テーブル",
+              "reading": "テーブル",
+              "normalized": "テエブル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "した",
+              "reading": "シタ",
+              "normalized": "シタ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "で",
+              "reading": "デ",
+              "normalized": "デ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "逆さ",
+              "reading": "サカサ",
+              "normalized": "サカサ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "に",
+              "reading": "ニ",
+              "normalized": "ニ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "置か",
+              "reading": "オカ",
+              "normalized": "オカ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "れ",
+              "reading": "レ",
+              "normalized": "レ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "て",
+              "reading": "テ",
+              "normalized": "テ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "い",
+              "reading": "イ",
+              "normalized": "イ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ます",
+              "reading": "マス",
+              "normalized": "マス",
+              "method": "unidic-pron"
+            }
+          ],
+          "recognized": [
+            {
+              "surface": "カップ",
+              "reading": "カップ",
+              "normalized": "カップ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "が",
+              "reading": "ガ",
+              "normalized": "ガ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "テーブル",
+              "reading": "テーブル",
+              "normalized": "テエブル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "した",
+              "reading": "シタ",
+              "normalized": "シタ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "で",
+              "reading": "デ",
+              "normalized": "デ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "逆さ",
+              "reading": "サカサ",
+              "normalized": "サカサ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "に",
+              "reading": "ニ",
+              "normalized": "ニ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "置か",
+              "reading": "オカ",
+              "normalized": "オカ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "れ",
+              "reading": "レ",
+              "normalized": "レ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "て",
+              "reading": "テ",
+              "normalized": "テ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "い",
+              "reading": "イ",
+              "normalized": "イ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ます",
+              "reading": "マス",
+              "normalized": "マス",
+              "method": "unidic-pron"
+            }
+          ]
+        },
+        "audioSha256": "89f1978f1ac420f7b4a4609821aeb2756d2e8cd4c356332f74c1106b580f7523"
+      }
     },
     "p1-026/options/3/0": {
       "key": "p1-026/options/3/0",
@@ -6806,25 +7764,9 @@
       "sha256": "f5d2d095b25a09c68d5f777f3e30290f1da258cba73a1e0acefb7c60a76c75b7",
       "voiceId": "jf_alpha",
       "fingerprint": "aa5932edc2b0e62fae6e7e1e6fbd24081de0b000a4b65f374012cab043bdadc5",
-      "status": "matched",
       "expected": "モニターの載ったテーブルの下にごみ箱があります。",
-      "spoken": "モニターの載ったテーブルの下にごみ箱があります。",
+      "spoken": "モニターの載ったテーブルのしたにごみ箱があります。",
       "recognized": "モニターの乗ったテーブルの下にゴミ箱があります",
-      "metric": "CER",
-      "errorRate": 0.1304,
-      "phonemeErrorRate": 0.0,
-      "differences": [
-        {
-          "operation": "replace",
-          "expected": "載",
-          "recognized": "乗"
-        },
-        {
-          "operation": "replace",
-          "expected": "ご み",
-          "recognized": "ゴ ミ"
-        }
-      ],
       "segments": [
         {
           "start": 0.0,
@@ -6850,7 +7792,203 @@
         "prompt": null,
         "vadFilter": false
       },
-      "singleFileVerification": true
+      "singleFileVerification": true,
+      "recognitionAttempts": 1,
+      "status": "matched",
+      "metric": "CER",
+      "errorRate": 0.125,
+      "phonemeErrorRate": 0.0,
+      "differences": [
+        {
+          "operation": "replace",
+          "expected": "載",
+          "recognized": "乗"
+        },
+        {
+          "operation": "replace",
+          "expected": "ご み",
+          "recognized": "ゴ ミ"
+        }
+      ],
+      "comparison": {
+        "equivalent": true,
+        "ruleVersion": "strict-audio-equivalence-1",
+        "language": "ja",
+        "expectedSpoken": "モニターの載ったテーブルのしたにごみ箱があります。",
+        "recognized": "モニターの乗ったテーブルの下にゴミ箱があります",
+        "reasons": [
+          "author-number-and-input-normalization",
+          "exact-japanese-reading"
+        ],
+        "normalizedExpected": "モニタアノノッタテエブルノシタニゴミバコガアリマス",
+        "normalizedRecognized": "モニタアノノッタテエブルノシタニゴミバコガアリマス",
+        "proofExpected": "モニタアノノッタテエブルノシタニゴミバコガアリマス",
+        "proofRecognized": "モニタアノノッタテエブルノシタニゴミバコガアリマス",
+        "provenance": {
+          "comparison": "exact transforms only; no edit-distance acceptance",
+          "cmudict": "1.1.3",
+          "fugashi": "1.5.2",
+          "unidic": "1.1.0",
+          "pykakasi": "2.3.0",
+          "normalizer": "normalize",
+          "phonemeOverride": false,
+          "articlePolicyEnabled": true,
+          "ruleFileSha256": "6ac8fe0766f5011bb9b6c38070e567530873afbc9e5fb0f5a180611ac7b71d11",
+          "normalizerFileSha256": "14cf1ff96a1aa15ce3bdf874cf18d8f50ba2d6fc946b12e66073f2ac82f2e3da",
+          "sourceTextSha256": "6b081a675d2c8bf33612a508837ab3f529df92c91f559625672cd736d65a9c52"
+        },
+        "readingTrace": {
+          "expected": [
+            {
+              "surface": "モニター",
+              "reading": "モニター",
+              "normalized": "モニタア",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "載っ",
+              "reading": "ノッ",
+              "normalized": "ノッ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "た",
+              "reading": "タ",
+              "normalized": "タ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "テーブル",
+              "reading": "テーブル",
+              "normalized": "テエブル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "した",
+              "reading": "シタ",
+              "normalized": "シタ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "に",
+              "reading": "ニ",
+              "normalized": "ニ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ごみ箱",
+              "reading": "ゴミバコ",
+              "normalized": "ゴミバコ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "が",
+              "reading": "ガ",
+              "normalized": "ガ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "あり",
+              "reading": "アリ",
+              "normalized": "アリ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ます",
+              "reading": "マス",
+              "normalized": "マス",
+              "method": "unidic-pron"
+            }
+          ],
+          "recognized": [
+            {
+              "surface": "モニター",
+              "reading": "モニター",
+              "normalized": "モニタア",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "乗っ",
+              "reading": "ノッ",
+              "normalized": "ノッ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "た",
+              "reading": "タ",
+              "normalized": "タ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "テーブル",
+              "reading": "テーブル",
+              "normalized": "テエブル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "した",
+              "reading": "シタ",
+              "normalized": "シタ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "に",
+              "reading": "ニ",
+              "normalized": "ニ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ゴミ箱",
+              "reading": "ゴミバコ",
+              "normalized": "ゴミバコ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "が",
+              "reading": "ガ",
+              "normalized": "ガ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "あり",
+              "reading": "アリ",
+              "normalized": "アリ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ます",
+              "reading": "マス",
+              "normalized": "マス",
+              "method": "unidic-pron"
+            }
+          ]
+        },
+        "audioSha256": "f5d2d095b25a09c68d5f777f3e30290f1da258cba73a1e0acefb7c60a76c75b7"
+      }
     },
     "p1-030/options/2/0": {
       "key": "p1-030/options/2/0",
@@ -7351,14 +8489,9 @@
       "sha256": "2b5341c1f3131e096f10621d31c12ee87df33b6c9616d95d3ea263cbe942096b",
       "voiceId": "jf_alpha",
       "fingerprint": "632da1c47a5c6609f3ef9a530cdd812ae586658b9fd2c63f088bb2865bde944b",
-      "status": "matched",
       "expected": "2つのケースがテーブルの下にあります。",
-      "spoken": "二つのケースがテーブルの下にあります。",
+      "spoken": "二つのケースがテーブルのしたにあります。",
       "recognized": "2つのケースがテーブルの下にあります。",
-      "metric": "CER",
-      "errorRate": 0.0,
-      "phonemeErrorRate": 0.0,
-      "differences": [],
       "segments": [
         {
           "start": 0.0,
@@ -7384,7 +8517,180 @@
         "prompt": null,
         "vadFilter": false
       },
-      "singleFileVerification": true
+      "singleFileVerification": true,
+      "recognitionAttempts": 1,
+      "status": "matched",
+      "metric": "CER",
+      "errorRate": 0.0,
+      "phonemeErrorRate": 0.0,
+      "differences": [],
+      "comparison": {
+        "equivalent": true,
+        "ruleVersion": "strict-audio-equivalence-1",
+        "language": "ja",
+        "expectedSpoken": "二つのケースがテーブルのしたにあります。",
+        "recognized": "2つのケースがテーブルの下にあります。",
+        "reasons": [
+          "author-number-and-input-normalization",
+          "exact-normalized-japanese-text"
+        ],
+        "normalizedExpected": "フタツノケエスガテエブルノシタニアリマス",
+        "normalizedRecognized": "フタツノケエスガテエブルノシタニアリマス",
+        "proofExpected": "written:二つのケースがテーブルのしたにあります",
+        "proofRecognized": "written:二つのケースがテーブルのしたにあります",
+        "provenance": {
+          "comparison": "exact transforms only; no edit-distance acceptance",
+          "cmudict": "1.1.3",
+          "fugashi": "1.5.2",
+          "unidic": "1.1.0",
+          "pykakasi": "2.3.0",
+          "normalizer": "normalize",
+          "phonemeOverride": false,
+          "articlePolicyEnabled": true,
+          "ruleFileSha256": "6ac8fe0766f5011bb9b6c38070e567530873afbc9e5fb0f5a180611ac7b71d11",
+          "normalizerFileSha256": "14cf1ff96a1aa15ce3bdf874cf18d8f50ba2d6fc946b12e66073f2ac82f2e3da",
+          "sourceTextSha256": "ce7217dbf21829dd60ab1ba0f4f74e9998a7f1338c5d0a22894b29eef0071e47"
+        },
+        "readingTrace": {
+          "expected": [
+            {
+              "surface": "二",
+              "reading": "フタ",
+              "normalized": "フタ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "つ",
+              "reading": "ツ",
+              "normalized": "ツ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ケース",
+              "reading": "ケース",
+              "normalized": "ケエス",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "が",
+              "reading": "ガ",
+              "normalized": "ガ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "テーブル",
+              "reading": "テーブル",
+              "normalized": "テエブル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "した",
+              "reading": "シタ",
+              "normalized": "シタ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "に",
+              "reading": "ニ",
+              "normalized": "ニ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "あり",
+              "reading": "アリ",
+              "normalized": "アリ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ます",
+              "reading": "マス",
+              "normalized": "マス",
+              "method": "unidic-pron"
+            }
+          ],
+          "recognized": [
+            {
+              "surface": "二",
+              "reading": "フタ",
+              "normalized": "フタ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "つ",
+              "reading": "ツ",
+              "normalized": "ツ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ケース",
+              "reading": "ケース",
+              "normalized": "ケエス",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "が",
+              "reading": "ガ",
+              "normalized": "ガ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "テーブル",
+              "reading": "テーブル",
+              "normalized": "テエブル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "した",
+              "reading": "シタ",
+              "normalized": "シタ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "に",
+              "reading": "ニ",
+              "normalized": "ニ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "あり",
+              "reading": "アリ",
+              "normalized": "アリ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ます",
+              "reading": "マス",
+              "normalized": "マス",
+              "method": "unidic-pron"
+            }
+          ]
+        },
+        "audioSha256": "2b5341c1f3131e096f10621d31c12ee87df33b6c9616d95d3ea263cbe942096b"
+      }
     },
     "p1-032/options/3/0": {
       "key": "p1-032/options/3/0",
@@ -8173,14 +9479,9 @@
       "sha256": "ec86d0ffd52b52f2c3bed30bdb9a9d11a2b3771583b08a8bd5252576eca7b4f6",
       "voiceId": "jf_alpha",
       "fingerprint": "dacf21a6db4f34d1e2a1435ef35f74f54acccaab6d6d699e6dafd583db36cd26",
-      "status": "matched",
       "expected": "ロールがテーブルの下に置かれています。",
-      "spoken": "ロールがテーブルの下に置かれています。",
+      "spoken": "ロールがテーブルのしたに置かれています。",
       "recognized": "ロールがテーブルの下に置かれています",
-      "metric": "CER",
-      "errorRate": 0.0,
-      "phonemeErrorRate": 0.0,
-      "differences": [],
       "segments": [
         {
           "start": 0.0,
@@ -8206,7 +9507,180 @@
         "prompt": null,
         "vadFilter": false
       },
-      "singleFileVerification": true
+      "singleFileVerification": true,
+      "recognitionAttempts": 1,
+      "status": "matched",
+      "metric": "CER",
+      "errorRate": 0.0,
+      "phonemeErrorRate": 0.0,
+      "differences": [],
+      "comparison": {
+        "equivalent": true,
+        "ruleVersion": "strict-audio-equivalence-1",
+        "language": "ja",
+        "expectedSpoken": "ロールがテーブルのしたに置かれています。",
+        "recognized": "ロールがテーブルの下に置かれています",
+        "reasons": [
+          "author-number-and-input-normalization",
+          "exact-normalized-japanese-text"
+        ],
+        "normalizedExpected": "ロオルガテエブルノシタニオカレテイマス",
+        "normalizedRecognized": "ロオルガテエブルノシタニオカレテイマス",
+        "proofExpected": "written:ロールがテーブルのしたに置かれています",
+        "proofRecognized": "written:ロールがテーブルのしたに置かれています",
+        "provenance": {
+          "comparison": "exact transforms only; no edit-distance acceptance",
+          "cmudict": "1.1.3",
+          "fugashi": "1.5.2",
+          "unidic": "1.1.0",
+          "pykakasi": "2.3.0",
+          "normalizer": "normalize",
+          "phonemeOverride": false,
+          "articlePolicyEnabled": true,
+          "ruleFileSha256": "6ac8fe0766f5011bb9b6c38070e567530873afbc9e5fb0f5a180611ac7b71d11",
+          "normalizerFileSha256": "14cf1ff96a1aa15ce3bdf874cf18d8f50ba2d6fc946b12e66073f2ac82f2e3da",
+          "sourceTextSha256": "3ad37f9198479647a09144047920ba394ed11bf587ebc71876f70ff202c9510b"
+        },
+        "readingTrace": {
+          "expected": [
+            {
+              "surface": "ロール",
+              "reading": "ロール",
+              "normalized": "ロオル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "が",
+              "reading": "ガ",
+              "normalized": "ガ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "テーブル",
+              "reading": "テーブル",
+              "normalized": "テエブル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "した",
+              "reading": "シタ",
+              "normalized": "シタ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "に",
+              "reading": "ニ",
+              "normalized": "ニ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "置か",
+              "reading": "オカ",
+              "normalized": "オカ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "れ",
+              "reading": "レ",
+              "normalized": "レ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "て",
+              "reading": "テ",
+              "normalized": "テ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "い",
+              "reading": "イ",
+              "normalized": "イ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ます",
+              "reading": "マス",
+              "normalized": "マス",
+              "method": "unidic-pron"
+            }
+          ],
+          "recognized": [
+            {
+              "surface": "ロール",
+              "reading": "ロール",
+              "normalized": "ロオル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "が",
+              "reading": "ガ",
+              "normalized": "ガ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "テーブル",
+              "reading": "テーブル",
+              "normalized": "テエブル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "した",
+              "reading": "シタ",
+              "normalized": "シタ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "に",
+              "reading": "ニ",
+              "normalized": "ニ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "置か",
+              "reading": "オカ",
+              "normalized": "オカ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "れ",
+              "reading": "レ",
+              "normalized": "レ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "て",
+              "reading": "テ",
+              "normalized": "テ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "い",
+              "reading": "イ",
+              "normalized": "イ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ます",
+              "reading": "マス",
+              "normalized": "マス",
+              "method": "unidic-pron"
+            }
+          ]
+        },
+        "audioSha256": "ec86d0ffd52b52f2c3bed30bdb9a9d11a2b3771583b08a8bd5252576eca7b4f6"
+      }
     },
     "p1-037/options/3/0": {
       "key": "p1-037/options/3/0",
@@ -8936,7 +10410,7 @@
       "voiceId": "jf_alpha",
       "fingerprint": "5609a91cfaf9ec72e7b50736b32ae5315f5f0235211c06ba49b57a72e694f5b6",
       "expected": "鍵で引き出しを開けている人がいます。",
-      "spoken": "鍵で引き出しを開けている人がいます。",
+      "spoken": "鍵で引き出しをあけている人がいます。",
       "recognized": "鍵で引き出しを開けている人がいます",
       "segments": [
         {
@@ -9041,6 +10515,7 @@
         "assignment": "word-midpoint-in-actual-file-offset; strict-exact-v1"
       },
       "singleFileVerification": false,
+      "recognitionAttempts": 1,
       "screening": {
         "batchId": "08d70c79593cfbfa4884934aa2efe71f4d573f94f55b1e3cbb1ef8bba5beaf05",
         "evidence": "./data/audio/audit-batches/08d70c79593cfbfa4884934aa2efe71f4d573f94f55b1e3cbb1ef8bba5beaf05.json",
@@ -9055,7 +10530,174 @@
       "metric": "CER",
       "errorRate": 0.0,
       "phonemeErrorRate": null,
-      "differences": []
+      "differences": [],
+      "comparison": {
+        "equivalent": true,
+        "ruleVersion": "strict-audio-equivalence-1",
+        "language": "ja",
+        "expectedSpoken": "鍵で引き出しをあけている人がいます。",
+        "recognized": "鍵で引き出しを開けている人がいます",
+        "reasons": [
+          "author-number-and-input-normalization",
+          "exact-normalized-japanese-text"
+        ],
+        "normalizedExpected": "カギデヒキダシオアケテイルヒトガイマス",
+        "normalizedRecognized": "カギデヒキダシオアケテイルヒトガイマス",
+        "proofExpected": "written:鍵で引き出しをあけている人がいます",
+        "proofRecognized": "written:鍵で引き出しをあけている人がいます",
+        "provenance": {
+          "comparison": "exact transforms only; no edit-distance acceptance",
+          "cmudict": "1.1.3",
+          "fugashi": "1.5.2",
+          "unidic": "1.1.0",
+          "pykakasi": "2.3.0",
+          "normalizer": "normalize",
+          "phonemeOverride": false,
+          "articlePolicyEnabled": true,
+          "ruleFileSha256": "6ac8fe0766f5011bb9b6c38070e567530873afbc9e5fb0f5a180611ac7b71d11",
+          "normalizerFileSha256": "14cf1ff96a1aa15ce3bdf874cf18d8f50ba2d6fc946b12e66073f2ac82f2e3da",
+          "sourceTextSha256": "63a8e0b8c4706b78b632fd2050b3627881ff405952ffeea902bce1993ce5eefc"
+        },
+        "readingTrace": {
+          "expected": [
+            {
+              "surface": "鍵",
+              "reading": "カギ",
+              "normalized": "カギ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "で",
+              "reading": "デ",
+              "normalized": "デ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "引き出し",
+              "reading": "ヒキダシ",
+              "normalized": "ヒキダシ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "を",
+              "reading": "オ",
+              "normalized": "オ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "あけ",
+              "reading": "アケ",
+              "normalized": "アケ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "て",
+              "reading": "テ",
+              "normalized": "テ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "いる",
+              "reading": "イル",
+              "normalized": "イル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "人",
+              "reading": "ヒト",
+              "normalized": "ヒト",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "が",
+              "reading": "ガ",
+              "normalized": "ガ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "い",
+              "reading": "イ",
+              "normalized": "イ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ます",
+              "reading": "マス",
+              "normalized": "マス",
+              "method": "unidic-pron"
+            }
+          ],
+          "recognized": [
+            {
+              "surface": "鍵",
+              "reading": "カギ",
+              "normalized": "カギ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "で",
+              "reading": "デ",
+              "normalized": "デ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "引き出し",
+              "reading": "ヒキダシ",
+              "normalized": "ヒキダシ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "を",
+              "reading": "オ",
+              "normalized": "オ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "あけ",
+              "reading": "アケ",
+              "normalized": "アケ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "て",
+              "reading": "テ",
+              "normalized": "テ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "いる",
+              "reading": "イル",
+              "normalized": "イル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "人",
+              "reading": "ヒト",
+              "normalized": "ヒト",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "が",
+              "reading": "ガ",
+              "normalized": "ガ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "い",
+              "reading": "イ",
+              "normalized": "イ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ます",
+              "reading": "マス",
+              "normalized": "マス",
+              "method": "unidic-pron"
+            }
+          ]
+        },
+        "audioSha256": "f99368e6ca09f077bfdb4c2adfed22fc4c828b290bac42a14b68b7ed3a519f4b"
+      }
     },
     "p1-044/options/0/0": {
       "key": "p1-044/options/0/0",
@@ -10596,7 +12238,7 @@
       "voiceId": "jf_alpha",
       "fingerprint": "95f030b554c3209f4f88ec7e2e279469274b39d33428f07bacb33066c07a149d",
       "expected": "2つのケースがどちらも棚の下に置かれています。",
-      "spoken": "二つのケースがどちらも棚の下に置かれています。",
+      "spoken": "二つのケースがどちらも棚のしたに置かれています。",
       "recognized": "2つのケースがどちらも棚の下に置かれています。",
       "segments": [
         {
@@ -10731,6 +12373,7 @@
         "assignment": "word-midpoint-in-actual-file-offset; strict-exact-v1"
       },
       "singleFileVerification": false,
+      "recognitionAttempts": 1,
       "screening": {
         "batchId": "4e095e2397e8800616965a7255ad5d76f64c345ddb9ceafe70367e4936f76c9e",
         "evidence": "./data/audio/audit-batches/4e095e2397e8800616965a7255ad5d76f64c345ddb9ceafe70367e4936f76c9e.json",
@@ -10745,7 +12388,234 @@
       "metric": "CER",
       "errorRate": 0.0,
       "phonemeErrorRate": null,
-      "differences": []
+      "differences": [],
+      "comparison": {
+        "equivalent": true,
+        "ruleVersion": "strict-audio-equivalence-1",
+        "language": "ja",
+        "expectedSpoken": "二つのケースがどちらも棚のしたに置かれています。",
+        "recognized": "2つのケースがどちらも棚の下に置かれています。",
+        "reasons": [
+          "author-number-and-input-normalization",
+          "exact-normalized-japanese-text"
+        ],
+        "normalizedExpected": "フタツノケエスガドチラモタナノシタニオカレテイマス",
+        "normalizedRecognized": "フタツノケエスガドチラモタナノシタニオカレテイマス",
+        "proofExpected": "written:二つのケースがどちらも棚のしたに置かれています",
+        "proofRecognized": "written:二つのケースがどちらも棚のしたに置かれています",
+        "provenance": {
+          "comparison": "exact transforms only; no edit-distance acceptance",
+          "cmudict": "1.1.3",
+          "fugashi": "1.5.2",
+          "unidic": "1.1.0",
+          "pykakasi": "2.3.0",
+          "normalizer": "normalize",
+          "phonemeOverride": false,
+          "articlePolicyEnabled": true,
+          "ruleFileSha256": "6ac8fe0766f5011bb9b6c38070e567530873afbc9e5fb0f5a180611ac7b71d11",
+          "normalizerFileSha256": "14cf1ff96a1aa15ce3bdf874cf18d8f50ba2d6fc946b12e66073f2ac82f2e3da",
+          "sourceTextSha256": "13ba62abc3256536b52380038fb3ae2af43050714c05abaa3efda9f641c73ab6"
+        },
+        "readingTrace": {
+          "expected": [
+            {
+              "surface": "二",
+              "reading": "フタ",
+              "normalized": "フタ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "つ",
+              "reading": "ツ",
+              "normalized": "ツ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ケース",
+              "reading": "ケース",
+              "normalized": "ケエス",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "が",
+              "reading": "ガ",
+              "normalized": "ガ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "どちら",
+              "reading": "ドチラ",
+              "normalized": "ドチラ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "も",
+              "reading": "モ",
+              "normalized": "モ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "棚",
+              "reading": "タナ",
+              "normalized": "タナ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "した",
+              "reading": "シタ",
+              "normalized": "シタ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "に",
+              "reading": "ニ",
+              "normalized": "ニ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "置か",
+              "reading": "オカ",
+              "normalized": "オカ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "れ",
+              "reading": "レ",
+              "normalized": "レ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "て",
+              "reading": "テ",
+              "normalized": "テ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "い",
+              "reading": "イ",
+              "normalized": "イ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ます",
+              "reading": "マス",
+              "normalized": "マス",
+              "method": "unidic-pron"
+            }
+          ],
+          "recognized": [
+            {
+              "surface": "二",
+              "reading": "フタ",
+              "normalized": "フタ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "つ",
+              "reading": "ツ",
+              "normalized": "ツ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ケース",
+              "reading": "ケース",
+              "normalized": "ケエス",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "が",
+              "reading": "ガ",
+              "normalized": "ガ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "どちら",
+              "reading": "ドチラ",
+              "normalized": "ドチラ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "も",
+              "reading": "モ",
+              "normalized": "モ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "棚",
+              "reading": "タナ",
+              "normalized": "タナ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "した",
+              "reading": "シタ",
+              "normalized": "シタ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "に",
+              "reading": "ニ",
+              "normalized": "ニ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "置か",
+              "reading": "オカ",
+              "normalized": "オカ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "れ",
+              "reading": "レ",
+              "normalized": "レ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "て",
+              "reading": "テ",
+              "normalized": "テ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "い",
+              "reading": "イ",
+              "normalized": "イ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ます",
+              "reading": "マス",
+              "normalized": "マス",
+              "method": "unidic-pron"
+            }
+          ]
+        },
+        "audioSha256": "ba3b9209eb9bcd7f370ac6e6edd57e6421a1ad814e20accf30f49b76fd715ea4"
+      }
     },
     "p1-050/options/0/0": {
       "key": "p1-050/options/0/0",
@@ -11016,7 +12886,7 @@
       "voiceId": "jf_alpha",
       "fingerprint": "e8bb6657685037d241bece1b5eb339fb50bdca48a4a0774ba38c29a319ea40bf",
       "expected": "グラスがテーブルの下に落ちています。",
-      "spoken": "グラスがテーブルの下に落ちています。",
+      "spoken": "グラスがテーブルのしたに落ちています。",
       "recognized": "グラスがテーブルの下に落ちています。",
       "segments": [
         {
@@ -11127,6 +12997,7 @@
         "assignment": "word-midpoint-in-actual-file-offset; strict-exact-v1"
       },
       "singleFileVerification": false,
+      "recognitionAttempts": 1,
       "screening": {
         "batchId": "4e095e2397e8800616965a7255ad5d76f64c345ddb9ceafe70367e4936f76c9e",
         "evidence": "./data/audio/audit-batches/4e095e2397e8800616965a7255ad5d76f64c345ddb9ceafe70367e4936f76c9e.json",
@@ -11141,7 +13012,162 @@
       "metric": "CER",
       "errorRate": 0.0,
       "phonemeErrorRate": null,
-      "differences": []
+      "differences": [],
+      "comparison": {
+        "equivalent": true,
+        "ruleVersion": "strict-audio-equivalence-1",
+        "language": "ja",
+        "expectedSpoken": "グラスがテーブルのしたに落ちています。",
+        "recognized": "グラスがテーブルの下に落ちています。",
+        "reasons": [
+          "author-number-and-input-normalization",
+          "exact-normalized-japanese-text"
+        ],
+        "normalizedExpected": "グラスガテエブルノシタニオチテイマス",
+        "normalizedRecognized": "グラスガテエブルノシタニオチテイマス",
+        "proofExpected": "written:グラスがテーブルのしたに落ちています",
+        "proofRecognized": "written:グラスがテーブルのしたに落ちています",
+        "provenance": {
+          "comparison": "exact transforms only; no edit-distance acceptance",
+          "cmudict": "1.1.3",
+          "fugashi": "1.5.2",
+          "unidic": "1.1.0",
+          "pykakasi": "2.3.0",
+          "normalizer": "normalize",
+          "phonemeOverride": false,
+          "articlePolicyEnabled": true,
+          "ruleFileSha256": "6ac8fe0766f5011bb9b6c38070e567530873afbc9e5fb0f5a180611ac7b71d11",
+          "normalizerFileSha256": "14cf1ff96a1aa15ce3bdf874cf18d8f50ba2d6fc946b12e66073f2ac82f2e3da",
+          "sourceTextSha256": "1a5bb930891def755119c95d225359d99644c33c31aa55c17daf1f5b15b173c2"
+        },
+        "readingTrace": {
+          "expected": [
+            {
+              "surface": "グラス",
+              "reading": "グラス",
+              "normalized": "グラス",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "が",
+              "reading": "ガ",
+              "normalized": "ガ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "テーブル",
+              "reading": "テーブル",
+              "normalized": "テエブル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "した",
+              "reading": "シタ",
+              "normalized": "シタ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "に",
+              "reading": "ニ",
+              "normalized": "ニ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "落ち",
+              "reading": "オチ",
+              "normalized": "オチ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "て",
+              "reading": "テ",
+              "normalized": "テ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "い",
+              "reading": "イ",
+              "normalized": "イ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ます",
+              "reading": "マス",
+              "normalized": "マス",
+              "method": "unidic-pron"
+            }
+          ],
+          "recognized": [
+            {
+              "surface": "グラス",
+              "reading": "グラス",
+              "normalized": "グラス",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "が",
+              "reading": "ガ",
+              "normalized": "ガ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "テーブル",
+              "reading": "テーブル",
+              "normalized": "テエブル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "した",
+              "reading": "シタ",
+              "normalized": "シタ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "に",
+              "reading": "ニ",
+              "normalized": "ニ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "落ち",
+              "reading": "オチ",
+              "normalized": "オチ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "て",
+              "reading": "テ",
+              "normalized": "テ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "い",
+              "reading": "イ",
+              "normalized": "イ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ます",
+              "reading": "マス",
+              "normalized": "マス",
+              "method": "unidic-pron"
+            }
+          ]
+        },
+        "audioSha256": "6f2c1acfc0475f5018395142769a40f53f54bc23dc094db5d2bc8a6d52df37cd"
+      }
     },
     "p1-050/options/3/0": {
       "key": "p1-050/options/3/0",
@@ -11557,20 +13583,20 @@
     },
     "p1-052/options/2/0": {
       "key": "p1-052/options/2/0",
-      "src": "./audio/generated/ja/jf_alpha/6f85fb6a93649da21b0eb7a1ecad9923.m4a",
-      "sha256": "5575559f5e0e83617c54dd69728b944f4006260159c85ce37ab3b6d5b665d544",
+      "src": "./audio/generated/ja/jf_alpha/ee6b59b3ae314c46c68897f7dabcac32.m4a",
+      "sha256": "f162a882bfa1bfcf73ec0ef3b1a9cf1902862b2a496cd3123a18b910813a9920",
       "voiceId": "jf_alpha",
-      "fingerprint": "22b88f51cae5011540a22f058f25d090594b0c8226ae8256b597ccb22b8988b8",
+      "fingerprint": "a585301721d0353e86bbe1ca51260b6222293ed8b70be072e2ad71545b689306",
       "expected": "はしごの下でひざをついている人がいます。",
-      "spoken": "はしごの下でひざをついている人がいます。",
-      "recognized": "端ごのもとで膝を付いている人がいます",
+      "spoken": "はしごのしたでひざをついている人がいます。",
+      "recognized": "はしごの下で膝をついている人がいます",
       "segments": [
         {
           "start": 0.0,
-          "end": 2.84,
-          "text": "端ごのもとで膝を付いている人がいます",
-          "avgLogprob": -0.3968608881297864,
-          "noSpeechProb": 0.002011182252317667
+          "end": 4.64,
+          "text": "はしごの下で膝をついている人がいます",
+          "avgLogprob": -0.3679592228598065,
+          "noSpeechProb": 0.004075170494616032
         }
       ],
       "recognitionMethod": "individual-beam5",
@@ -11590,42 +13616,210 @@
         "vadFilter": false
       },
       "singleFileVerification": true,
-      "screening": {
-        "batchId": "e1eef8efdbc88d625e39e48789fdb48493ae3e77e806355274396540b14267be",
-        "evidence": "./data/audio/audit-batches/e1eef8efdbc88d625e39e48789fdb48493ae3e77e806355274396540b14267be.json",
-        "offset": 3.944,
-        "end": 6.802687499999999,
-        "boundaryStable": true,
-        "boundaryReasons": [],
-        "recognized": "端ごの元で膝を付いている人がいます。",
-        "normalizedExact": false
-      },
+      "recognitionAttempts": 1,
       "status": "matched",
       "metric": "CER",
-      "errorRate": 0.3684,
+      "errorRate": 0.1,
       "phonemeErrorRate": 0.0,
       "differences": [
         {
           "operation": "replace",
-          "expected": "は し",
-          "recognized": "端"
-        },
-        {
-          "operation": "replace",
-          "expected": "下",
-          "recognized": "も と"
-        },
-        {
-          "operation": "replace",
           "expected": "ひ ざ",
           "recognized": "膝"
-        },
-        {
-          "operation": "replace",
-          "expected": "つ",
-          "recognized": "付"
         }
-      ]
+      ],
+      "comparison": {
+        "equivalent": true,
+        "ruleVersion": "strict-audio-equivalence-1",
+        "language": "ja",
+        "expectedSpoken": "はしごのしたでひざをついている人がいます。",
+        "recognized": "はしごの下で膝をついている人がいます",
+        "reasons": [
+          "author-number-and-input-normalization",
+          "exact-japanese-reading"
+        ],
+        "normalizedExpected": "ハシゴノシタデヒザオツイテイルヒトガイマス",
+        "normalizedRecognized": "ハシゴノシタデヒザオツイテイルヒトガイマス",
+        "proofExpected": "ハシゴノシタデヒザオツイテイルヒトガイマス",
+        "proofRecognized": "ハシゴノシタデヒザオツイテイルヒトガイマス",
+        "provenance": {
+          "comparison": "exact transforms only; no edit-distance acceptance",
+          "cmudict": "1.1.3",
+          "fugashi": "1.5.2",
+          "unidic": "1.1.0",
+          "pykakasi": "2.3.0",
+          "normalizer": "normalize",
+          "phonemeOverride": false,
+          "articlePolicyEnabled": true,
+          "ruleFileSha256": "6ac8fe0766f5011bb9b6c38070e567530873afbc9e5fb0f5a180611ac7b71d11",
+          "normalizerFileSha256": "14cf1ff96a1aa15ce3bdf874cf18d8f50ba2d6fc946b12e66073f2ac82f2e3da",
+          "sourceTextSha256": "4e74cff9b1a6cf8005752800442be1aed12af34e20b28baa2d419e4e46a358d4"
+        },
+        "readingTrace": {
+          "expected": [
+            {
+              "surface": "はしご",
+              "reading": "ハシゴ",
+              "normalized": "ハシゴ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "した",
+              "reading": "シタ",
+              "normalized": "シタ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "で",
+              "reading": "デ",
+              "normalized": "デ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ひざ",
+              "reading": "ヒザ",
+              "normalized": "ヒザ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "を",
+              "reading": "オ",
+              "normalized": "オ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "つい",
+              "reading": "ツイ",
+              "normalized": "ツイ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "て",
+              "reading": "テ",
+              "normalized": "テ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "いる",
+              "reading": "イル",
+              "normalized": "イル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "人",
+              "reading": "ヒト",
+              "normalized": "ヒト",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "が",
+              "reading": "ガ",
+              "normalized": "ガ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "い",
+              "reading": "イ",
+              "normalized": "イ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ます",
+              "reading": "マス",
+              "normalized": "マス",
+              "method": "unidic-pron"
+            }
+          ],
+          "recognized": [
+            {
+              "surface": "はしご",
+              "reading": "ハシゴ",
+              "normalized": "ハシゴ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "した",
+              "reading": "シタ",
+              "normalized": "シタ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "で",
+              "reading": "デ",
+              "normalized": "デ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "膝",
+              "reading": "ヒザ",
+              "normalized": "ヒザ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "を",
+              "reading": "オ",
+              "normalized": "オ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "つい",
+              "reading": "ツイ",
+              "normalized": "ツイ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "て",
+              "reading": "テ",
+              "normalized": "テ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "いる",
+              "reading": "イル",
+              "normalized": "イル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "人",
+              "reading": "ヒト",
+              "normalized": "ヒト",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "が",
+              "reading": "ガ",
+              "normalized": "ガ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "い",
+              "reading": "イ",
+              "normalized": "イ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ます",
+              "reading": "マス",
+              "normalized": "マス",
+              "method": "unidic-pron"
+            }
+          ]
+        },
+        "audioSha256": "f162a882bfa1bfcf73ec0ef3b1a9cf1902862b2a496cd3123a18b910813a9920"
+      },
+      "retryEvidence": "./data/audio/retries.json#ja:part1:p1-052/options/2/0"
     },
     "p1-053/options/0/0": {
       "key": "p1-053/options/0/0",
@@ -11947,7 +14141,7 @@
       "voiceId": "jf_alpha",
       "fingerprint": "f00b57b5acfcd9af1b9d237967270b3ed8f85fe3909b8b59c0b6b9741543295f",
       "expected": "椅子をテーブルの下に移している人がいます。",
-      "spoken": "椅子をテーブルの下に移している人がいます。",
+      "spoken": "椅子をテーブルのしたに移している人がいます。",
       "recognized": "椅子をテーブルの下に映している人がいます",
       "segments": [
         {
@@ -11975,21 +14169,10 @@
         "vadFilter": false
       },
       "singleFileVerification": true,
-      "screening": {
-        "batchId": "50fe6ff46bca6a03275e8cf3e094d91a86d2cff3501c53f5885e9c2e93c1118b",
-        "evidence": "./data/audio/audit-batches/50fe6ff46bca6a03275e8cf3e094d91a86d2cff3501c53f5885e9c2e93c1118b.json",
-        "offset": 0.4,
-        "end": 3.429375,
-        "boundaryStable": false,
-        "boundaryReasons": [
-          "word-in-padding"
-        ],
-        "recognized": "子をテーブルの下に移している人がいます。",
-        "normalizedExact": false
-      },
+      "recognitionAttempts": 1,
       "status": "matched",
       "metric": "CER",
-      "errorRate": 0.05,
+      "errorRate": 0.0476,
       "phonemeErrorRate": 0.0,
       "differences": [
         {
@@ -11997,7 +14180,198 @@
           "expected": "移",
           "recognized": "映"
         }
-      ]
+      ],
+      "comparison": {
+        "equivalent": true,
+        "ruleVersion": "strict-audio-equivalence-1",
+        "language": "ja",
+        "expectedSpoken": "椅子をテーブルのしたに移している人がいます。",
+        "recognized": "椅子をテーブルの下に映している人がいます",
+        "reasons": [
+          "author-number-and-input-normalization",
+          "exact-japanese-reading"
+        ],
+        "normalizedExpected": "イスオテエブルノシタニウツシテイルヒトガイマス",
+        "normalizedRecognized": "イスオテエブルノシタニウツシテイルヒトガイマス",
+        "proofExpected": "イスオテエブルノシタニウツシテイルヒトガイマス",
+        "proofRecognized": "イスオテエブルノシタニウツシテイルヒトガイマス",
+        "provenance": {
+          "comparison": "exact transforms only; no edit-distance acceptance",
+          "cmudict": "1.1.3",
+          "fugashi": "1.5.2",
+          "unidic": "1.1.0",
+          "pykakasi": "2.3.0",
+          "normalizer": "normalize",
+          "phonemeOverride": false,
+          "articlePolicyEnabled": true,
+          "ruleFileSha256": "6ac8fe0766f5011bb9b6c38070e567530873afbc9e5fb0f5a180611ac7b71d11",
+          "normalizerFileSha256": "14cf1ff96a1aa15ce3bdf874cf18d8f50ba2d6fc946b12e66073f2ac82f2e3da",
+          "sourceTextSha256": "e058488ab3f99792fc5758d9e3949ceebc16df0ebf9086c22dd73706cd1cd1cb"
+        },
+        "readingTrace": {
+          "expected": [
+            {
+              "surface": "椅子",
+              "reading": "イス",
+              "normalized": "イス",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "を",
+              "reading": "オ",
+              "normalized": "オ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "テーブル",
+              "reading": "テーブル",
+              "normalized": "テエブル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "した",
+              "reading": "シタ",
+              "normalized": "シタ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "に",
+              "reading": "ニ",
+              "normalized": "ニ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "移し",
+              "reading": "ウツシ",
+              "normalized": "ウツシ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "て",
+              "reading": "テ",
+              "normalized": "テ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "いる",
+              "reading": "イル",
+              "normalized": "イル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "人",
+              "reading": "ヒト",
+              "normalized": "ヒト",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "が",
+              "reading": "ガ",
+              "normalized": "ガ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "い",
+              "reading": "イ",
+              "normalized": "イ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ます",
+              "reading": "マス",
+              "normalized": "マス",
+              "method": "unidic-pron"
+            }
+          ],
+          "recognized": [
+            {
+              "surface": "椅子",
+              "reading": "イス",
+              "normalized": "イス",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "を",
+              "reading": "オ",
+              "normalized": "オ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "テーブル",
+              "reading": "テーブル",
+              "normalized": "テエブル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "の",
+              "reading": "ノ",
+              "normalized": "ノ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "した",
+              "reading": "シタ",
+              "normalized": "シタ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "に",
+              "reading": "ニ",
+              "normalized": "ニ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "映し",
+              "reading": "ウツシ",
+              "normalized": "ウツシ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "て",
+              "reading": "テ",
+              "normalized": "テ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "いる",
+              "reading": "イル",
+              "normalized": "イル",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "人",
+              "reading": "ヒト",
+              "normalized": "ヒト",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "が",
+              "reading": "ガ",
+              "normalized": "ガ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "い",
+              "reading": "イ",
+              "normalized": "イ",
+              "method": "unidic-pron"
+            },
+            {
+              "surface": "ます",
+              "reading": "マス",
+              "normalized": "マス",
+              "method": "unidic-pron"
+            }
+          ]
+        },
+        "audioSha256": "22664d43a073800c323cfffe58e5ff9c5bb4df8493d8d78cf8dd9041e66bb808"
+      }
     },
     "p1-054/options/0/0": {
       "key": "p1-054/options/0/0",

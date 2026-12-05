@@ -1,0 +1,657 @@
+{
+  "version": 1,
+  "id": "6cdc5bb6ffb8b7a1c6efc4e77c60356061bd949f34ed69d6b13d8d8cded425a9",
+  "language": "ja",
+  "generation": {
+    "model": "whisper-small",
+    "modelSha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+    "device": "cpu",
+    "computeType": "int8",
+    "packages": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.0",
+      "av": "16.0.1"
+    },
+    "beamSize": 1,
+    "conditionOnPreviousText": false,
+    "prompt": null,
+    "vadFilter": false,
+    "wordTimestamps": true,
+    "batchSeconds": 24,
+    "leadingPadSeconds": 0.4,
+    "gapSeconds": 0.6,
+    "boundaryToleranceSeconds": 0.12,
+    "assignment": "word-midpoint-in-actual-file-offset; strict-exact-v1"
+  },
+  "duration": 23.794812500000003,
+  "elapsedSeconds": 3.679,
+  "inputs": [
+    {
+      "offset": 0.4,
+      "end": 4.965375000000001,
+      "sha256": "90c1c4e2676b7dbe5baeacd065768f81b658d1f2429167936739c5e2f78e3460",
+      "src": "./audio/generated/ja/jf_alpha/0b316d0d108c6e4af09751d52868a314.m4a"
+    },
+    {
+      "offset": 5.565375,
+      "end": 7.784062500000001,
+      "sha256": "f0e7fdf7e69ec867928aaabf923af8d2eadb460de55972c89c773fb8f12bf8a9",
+      "src": "./audio/generated/ja/jf_alpha/337cfb2b46c5ab7a5ed399a118a91a80.m4a"
+    },
+    {
+      "offset": 8.3840625,
+      "end": 11.0294375,
+      "sha256": "9d60952ed75fc8dbebf78d3db216eae6c73b5fea6caaa66613d24e44c4240c4c",
+      "src": "./audio/generated/ja/jf_alpha/42d3442254e2cdff42a0de72ffb7e07a.m4a"
+    },
+    {
+      "offset": 11.6294375,
+      "end": 17.9868125,
+      "sha256": "ade20e12f1382a21c04f2d24befc051d4be284fdce32d5aeaaa6c7008d4aaab2",
+      "src": "./audio/generated/ja/jf_alpha/8904a0b944cdbfa6bec7427baf31e825.m4a"
+    },
+    {
+      "offset": 18.5868125,
+      "end": 23.1948125,
+      "sha256": "b7a898df1c83103416bbf2e58f7c2f2fe89a02cef5b3a337ff99d82170393fe0",
+      "src": "./audio/generated/ja/jf_alpha/7854dfd0d89e8b4b347a764a46d177cd.m4a"
+    }
+  ],
+  "words": [
+    {
+      "word": "再",
+      "start": 0.0,
+      "end": 0.7,
+      "probability": 0.6925702691078186
+    },
+    {
+      "word": "発",
+      "start": 0.7,
+      "end": 0.94,
+      "probability": 0.9924085140228271
+    },
+    {
+      "word": "行",
+      "start": 0.94,
+      "end": 1.12,
+      "probability": 0.8429484367370605
+    },
+    {
+      "word": "した",
+      "start": 1.12,
+      "end": 1.4,
+      "probability": 0.9933876991271973
+    },
+    {
+      "word": "両",
+      "start": 1.4,
+      "end": 1.7,
+      "probability": 0.6269231736660004
+    },
+    {
+      "word": "収",
+      "start": 1.7,
+      "end": 1.94,
+      "probability": 0.7159271389245987
+    },
+    {
+      "word": "書",
+      "start": 1.94,
+      "end": 2.12,
+      "probability": 0.9464583396911621
+    },
+    {
+      "word": "話",
+      "start": 2.12,
+      "end": 2.28,
+      "probability": 0.3776594400405884
+    },
+    {
+      "word": "に",
+      "start": 2.28,
+      "end": 2.4,
+      "probability": 0.9868821501731873
+    },
+    {
+      "word": "営",
+      "start": 2.4,
+      "end": 2.64,
+      "probability": 0.9330154061317444
+    },
+    {
+      "word": "業",
+      "start": 2.64,
+      "end": 2.88,
+      "probability": 0.998175859451294
+    },
+    {
+      "word": "日",
+      "start": 2.88,
+      "end": 3.08,
+      "probability": 0.44733211398124695
+    },
+    {
+      "word": "内",
+      "start": 3.08,
+      "end": 3.32,
+      "probability": 0.9744614958763123
+    },
+    {
+      "word": "に",
+      "start": 3.32,
+      "end": 3.5,
+      "probability": 0.9851024150848389
+    },
+    {
+      "word": "メ",
+      "start": 3.5,
+      "end": 3.68,
+      "probability": 0.9610828757286072
+    },
+    {
+      "word": "ール",
+      "start": 3.68,
+      "end": 3.84,
+      "probability": 0.9936182498931885
+    },
+    {
+      "word": "で",
+      "start": 3.84,
+      "end": 4.02,
+      "probability": 0.3682270348072052
+    },
+    {
+      "word": "を",
+      "start": 4.02,
+      "end": 4.16,
+      "probability": 0.8419134020805359
+    },
+    {
+      "word": "送",
+      "start": 4.16,
+      "end": 4.32,
+      "probability": 0.4670812785625458
+    },
+    {
+      "word": "り",
+      "start": 4.32,
+      "end": 4.44,
+      "probability": 0.9916074275970459
+    },
+    {
+      "word": "します。",
+      "start": 4.44,
+      "end": 4.68,
+      "probability": 0.8401315808296204
+    },
+    {
+      "word": "黄",
+      "start": 5.48,
+      "end": 5.8,
+      "probability": 0.950485497713089
+    },
+    {
+      "word": "色",
+      "start": 5.8,
+      "end": 6.02,
+      "probability": 0.991228461265564
+    },
+    {
+      "word": "い",
+      "start": 6.02,
+      "end": 6.16,
+      "probability": 0.35000747442245483
+    },
+    {
+      "word": "帯",
+      "start": 6.16,
+      "end": 6.24,
+      "probability": 0.7780405879020691
+    },
+    {
+      "word": "は",
+      "start": 6.24,
+      "end": 6.48,
+      "probability": 0.9712268710136414
+    },
+    {
+      "word": "何",
+      "start": 6.48,
+      "end": 6.66,
+      "probability": 0.9517799615859985
+    },
+    {
+      "word": "を",
+      "start": 6.66,
+      "end": 6.88,
+      "probability": 0.9877589344978333
+    },
+    {
+      "word": "意",
+      "start": 6.88,
+      "end": 7.0,
+      "probability": 0.9221588373184204
+    },
+    {
+      "word": "味",
+      "start": 7.0,
+      "end": 7.04,
+      "probability": 0.9966337084770203
+    },
+    {
+      "word": "します",
+      "start": 7.04,
+      "end": 7.28,
+      "probability": 0.9919614195823669
+    },
+    {
+      "word": "か。",
+      "start": 7.28,
+      "end": 7.58,
+      "probability": 0.9959930181503296
+    },
+    {
+      "word": "長",
+      "start": 8.44,
+      "end": 8.64,
+      "probability": 0.4959096908569336
+    },
+    {
+      "word": "色",
+      "start": 8.64,
+      "end": 8.88,
+      "probability": 0.44442397356033325
+    },
+    {
+      "word": "一",
+      "start": 8.88,
+      "end": 9.16,
+      "probability": 0.5429776906967163
+    },
+    {
+      "word": "色",
+      "start": 9.16,
+      "end": 9.32,
+      "probability": 0.9812282919883728
+    },
+    {
+      "word": "に",
+      "start": 9.32,
+      "end": 9.52,
+      "probability": 0.9956982135772705
+    },
+    {
+      "word": "付",
+      "start": 9.52,
+      "end": 9.68,
+      "probability": 0.757110595703125
+    },
+    {
+      "word": "き",
+      "start": 9.68,
+      "end": 9.84,
+      "probability": 0.9746803641319275
+    },
+    {
+      "word": "カ",
+      "start": 9.84,
+      "end": 9.96,
+      "probability": 0.989551842212677
+    },
+    {
+      "word": "ード",
+      "start": 9.96,
+      "end": 10.12,
+      "probability": 0.9978645443916321
+    },
+    {
+      "word": "一",
+      "start": 10.12,
+      "end": 10.32,
+      "probability": 0.5553268194198608
+    },
+    {
+      "word": "枚",
+      "start": 10.32,
+      "end": 10.52,
+      "probability": 0.9978638589382172
+    },
+    {
+      "word": "まで。",
+      "start": 10.52,
+      "end": 10.8,
+      "probability": 0.9857423305511475
+    },
+    {
+      "word": "食",
+      "start": 11.68,
+      "end": 11.92,
+      "probability": 0.3790980875492096
+    },
+    {
+      "word": "飲",
+      "start": 11.92,
+      "end": 12.2,
+      "probability": 0.7220044136047363
+    },
+    {
+      "word": "は",
+      "start": 12.2,
+      "end": 12.42,
+      "probability": 0.9886687397956848
+    },
+    {
+      "word": "毎",
+      "start": 12.42,
+      "end": 12.66,
+      "probability": 0.9978896379470825
+    },
+    {
+      "word": "日",
+      "start": 12.66,
+      "end": 12.88,
+      "probability": 0.9991980195045471
+    },
+    {
+      "word": "ご",
+      "start": 12.88,
+      "end": 13.08,
+      "probability": 0.6210770606994629
+    },
+    {
+      "word": "ご",
+      "start": 13.08,
+      "end": 13.2,
+      "probability": 0.5751703381538391
+    },
+    {
+      "word": "に",
+      "start": 13.2,
+      "end": 13.34,
+      "probability": 0.6909499764442444
+    },
+    {
+      "word": "買",
+      "start": 13.34,
+      "end": 13.52,
+      "probability": 0.29531270265579224
+    },
+    {
+      "word": "い",
+      "start": 13.52,
+      "end": 13.64,
+      "probability": 0.9606449007987976
+    },
+    {
+      "word": "目",
+      "start": 13.64,
+      "end": 13.74,
+      "probability": 0.9455059170722961
+    },
+    {
+      "word": "の",
+      "start": 13.74,
+      "end": 13.88,
+      "probability": 0.997418999671936
+    },
+    {
+      "word": "農",
+      "start": 13.88,
+      "end": 14.06,
+      "probability": 0.8781240582466125
+    },
+    {
+      "word": "品",
+      "start": 14.06,
+      "end": 14.32,
+      "probability": 0.99886155128479
+    },
+    {
+      "word": "に",
+      "start": 14.32,
+      "end": 14.5,
+      "probability": 0.9948592185974121
+    },
+    {
+      "word": "対",
+      "start": 14.5,
+      "end": 14.72,
+      "probability": 0.9764476418495178
+    },
+    {
+      "word": "応",
+      "start": 14.72,
+      "end": 14.88,
+      "probability": 0.9981896579265594
+    },
+    {
+      "word": "する",
+      "start": 14.88,
+      "end": 15.12,
+      "probability": 0.9894346594810486
+    },
+    {
+      "word": "ため、",
+      "start": 15.12,
+      "end": 15.38,
+      "probability": 0.9833553433418274
+    },
+    {
+      "word": "その",
+      "start": 15.84,
+      "end": 16.0,
+      "probability": 0.9806431531906128
+    },
+    {
+      "word": "棚",
+      "start": 16.0,
+      "end": 16.22,
+      "probability": 0.65663643181324
+    },
+    {
+      "word": "を",
+      "start": 16.22,
+      "end": 16.42,
+      "probability": 0.9964169263839722
+    },
+    {
+      "word": "開",
+      "start": 16.42,
+      "end": 16.52,
+      "probability": 0.7964332103729248
+    },
+    {
+      "word": "ける",
+      "start": 16.52,
+      "end": 16.72,
+      "probability": 0.9984063506126404
+    },
+    {
+      "word": "必",
+      "start": 16.72,
+      "end": 16.9,
+      "probability": 0.9981946349143982
+    },
+    {
+      "word": "要",
+      "start": 16.9,
+      "end": 17.2,
+      "probability": 0.9994882345199585
+    },
+    {
+      "word": "が",
+      "start": 17.2,
+      "end": 17.36,
+      "probability": 0.9985418319702148
+    },
+    {
+      "word": "あります。",
+      "start": 17.36,
+      "end": 17.68,
+      "probability": 0.990349292755127
+    },
+    {
+      "word": "過去",
+      "start": 18.64,
+      "end": 18.82,
+      "probability": 0.9672405123710632
+    },
+    {
+      "word": "の",
+      "start": 18.82,
+      "end": 19.08,
+      "probability": 0.9990450739860535
+    },
+    {
+      "word": "講",
+      "start": 19.08,
+      "end": 19.28,
+      "probability": 0.43691518902778625
+    },
+    {
+      "word": "習",
+      "start": 19.28,
+      "end": 19.48,
+      "probability": 0.9185909032821655
+    },
+    {
+      "word": "会",
+      "start": 19.48,
+      "end": 19.74,
+      "probability": 0.9576554894447327
+    },
+    {
+      "word": "の",
+      "start": 19.74,
+      "end": 19.92,
+      "probability": 0.9985787868499756
+    },
+    {
+      "word": "資",
+      "start": 19.92,
+      "end": 20.12,
+      "probability": 0.9696865677833557
+    },
+    {
+      "word": "料",
+      "start": 20.12,
+      "end": 20.34,
+      "probability": 0.9964388608932495
+    },
+    {
+      "word": "を",
+      "start": 20.34,
+      "end": 20.5,
+      "probability": 0.9988353848457336
+    },
+    {
+      "word": "見",
+      "start": 20.5,
+      "end": 20.6,
+      "probability": 0.9749178886413574
+    },
+    {
+      "word": "る",
+      "start": 20.6,
+      "end": 20.72,
+      "probability": 0.9985834360122681
+    },
+    {
+      "word": "には、",
+      "start": 20.72,
+      "end": 20.94,
+      "probability": 0.9931267499923706
+    },
+    {
+      "word": "食",
+      "start": 21.3,
+      "end": 21.46,
+      "probability": 0.9799608588218689
+    },
+    {
+      "word": "飲",
+      "start": 21.46,
+      "end": 21.72,
+      "probability": 0.9991733431816101
+    },
+    {
+      "word": "は",
+      "start": 21.72,
+      "end": 21.92,
+      "probability": 0.9950065612792969
+    },
+    {
+      "word": "何",
+      "start": 21.92,
+      "end": 22.08,
+      "probability": 0.9610599875450134
+    },
+    {
+      "word": "を",
+      "start": 22.08,
+      "end": 22.28,
+      "probability": 0.9868788123130798
+    },
+    {
+      "word": "す",
+      "start": 22.28,
+      "end": 22.42,
+      "probability": 0.9593949913978577
+    },
+    {
+      "word": "べ",
+      "start": 22.42,
+      "end": 22.54,
+      "probability": 0.9994969367980957
+    },
+    {
+      "word": "き",
+      "start": 22.54,
+      "end": 22.64,
+      "probability": 0.997941792011261
+    },
+    {
+      "word": "ですか。",
+      "start": 22.64,
+      "end": 22.94,
+      "probability": 0.973727285861969
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.68,
+      "text": "再発行した両収書話に営業日内にメールでを送りします。",
+      "avgLogprob": -0.21778876122420396,
+      "noSpeechProb": 0.046884529292583466
+    },
+    {
+      "start": 5.48,
+      "end": 7.58,
+      "text": "黄色い帯は何を意味しますか。",
+      "avgLogprob": -0.21778876122420396,
+      "noSpeechProb": 0.046884529292583466
+    },
+    {
+      "start": 8.44,
+      "end": 10.8,
+      "text": "長色一色に付きカード一枚まで。",
+      "avgLogprob": -0.21778876122420396,
+      "noSpeechProb": 0.046884529292583466
+    },
+    {
+      "start": 11.68,
+      "end": 17.68,
+      "text": "食飲は毎日ごごに買い目の農品に対応するため、その棚を開ける必要があります。",
+      "avgLogprob": -0.21778876122420396,
+      "noSpeechProb": 0.046884529292583466
+    },
+    {
+      "start": 18.64,
+      "end": 22.94,
+      "text": "過去の講習会の資料を見るには、食飲は何をすべきですか。",
+      "avgLogprob": -0.21778876122420396,
+      "noSpeechProb": 0.046884529292583466
+    }
+  ]
+}
